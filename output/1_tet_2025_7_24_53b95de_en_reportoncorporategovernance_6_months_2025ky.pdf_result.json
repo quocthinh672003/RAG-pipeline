@@ -1,0 +1,183 @@
+{
+  "filename": "1_tet_2025_7_24_53b95de_en_reportoncorporategovernance_6_months_2025ky.pdf",
+  "file_path": "documents\\1_tet_2025_7_24_53b95de_en_reportoncorporategovernance_6_months_2025ky.pdf",
+  "processing_time": "2025-08-11T00:42:22.776825",
+  "parsing_success": true,
+  "strategy_used": "unstructured_fast",
+  "elements_count": 4,
+  "document_metadata": {
+    "document_id": "doc_62167666",
+    "source_filename": "1_tet_2025_7_24_53b95de_en_reportoncorporategovernance_6_months_2025ky.pdf",
+    "source_path": "documents\\1_tet_2025_7_24_53b95de_en_reportoncorporategovernance_6_months_2025ky.pdf",
+    "ingestion_timestamp": "2025-08-11T00:42:22.775969",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 13.49609088897705,
+    "file_type": "pdf",
+    "page_count": 1,
+    "language": "en",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_794e61b0",
+      "type": "NarrativeText",
+      "content": "Digitally signed by CÔNG TY CỔ PHẦN VẢI SỢI MAY MẶC MIỀN BẮC DN: C=VN, S=HÀ NỘI, L=Quận Hai Bà Trưng, CN=CÔNG TY CỔ PHẦN VẢI SỢI MAY MẶC MIỀN BẮC, OID.0.9.2342.19200300.100.1.1= MST:0100108127 Reason: I am the author of this DOcument Location: your signing location here Date: 2025.07.22 15:24:43+07'00' Foxit Reader Version: 10.1.0",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              104.51500701904297,
+              736.552734375
+            ],
+            [
+              191.83450317382812,
+              736.552734375
+            ],
+            [
+              191.83450317382812,
+              834.29150390625
+            ],
+            [
+              104.51500701904297,
+              834.29150390625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 5.750000476837158,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f7cd07d3",
+      "type": "Title",
+      "content": "CÔNG TY CỔ PHẦN",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              19.25126075744629,
+              734.5982666015625
+            ],
+            [
+              102.64641571044922,
+              734.5982666015625
+            ],
+            [
+              102.64641571044922,
+              777.55078125
+            ],
+            [
+              19.25126075744629,
+              777.55078125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 17.25,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ef9b68ba",
+      "type": "Title",
+      "content": "VẢI SỢI MAY MẶC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              18.29388999938965,
+              773.1002807617188
+            ],
+            [
+              103.52600860595703,
+              773.1002807617188
+            ],
+            [
+              103.52600860595703,
+              816.0527954101562
+            ],
+            [
+              18.29388999938965,
+              816.0527954101562
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 17.25,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_bb4249b8",
+      "type": "Title",
+      "content": "MIỀN BẮC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              19.25126075744629,
+              811.60205078125
+            ],
+            [
+              102.551513671875,
+              811.60205078125
+            ],
+            [
+              102.551513671875,
+              835.3035888671875
+            ],
+            [
+              19.25126075744629,
+              835.3035888671875
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 17.25,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 4,
+    "text_elements": 4,
+    "table_elements": 0,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 0.20854568481445312
+  }
+}

@@ -1,0 +1,4278 @@
+{
+  "filename": "BAP x SCG - Contract 140225_fake.docx",
+  "file_path": "documents\\BAP x SCG - Contract 140225_fake.docx",
+  "processing_time": "2025-08-11T00:42:52.335635",
+  "parsing_success": true,
+  "strategy_used": "unknown",
+  "elements_count": 121,
+  "document_metadata": {
+    "document_id": "doc_d3e297c1",
+    "source_filename": "BAP x SCG - Contract 140225_fake.docx",
+    "source_path": "documents\\BAP x SCG - Contract 140225_fake.docx",
+    "ingestion_timestamp": "2025-08-11T00:42:52.334651",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 0.09679698944091797,
+    "file_type": "docx",
+    "page_count": 1,
+    "language": "vi",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_90a0761b",
+      "type": "Title",
+      "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              800,
+              0
+            ],
+            [
+              800,
+              20
+            ],
+            [
+              0,
+              20
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e48a5b90",
+      "type": "NarrativeText",
+      "content": "Độc lập – Tự Do – Hạnh phúc",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              20
+            ],
+            [
+              800,
+              20
+            ],
+            [
+              800,
+              40
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f3c09516",
+      "type": "Title",
+      "content": "SOCIALIST REPUBLIC OF VIETNAM",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              40
+            ],
+            [
+              800,
+              40
+            ],
+            [
+              800,
+              60
+            ],
+            [
+              0,
+              60
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_bf04ba03",
+      "type": "NarrativeText",
+      "content": "Independence - Freedom - Happiness",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              60
+            ],
+            [
+              800,
+              60
+            ],
+            [
+              800,
+              80
+            ],
+            [
+              0,
+              80
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1b07b184",
+      "type": "ListItem",
+      "content": "-----o0o-----",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              80
+            ],
+            [
+              800,
+              80
+            ],
+            [
+              800,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f5d54174",
+      "type": "Title",
+      "content": "HỢP ĐỒNG PHÁT TRIỂN PHẦN MỀM",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              100
+            ],
+            [
+              800,
+              100
+            ],
+            [
+              800,
+              120
+            ],
+            [
+              0,
+              120
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 20.0,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f23efb17",
+      "type": "Title",
+      "content": "SOFTWARE DEVELOPMENT CONTRACT",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              120
+            ],
+            [
+              800,
+              120
+            ],
+            [
+              800,
+              140
+            ],
+            [
+              0,
+              140
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 20.0,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c5a148d0",
+      "type": "NarrativeText",
+      "content": "Số/No:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              140
+            ],
+            [
+              800,
+              140
+            ],
+            [
+              800,
+              160
+            ],
+            [
+              0,
+              160
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 14.0,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_4ce419ad",
+      "type": "NarrativeText",
+      "content": "Căn cứ Bộ luật dân sự số 91/2015/QH13 ban hành ngày 24 tháng 11 năm 2015, có hiệu lực từ ngày 01/01/2017 và các văn bản hướng dẫn hiện hành;",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              160
+            ],
+            [
+              800,
+              160
+            ],
+            [
+              800,
+              180
+            ],
+            [
+              0,
+              180
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_90981b11",
+      "type": "NarrativeText",
+      "content": "Based on the Civil Code No. 91/2015/QH13, issued on November 24, 2015, effective from January 1, 2017, and the current guiding documents;",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              180
+            ],
+            [
+              800,
+              180
+            ],
+            [
+              800,
+              200
+            ],
+            [
+              0,
+              200
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6128fbc9",
+      "type": "NarrativeText",
+      "content": "Căn cứ Luật Thương mại số 36/2005/QH11 ban hành ngày 14 tháng 6 năm 2005, có hiệu lực từ ngày 01 /01/2006 và các văn bản hướng dẫn hiện hành;",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              200
+            ],
+            [
+              800,
+              200
+            ],
+            [
+              800,
+              220
+            ],
+            [
+              0,
+              220
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8e7a7e00",
+      "type": "NarrativeText",
+      "content": "Based on the Commercial Law No. 36/2005/QH11, issued on June 14, 2005, effective from January 1, 2006, and the current guiding documents;",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              220
+            ],
+            [
+              800,
+              220
+            ],
+            [
+              800,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c43c55e4",
+      "type": "NarrativeText",
+      "content": "Căn cứ vào nhu cầu và khả năng của cả hai bên;",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              240
+            ],
+            [
+              800,
+              240
+            ],
+            [
+              800,
+              260
+            ],
+            [
+              0,
+              260
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_0e2d122b",
+      "type": "NarrativeText",
+      "content": "Based on the capabilities and needs of the parties;",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              260
+            ],
+            [
+              800,
+              260
+            ],
+            [
+              800,
+              280
+            ],
+            [
+              0,
+              280
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ad60ff53",
+      "type": "NarrativeText",
+      "content": "Hôm nay, ngày 10  tháng 02 năm 2025, đại diện cho các bên ký Hợp đồng, gồm có:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              280
+            ],
+            [
+              800,
+              280
+            ],
+            [
+              800,
+              300
+            ],
+            [
+              0,
+              300
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c4c6e935",
+      "type": "NarrativeText",
+      "content": "Hôm nay,",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              280
+            ],
+            [
+              800,
+              280
+            ],
+            [
+              800,
+              300
+            ],
+            [
+              0,
+              300
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_26695e4b",
+      "type": "NarrativeText",
+      "content": "ngày 10  tháng 02 năm 2025",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              280
+            ],
+            [
+              800,
+              280
+            ],
+            [
+              800,
+              300
+            ],
+            [
+              0,
+              300
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2a4f39c2",
+      "type": "NarrativeText",
+      "content": ", đại diện cho các bên ký Hợp đồng, gồm có:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              280
+            ],
+            [
+              800,
+              280
+            ],
+            [
+              800,
+              300
+            ],
+            [
+              0,
+              300
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6e31e594",
+      "type": "NarrativeText",
+      "content": "Today, 10/02/2025, the representatives of the parties sign the Contract, including:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              800,
+              360
+            ],
+            [
+              800,
+              380
+            ],
+            [
+              0,
+              380
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7f406022",
+      "type": "NarrativeText",
+      "content": "Today,",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              800,
+              360
+            ],
+            [
+              800,
+              380
+            ],
+            [
+              0,
+              380
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_46369153",
+      "type": "NarrativeText",
+      "content": "10/02/2025",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              800,
+              360
+            ],
+            [
+              800,
+              380
+            ],
+            [
+              0,
+              380
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_38bc9f61",
+      "type": "NarrativeText",
+      "content": ", the representatives of the parties sign the Contract, including:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              800,
+              360
+            ],
+            [
+              800,
+              380
+            ],
+            [
+              0,
+              380
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8d459d08",
+      "type": "NarrativeText",
+      "content": "Hai bên đã thỏa thuận và đồng ý ký kết hợp đồng này với các nội dung, điều khoản sau:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              440
+            ],
+            [
+              800,
+              440
+            ],
+            [
+              800,
+              460
+            ],
+            [
+              0,
+              460
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_4160a727",
+      "type": "NarrativeText",
+      "content": "The two parties have mutually agreed to enter into this contract with the following terms and conditions:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              460
+            ],
+            [
+              800,
+              460
+            ],
+            [
+              800,
+              480
+            ],
+            [
+              0,
+              480
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2c00cd82",
+      "type": "Title",
+      "content": "ĐIỀU 1: ĐỊNH NGHĨA",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              480
+            ],
+            [
+              800,
+              480
+            ],
+            [
+              800,
+              500
+            ],
+            [
+              0,
+              500
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_391018f0",
+      "type": "Title",
+      "content": "ARTICLE 01: DEFINITIONS",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              500
+            ],
+            [
+              800,
+              500
+            ],
+            [
+              800,
+              520
+            ],
+            [
+              0,
+              520
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1ca393f1",
+      "type": "Title",
+      "content": "ĐIỀU 2: NỘI DUNG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              520
+            ],
+            [
+              800,
+              520
+            ],
+            [
+              800,
+              540
+            ],
+            [
+              0,
+              540
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_832fcb6e",
+      "type": "Title",
+      "content": "ARTICLE 2: CONTENT",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              540
+            ],
+            [
+              800,
+              540
+            ],
+            [
+              800,
+              560
+            ],
+            [
+              0,
+              560
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_878b676f",
+      "type": "Title",
+      "content": "ĐIỀU 3: TRÁCH NHIỆM BÊN B",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              560
+            ],
+            [
+              800,
+              560
+            ],
+            [
+              800,
+              580
+            ],
+            [
+              0,
+              580
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7bb0f586",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 3: TRÁCH NHIỆM BÊN B",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              560
+            ],
+            [
+              800,
+              560
+            ],
+            [
+              800,
+              580
+            ],
+            [
+              0,
+              580
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b4e8b3fe",
+      "type": "Title",
+      "content": "ARTICLE 3: RESPONSIBILITIES OF PARTY B",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              600
+            ],
+            [
+              800,
+              600
+            ],
+            [
+              800,
+              620
+            ],
+            [
+              0,
+              620
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f653d00d",
+      "type": "NarrativeText",
+      "content": "ARTICLE",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              600
+            ],
+            [
+              800,
+              600
+            ],
+            [
+              800,
+              620
+            ],
+            [
+              0,
+              620
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e216c537",
+      "type": "NarrativeText",
+      "content": "3: RESPONSIBILITIES OF PARTY B",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              600
+            ],
+            [
+              800,
+              600
+            ],
+            [
+              800,
+              620
+            ],
+            [
+              0,
+              620
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_40a87266",
+      "type": "Title",
+      "content": "ĐIỀU 4: TRÁCH NHIỆM BÊN A",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              660
+            ],
+            [
+              800,
+              660
+            ],
+            [
+              800,
+              680
+            ],
+            [
+              0,
+              680
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_db254fe5",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 4:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              660
+            ],
+            [
+              800,
+              660
+            ],
+            [
+              800,
+              680
+            ],
+            [
+              0,
+              680
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b0efb805",
+      "type": "NarrativeText",
+      "content": "TRÁCH NHIỆM BÊN A",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              660
+            ],
+            [
+              800,
+              660
+            ],
+            [
+              800,
+              680
+            ],
+            [
+              0,
+              680
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_dc2f3357",
+      "type": "Title",
+      "content": "ARTICLE 4: RESPONSIBILITIES OF PARTY A",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              720
+            ],
+            [
+              800,
+              720
+            ],
+            [
+              800,
+              740
+            ],
+            [
+              0,
+              740
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7c0b8cb6",
+      "type": "NarrativeText",
+      "content": "ARTICLE",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              720
+            ],
+            [
+              800,
+              720
+            ],
+            [
+              800,
+              740
+            ],
+            [
+              0,
+              740
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6fc8a8c1",
+      "type": "NarrativeText",
+      "content": "4: RESPONSIBILITIES OF PARTY A",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              720
+            ],
+            [
+              800,
+              720
+            ],
+            [
+              800,
+              740
+            ],
+            [
+              0,
+              740
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_5813cdc5",
+      "type": "Title",
+      "content": "ĐIỀU 5: GIÁ TRỊ VÀ THANH TOÁN",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              780
+            ],
+            [
+              800,
+              780
+            ],
+            [
+              800,
+              800
+            ],
+            [
+              0,
+              800
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d60fec08",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 5",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              780
+            ],
+            [
+              800,
+              780
+            ],
+            [
+              800,
+              800
+            ],
+            [
+              0,
+              800
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_743fb9ab",
+      "type": "NarrativeText",
+      "content": ": GIÁ TRỊ VÀ THANH TOÁN",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              780
+            ],
+            [
+              800,
+              780
+            ],
+            [
+              800,
+              800
+            ],
+            [
+              0,
+              800
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_aae43d30",
+      "type": "Title",
+      "content": "ARTICLE 5: VALUE AND PAYMENT",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              840
+            ],
+            [
+              800,
+              840
+            ],
+            [
+              800,
+              860
+            ],
+            [
+              0,
+              860
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_bb44c904",
+      "type": "NarrativeText",
+      "content": "ARTICLE",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              840
+            ],
+            [
+              800,
+              840
+            ],
+            [
+              800,
+              860
+            ],
+            [
+              0,
+              860
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_5071db01",
+      "type": "NarrativeText",
+      "content": "5: VALUE AND PAYMENT",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              840
+            ],
+            [
+              800,
+              840
+            ],
+            [
+              800,
+              860
+            ],
+            [
+              0,
+              860
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a3037163",
+      "type": "Title",
+      "content": "ĐIỀU 6: BẢO MẬT",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              900
+            ],
+            [
+              800,
+              900
+            ],
+            [
+              800,
+              920
+            ],
+            [
+              0,
+              920
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_0f18c3d9",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 6:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              900
+            ],
+            [
+              800,
+              900
+            ],
+            [
+              800,
+              920
+            ],
+            [
+              0,
+              920
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_efd9d7cc",
+      "type": "NarrativeText",
+      "content": "BẢO MẬT",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              900
+            ],
+            [
+              800,
+              900
+            ],
+            [
+              800,
+              920
+            ],
+            [
+              0,
+              920
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2d1621e1",
+      "type": "NarrativeText",
+      "content": "Article 6: CONFIDENTIALITY",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              960
+            ],
+            [
+              800,
+              960
+            ],
+            [
+              800,
+              980
+            ],
+            [
+              0,
+              980
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_534c2ee2",
+      "type": "NarrativeText",
+      "content": "Article",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              960
+            ],
+            [
+              800,
+              960
+            ],
+            [
+              800,
+              980
+            ],
+            [
+              0,
+              980
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_707ef568",
+      "type": "NarrativeText",
+      "content": "6: CONFIDENTIALITY",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              960
+            ],
+            [
+              800,
+              960
+            ],
+            [
+              800,
+              980
+            ],
+            [
+              0,
+              980
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_121129be",
+      "type": "Title",
+      "content": "ĐIỀU 7: SỞ HỮU TRÍ TUỆ",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1020
+            ],
+            [
+              800,
+              1020
+            ],
+            [
+              800,
+              1040
+            ],
+            [
+              0,
+              1040
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b4a69afe",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 7:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1020
+            ],
+            [
+              800,
+              1020
+            ],
+            [
+              800,
+              1040
+            ],
+            [
+              0,
+              1040
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d61a985a",
+      "type": "NarrativeText",
+      "content": "SỞ HỮU TRÍ TUỆ",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1020
+            ],
+            [
+              800,
+              1020
+            ],
+            [
+              800,
+              1040
+            ],
+            [
+              0,
+              1040
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_01209fbe",
+      "type": "Title",
+      "content": "ARTICLE 7: INTELLECTUAL PROPERTY",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1080
+            ],
+            [
+              800,
+              1080
+            ],
+            [
+              800,
+              1100
+            ],
+            [
+              0,
+              1100
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6ce2c7b4",
+      "type": "NarrativeText",
+      "content": "ARTICLE",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1080
+            ],
+            [
+              800,
+              1080
+            ],
+            [
+              800,
+              1100
+            ],
+            [
+              0,
+              1100
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_0b8a348f",
+      "type": "NarrativeText",
+      "content": "7: INTELLECTUAL PROPERTY",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1080
+            ],
+            [
+              800,
+              1080
+            ],
+            [
+              800,
+              1100
+            ],
+            [
+              0,
+              1100
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8212b8e6",
+      "type": "Title",
+      "content": "ĐIỀU 8: KHÔNG TUYỂN DỤNG NHÂN SỰ",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1140
+            ],
+            [
+              800,
+              1140
+            ],
+            [
+              800,
+              1160
+            ],
+            [
+              0,
+              1160
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_44811c74",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 8:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1140
+            ],
+            [
+              800,
+              1140
+            ],
+            [
+              800,
+              1160
+            ],
+            [
+              0,
+              1160
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9648e776",
+      "type": "NarrativeText",
+      "content": "KHÔNG TUYỂN DỤNG NHÂN SỰ",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1140
+            ],
+            [
+              800,
+              1140
+            ],
+            [
+              800,
+              1160
+            ],
+            [
+              0,
+              1160
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_add3057a",
+      "type": "Title",
+      "content": "ARTICLE 8: NO RECRUITMENT OF PERSONNEL",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1200
+            ],
+            [
+              800,
+              1200
+            ],
+            [
+              800,
+              1220
+            ],
+            [
+              0,
+              1220
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_51818da8",
+      "type": "Title",
+      "content": "ĐIỀU 9: PHẠT HỢP ĐỒNG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1220
+            ],
+            [
+              800,
+              1220
+            ],
+            [
+              800,
+              1240
+            ],
+            [
+              0,
+              1240
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_64db6730",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 9:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1220
+            ],
+            [
+              800,
+              1220
+            ],
+            [
+              800,
+              1240
+            ],
+            [
+              0,
+              1240
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c8e84cb2",
+      "type": "NarrativeText",
+      "content": "PHẠT HỢP ĐỒNG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1220
+            ],
+            [
+              800,
+              1220
+            ],
+            [
+              800,
+              1240
+            ],
+            [
+              0,
+              1240
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a1c320ec",
+      "type": "Title",
+      "content": "ARTICLE 9: CONTRACT PENALTY",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1280
+            ],
+            [
+              800,
+              1280
+            ],
+            [
+              800,
+              1300
+            ],
+            [
+              0,
+              1300
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9912ca87",
+      "type": "Title",
+      "content": "ĐIỀU 10: TẠM DỪNG, HỦY BỎ, CHẤM DỨT HỢP ĐỒNG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1300
+            ],
+            [
+              800,
+              1300
+            ],
+            [
+              800,
+              1320
+            ],
+            [
+              0,
+              1320
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_dadd3278",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 10:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1300
+            ],
+            [
+              800,
+              1300
+            ],
+            [
+              800,
+              1320
+            ],
+            [
+              0,
+              1320
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e50c970c",
+      "type": "NarrativeText",
+      "content": "TẠM DỪNG, HỦY BỎ, CHẤM DỨT HỢP ĐỒNG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1300
+            ],
+            [
+              800,
+              1300
+            ],
+            [
+              800,
+              1320
+            ],
+            [
+              0,
+              1320
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a9b7ecb3",
+      "type": "Title",
+      "content": "ARTICLE 10: SUSPENSION, TERMINATION, CANCELLATION OF THE CONTRACT",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1360
+            ],
+            [
+              800,
+              1360
+            ],
+            [
+              800,
+              1380
+            ],
+            [
+              0,
+              1380
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7fe1c259",
+      "type": "Title",
+      "content": "ĐIỀU 11: TRƯỜNG HỢP BẤT KHẢ KHÁNG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1380
+            ],
+            [
+              800,
+              1380
+            ],
+            [
+              800,
+              1400
+            ],
+            [
+              0,
+              1400
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9d8a7660",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 11:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1380
+            ],
+            [
+              800,
+              1380
+            ],
+            [
+              800,
+              1400
+            ],
+            [
+              0,
+              1400
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1f52e63e",
+      "type": "NarrativeText",
+      "content": "TRƯỜNG HỢP BẤT KHẢ KHÁNG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1380
+            ],
+            [
+              800,
+              1380
+            ],
+            [
+              800,
+              1400
+            ],
+            [
+              0,
+              1400
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8955a3ee",
+      "type": "Title",
+      "content": "ARTICLE 11: FORCE MAJEURE",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1440
+            ],
+            [
+              800,
+              1440
+            ],
+            [
+              800,
+              1460
+            ],
+            [
+              0,
+              1460
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e5924856",
+      "type": "Title",
+      "content": "ĐIỀU 12: GIẢI QUYẾT TRANH CHẤP",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1460
+            ],
+            [
+              800,
+              1460
+            ],
+            [
+              800,
+              1480
+            ],
+            [
+              0,
+              1480
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_dacaa2f6",
+      "type": "NarrativeText",
+      "content": "ĐIỀU 12:",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1460
+            ],
+            [
+              800,
+              1460
+            ],
+            [
+              800,
+              1480
+            ],
+            [
+              0,
+              1480
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a7e39736",
+      "type": "NarrativeText",
+      "content": "GIẢI QUYẾT TRANH CHẤP",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1460
+            ],
+            [
+              800,
+              1460
+            ],
+            [
+              800,
+              1480
+            ],
+            [
+              0,
+              1480
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8aec0497",
+      "type": "Title",
+      "content": "ARTICLE 12: DISPUTE RESOLUTION",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1520
+            ],
+            [
+              800,
+              1520
+            ],
+            [
+              800,
+              1540
+            ],
+            [
+              0,
+              1540
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_095cde1c",
+      "type": "NarrativeText",
+      "content": "Hợp đồng có hiệu lực kể từ ngày ký và được lập thành 02 (hai) bản, mỗi bản  bằng song ngữ tiếng Anh và tiếng Việt có giá trị pháp lý như nhau. Mồi bên giữ 01 (một) bản. Trong trường hợp có sự khác nhau giữa nội dung bằng tiếng Việt và tiếng Anh, nội dung bằng tiếng Việt sẽ được ưu tiên áp dụng.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1540
+            ],
+            [
+              800,
+              1540
+            ],
+            [
+              800,
+              1560
+            ],
+            [
+              0,
+              1560
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b5adc11c",
+      "type": "NarrativeText",
+      "content": "Hợp đồng có hiệu lực kể từ ngày ký và được lập thành 02 (hai) bản, mỗi bản",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1540
+            ],
+            [
+              800,
+              1540
+            ],
+            [
+              800,
+              1560
+            ],
+            [
+              0,
+              1560
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e89404ff",
+      "type": "NarrativeText",
+      "content": "bằng song ngữ tiếng Anh và tiếng Việt có giá trị pháp lý như nhau. Mồi bên giữ 01 (một) bản. Trong trường hợp có sự khác nhau giữa nội dung bằng tiếng Việt và tiếng Anh, nội dung bằng tiếng Việt sẽ",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1540
+            ],
+            [
+              800,
+              1540
+            ],
+            [
+              800,
+              1560
+            ],
+            [
+              0,
+              1560
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_5cb3a322",
+      "type": "NarrativeText",
+      "content": "được ưu tiên áp dụng.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1540
+            ],
+            [
+              800,
+              1540
+            ],
+            [
+              800,
+              1560
+            ],
+            [
+              0,
+              1560
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_331e1dc2",
+      "type": "NarrativeText",
+      "content": "The contract takes effect after its signing and was made in 02 (two) copies, each consisting of  in bilingual Vietnamese and English with equa legal validity. Each Party s 01 (an) original. In case of any difference between the content in Vietnamese and in English, the Vietnamese version shall prevail.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_dd63f833",
+      "type": "NarrativeText",
+      "content": "The contract takes effect after its signing",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_cc39b871",
+      "type": "NarrativeText",
+      "content": "and was made",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_54b7924c",
+      "type": "NarrativeText",
+      "content": "in 02 (two) copies, each",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f7b1d346",
+      "type": "NarrativeText",
+      "content": "consisting of",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7a35ef21",
+      "type": "NarrativeText",
+      "content": "in",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_16fc7712",
+      "type": "NarrativeText",
+      "content": "bilingual Vietnamese",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_13b4819c",
+      "type": "NarrativeText",
+      "content": "and English with equa legal validity. Each Party",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9c77680f",
+      "type": "NarrativeText",
+      "content": "s 01 (an) original. In case of any difference between the content in Vietnamese and in English, the Vietnamese version shall prevail.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1620
+            ],
+            [
+              800,
+              1620
+            ],
+            [
+              800,
+              1640
+            ],
+            [
+              0,
+              1640
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_79b43b92",
+      "type": "Table",
+      "content": "Bên A\t                :   CÔNG TY TNHH SCG VIỆT NAM    \nParty A\t   :   SCG VIET NAM Co., LTD. Bên A\t                :   CÔNG TY TNHH SCG VIỆT NAM    \nParty A\t   :   SCG VIET NAM Co., LTD. Bên A\t                :   CÔNG TY TNHH SCG VIỆT NAM    \nParty A\t   :   SCG VIET NAM Co., LTD. Địa chỉ/\nAddress : Số 117-119 Lý Chính Thắng, Phường Võ Thị Sáu, Quận 3, TP Hồ Chí Minh.\nNo. 117-119 Ly Chinh Thang, Vo Thi Sau Ward, Dist. 3, Ho Chi Minh City. Điện thoại/\nTel : 028 35269011 - 028 35269013 Mã số thuế/\nTax code: :  Đại diện bởi/\nRepresented by : Ông PRAWEEN WIROTPAN\nMr. PRAWEEN WIROTPAN Chức vụ/\nPosition : Tổng Giám Đốc\nGeneral Director",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1800
+            ],
+            [
+              800,
+              1800
+            ],
+            [
+              800,
+              1820
+            ],
+            [
+              0,
+              1820
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 6 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_73af96c1",
+      "type": "Table",
+      "content": "{'headers': ['Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.', 'Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.', 'Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.'], 'rows': [{'Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.': 'Số 117-119 Lý Chính Thắng, Phường Võ Thị Sáu, Quận 3, TP Hồ Chí Minh.\\nNo. 117-119 Ly Chinh Thang, Vo Thi Sau Ward, Dist. 3, Ho Chi Minh City.'}, {'Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.': '028 35269011 - 028 35269013'}, {'Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.': ''}, {'Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.': 'Ông PRAWEEN WIROTPAN\\nMr. PRAWEEN WIROTPAN'}, {'Bên A\\t                :   CÔNG TY TNHH SCG VIỆT NAM    \\nParty A\\t   :   SCG VIET NAM Co., LTD.': 'Tổng Giám Đốc\\nGeneral Director'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1800
+            ],
+            [
+              800,
+              1800
+            ],
+            [
+              800,
+              1820
+            ],
+            [
+              0,
+              1820
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 6 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_37bc4104",
+      "type": "Table",
+      "content": "Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\nParty B\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\nParty B\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\nParty B\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP Địa chỉ/\nAddress : 180-182-184 Nguyễn Tri Phương, Phường Chính Gián, Quận Thanh Khê, Thành Phố Đà Nẵng, Việt Nam Điện thoại/\nTel :  Mã số thuế/\nTax Code: :  Đại diện bởi/\nRepresented by : Ông NGUYỄN TRUNG QUÂN Chức vụ/\nPosition : Giám đốc\nDirector",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1840
+            ],
+            [
+              800,
+              1840
+            ],
+            [
+              800,
+              1860
+            ],
+            [
+              0,
+              1860
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 6 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7b05fcee",
+      "type": "Table",
+      "content": "{'headers': ['Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP', 'Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP', 'Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP'], 'rows': [{'Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP': '180-182-184 Nguyễn Tri Phương, Phường Chính Gián, Quận Thanh Khê, Thành Phố Đà Nẵng, Việt Nam'}, {'Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP': ''}, {'Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP': ''}, {'Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP': 'Ông NGUYỄN TRUNG QUÂN'}, {'Bên B              :    CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nParty B\\t:   CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP': 'Giám đốc\\nDirector'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1840
+            ],
+            [
+              800,
+              1840
+            ],
+            [
+              800,
+              1860
+            ],
+            [
+              0,
+              1860
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 6 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8e81f7b1",
+      "type": "Table",
+      "content": "1.1 Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY. 1.2 Chức năng chuẩn của BEMO: Là các chức năng sẵn có của giải pháp BEMO.  Standard Features of BEMO: The pre-existing functionalities of the BEMO solution. 1.3 Phân tích yêu cầu: Là hoạt động khảo sát, lấy yêu cầu giữa Bên A và Bên B nhằm mục đích xác định rõ yêu cầu của Bên A và làm cơ sở để xác định phạm vi tính năng, và phi tính năng của hệ thống.\nRequirement Analysis: An activity involving surveys and requirement gathering between Party A and Party B to clearly define Party A's needs, serving as the basis for determining the scope of functional and non-functional features of the system. 1.4 Tài liệu quy trình nghiệp vụ: Là tài liệu mô tả chi tiết các quy trình nghiệp vụ nằm trong phạm vi hiện thực của hệ thống.\nBusiness Process Documentation: A document that provides a detailed description of the business processes within the implementation scope of the system. 1.5 Tài liệu phân tích GAP: Là tài liệu ghi nhận các yêu cầu mà hệ thống BEMO chưa đáp ứng và cần phát triển thêm. Đồng thời, tài liệu cũng thể hiện giải pháp thiết kế để hiện thực được yêu cầu phát triển thêm.\nGAP Analysis Document: A document that records the requirements not yet met by the BEMO system and that needs further development. It also outlines the design solution to implement these additional requirements. 1.6 Chỉnh sửa (Customizing): Là hoạt động lập trình, kiểm thử các yêu cầu được xác định là cần chỉnh sửa thêm để đáp ứng yêu cầu của Bên A.\nCustomizing: An activity involving programming and testing the requirements identified as needing modifications to meet Party A's needs. 1.7 Demo hệ thống: Là hoạt động để bên B xác nhận với bên A các yêu cầu được thực thi đúng như mô tả trong tài liệu quy trình nghiệp vụ và tài liệu phân tích GAP.\nSystem Demo: An activity where Party B confirms with Party A that the requirements are implemented correctly, as described in the Business Process Documentation and GAP Analysis Document. 1.8 Đào tạo người dùng chính: Là hoạt động để bên B hướng dẫn và đào tạo người dùng chính của bên A nhằm mục đích người dùng chính sẽ hiểu và sử dụng được hệ thống.\nTraining for Key Users: An activity where Party B provides guidance and training to Party A's key users, with the goal of ensuring they understand and are able to effectively use the system. 1.9 Người dùng chính: Là các người dùng được bên A bổ nhiệm để phụ trách về từng phân hệ (ví dụ phân hệ Tuyển dụng). Nội dung phụ trách của người dùng chính bao gồm và không giới hạn như sau: các yêu cầu của phân hệ được truyền thông rõ và chính xác cho bên B; chịu trách nhiệm tham gia các buổi demo do bên B tiến hành; chịu trách nhiệm cung cấp câu trả lời (nếu có) cho các câu hỏi từ bên B trong quá trình bên B hiện thực yêu cầu; chịu trách nhiệm cung cấp các dữ liệu cần cho quá trình demo, xác nhận hệ thống, golive hệ thống; chịu trách nhiệm xác nhận các yêu cầu được ghi nhận trong tài liệu quy trình nghiệp vụ và tài liệu phân tích GAP của phân hệ mình phụ trách.\nKey Users: Users appointed by Party A to be responsible for specific modules (e.g., the Recruitment module). The responsibilities of key users include, but are not limited to, the following: clearly and accurately communicating the module's requirements to Party B; attending the demo sessions conducted by Party B; providing answers (if any) to questions from Party B during the implementation process; supplying necessary data for the demo, system validation, and go-live process; and confirming the requirements recorded in the Business Process Documentation and GAP Analysis Document for the module they are responsible for. 1.10 Chuyển đổi dữ liệu: Là hoạt động chuyển đổi các dữ liệu cấu hình, dữ liệu gốc của tất cả phân hệ từ hệ thống quản lý bên ngoài BEMO vào hệ thống BEMO để hệ thống BEMO có đủ và đúng dữ liệu để vận hành theo các quy trình nghiệp vụ được quy định trong tài liệu quy trình nghiệp vụ và tài liệu phân tích GAP.\nData Migration: An activity involving the transfer of configuration data and original data from all modules in an external management system into the BEMO system, ensuring that BEMO has the correct and complete data to operate according to the business processes outlined in the Business Process Documentation and GAP Analysis Document. 1.11 Xác nhận hệ thống: Kiểm tra và xác nhận hệ thống do Bên B triển khai đáp ứng đầy đủ các tiêu chí được hai bên lập ra và thống nhất trong giai đoạn Phân tích quy trình nghiệp vụ. Việc xác nhận này được thể hiện trong Biên bản Xác nhận Hệ thống và là cơ sở để Bên B chính thức thiết lập hệ thống dùng thực.\nSystem Validation: The process of testing and confirming that the system implemented by Party B meets all the criteria agreed upon by both parties during the Business Process Analysis phase. This validation is documented in the System Validation Report and serves as the basis for Party B to officially set up the live system. 1.12 Hệ thống Integration: Là hệ thống để bên B lập trình, kiểm thử các tính năng trước khi bàn giao cho bên A.\nIntegration System: A system where Party B programs and tests features before handing them over to Party A. 1.13 Hệ thống Staging: Là hệ thống để bên A kiểm thử, xác nhận xác tính năng do bên B triển khai.\nStaging System: A system where Party A tests and validates the features implemented by Party B. 1.14 Hệ thống Production: Là hệ thống chạy thật của bên A.\nProduction System: The live system used by Party A. 1.15 Chuẩn bị Go-Live: Là danh sách các hoạt động cần và bắt buộc để đưa hệ thống vào vận hành trên môi trường Production. Danh sách các hoạt động yêu cầu sự tham gia chặt chẽ và hợp tác giữa bên A và bên B.\nGo-Live Preparation: A list of required and mandatory activities to bring the system into operation in the Production environment. This list of activities requires close collaboration and cooperation between Party A and Party B. 1.16 Go-Live: Là thời điểm bắt đầu đưa hệ thống BEMO vào vận hành chính thức để thực hiện các giao dịch nghiệp vụ của Bên A. Ngày chính thức Golive được bàn bạc và thống nhất bởi bên A và bên B.\nGo-Live: The point when the BEMO system officially goes live to carry out Party A's business transactions. The official Go-Live date is agreed upon and confirmed by both Party A and Party B. 1.17 Hỗ trợ sau Go-live và Bảo hành: Là hoạt động nhằm mục đích đảm bảo hệ thống vận hành ổn định và người dùng có khả năng sử dụng hệ thống đúng và đủ. Hoạt động này bao gồm sự tham gia của bên A và bên B.\nPost-Go-Live Support and Warranty: An activity aimed at ensuring the system operates smoothly and users are able to use the system correctly and fully. This activity involves the participation of both Party A and Party B.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1880
+            ],
+            [
+              800,
+              1880
+            ],
+            [
+              800,
+              1900
+            ],
+            [
+              0,
+              1900
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 18 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_3a1c2d7c",
+      "type": "Table",
+      "content": "{'headers': ['1.1', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.'], 'rows': [{'1.1': '1.2', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Chức năng chuẩn của BEMO: Là các chức năng sẵn có của giải pháp BEMO.'}, {'1.1': '', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Standard Features of BEMO: The pre-existing functionalities of the BEMO solution.'}, {'1.1': '1.3', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': \"Phân tích yêu cầu: Là hoạt động khảo sát, lấy yêu cầu giữa Bên A và Bên B nhằm mục đích xác định rõ yêu cầu của Bên A và làm cơ sở để xác định phạm vi tính năng, và phi tính năng của hệ thống.\\nRequirement Analysis: An activity involving surveys and requirement gathering between Party A and Party B to clearly define Party A's needs, serving as the basis for determining the scope of functional and non-functional features of the system.\"}, {'1.1': '1.4', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Tài liệu quy trình nghiệp vụ: Là tài liệu mô tả chi tiết các quy trình nghiệp vụ nằm trong phạm vi hiện thực của hệ thống.\\nBusiness Process Documentation: A document that provides a detailed description of the business processes within the implementation scope of the system.'}, {'1.1': '1.5', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Tài liệu phân tích GAP: Là tài liệu ghi nhận các yêu cầu mà hệ thống BEMO chưa đáp ứng và cần phát triển thêm. Đồng thời, tài liệu cũng thể hiện giải pháp thiết kế để hiện thực được yêu cầu phát triển thêm.\\nGAP Analysis Document: A document that records the requirements not yet met by the BEMO system and that needs further development. It also outlines the design solution to implement these additional requirements.'}, {'1.1': '1.6', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': \"Chỉnh sửa (Customizing): Là hoạt động lập trình, kiểm thử các yêu cầu được xác định là cần chỉnh sửa thêm để đáp ứng yêu cầu của Bên A.\\nCustomizing: An activity involving programming and testing the requirements identified as needing modifications to meet Party A's needs.\"}, {'1.1': '1.7', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Demo hệ thống: Là hoạt động để bên B xác nhận với bên A các yêu cầu được thực thi đúng như mô tả trong tài liệu quy trình nghiệp vụ và tài liệu phân tích GAP.\\nSystem Demo: An activity where Party B confirms with Party A that the requirements are implemented correctly, as described in the Business Process Documentation and GAP Analysis Document.'}, {'1.1': '1.8', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': \"Đào tạo người dùng chính: Là hoạt động để bên B hướng dẫn và đào tạo người dùng chính của bên A nhằm mục đích người dùng chính sẽ hiểu và sử dụng được hệ thống.\\nTraining for Key Users: An activity where Party B provides guidance and training to Party A's key users, with the goal of ensuring they understand and are able to effectively use the system.\"}, {'1.1': '1.9', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': \"Người dùng chính: Là các người dùng được bên A bổ nhiệm để phụ trách về từng phân hệ (ví dụ phân hệ Tuyển dụng). Nội dung phụ trách của người dùng chính bao gồm và không giới hạn như sau: các yêu cầu của phân hệ được truyền thông rõ và chính xác cho bên B; chịu trách nhiệm tham gia các buổi demo do bên B tiến hành; chịu trách nhiệm cung cấp câu trả lời (nếu có) cho các câu hỏi từ bên B trong quá trình bên B hiện thực yêu cầu; chịu trách nhiệm cung cấp các dữ liệu cần cho quá trình demo, xác nhận hệ thống, golive hệ thống; chịu trách nhiệm xác nhận các yêu cầu được ghi nhận trong tài liệu quy trình nghiệp vụ và tài liệu phân tích GAP của phân hệ mình phụ trách.\\nKey Users: Users appointed by Party A to be responsible for specific modules (e.g., the Recruitment module). The responsibilities of key users include, but are not limited to, the following: clearly and accurately communicating the module's requirements to Party B; attending the demo sessions conducted by Party B; providing answers (if any) to questions from Party B during the implementation process; supplying necessary data for the demo, system validation, and go-live process; and confirming the requirements recorded in the Business Process Documentation and GAP Analysis Document for the module they are responsible for.\"}, {'1.1': '1.10', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Chuyển đổi dữ liệu: Là hoạt động chuyển đổi các dữ liệu cấu hình, dữ liệu gốc của tất cả phân hệ từ hệ thống quản lý bên ngoài BEMO vào hệ thống BEMO để hệ thống BEMO có đủ và đúng dữ liệu để vận hành theo các quy trình nghiệp vụ được quy định trong tài liệu quy trình nghiệp vụ và tài liệu phân tích GAP.\\nData Migration: An activity involving the transfer of configuration data and original data from all modules in an external management system into the BEMO system, ensuring that BEMO has the correct and complete data to operate according to the business processes outlined in the Business Process Documentation and GAP Analysis Document.'}, {'1.1': '1.11', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Xác nhận hệ thống: Kiểm tra và xác nhận hệ thống do Bên B triển khai đáp ứng đầy đủ các tiêu chí được hai bên lập ra và thống nhất trong giai đoạn Phân tích quy trình nghiệp vụ. Việc xác nhận này được thể hiện trong Biên bản Xác nhận Hệ thống và là cơ sở để Bên B chính thức thiết lập hệ thống dùng thực.\\nSystem Validation: The process of testing and confirming that the system implemented by Party B meets all the criteria agreed upon by both parties during the Business Process Analysis phase. This validation is documented in the System Validation Report and serves as the basis for Party B to officially set up the live system.'}, {'1.1': '1.12', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Hệ thống Integration: Là hệ thống để bên B lập trình, kiểm thử các tính năng trước khi bàn giao cho bên A.\\nIntegration System: A system where Party B programs and tests features before handing them over to Party A.'}, {'1.1': '1.13', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Hệ thống Staging: Là hệ thống để bên A kiểm thử, xác nhận xác tính năng do bên B triển khai.\\nStaging System: A system where Party A tests and validates the features implemented by Party B.'}, {'1.1': '1.14', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Hệ thống Production: Là hệ thống chạy thật của bên A.\\nProduction System: The live system used by Party A.'}, {'1.1': '1.15', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Chuẩn bị Go-Live: Là danh sách các hoạt động cần và bắt buộc để đưa hệ thống vào vận hành trên môi trường Production. Danh sách các hoạt động yêu cầu sự tham gia chặt chẽ và hợp tác giữa bên A và bên B.\\nGo-Live Preparation: A list of required and mandatory activities to bring the system into operation in the Production environment. This list of activities requires close collaboration and cooperation between Party A and Party B.'}, {'1.1': '1.16', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': \"Go-Live: Là thời điểm bắt đầu đưa hệ thống BEMO vào vận hành chính thức để thực hiện các giao dịch nghiệp vụ của Bên A. Ngày chính thức Golive được bàn bạc và thống nhất bởi bên A và bên B.\\nGo-Live: The point when the BEMO system officially goes live to carry out Party A's business transactions. The official Go-Live date is agreed upon and confirmed by both Party A and Party B.\"}, {'1.1': '1.17', 'Giải pháp BEMO: Là tập hợp các phân hệ (module) được cung cấp bởi CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ CÔNG NGHỆ BAP\\nBEMO Solution: A collection of modules provided by BAP INVESTMENT AND TECHNOLOGY JOINT STOCK COMPANY.': 'Hỗ trợ sau Go-live và Bảo hành: Là hoạt động nhằm mục đích đảm bảo hệ thống vận hành ổn định và người dùng có khả năng sử dụng hệ thống đúng và đủ. Hoạt động này bao gồm sự tham gia của bên A và bên B.\\nPost-Go-Live Support and Warranty: An activity aimed at ensuring the system operates smoothly and users are able to use the system correctly and fully. This activity involves the participation of both Party A and Party B.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1880
+            ],
+            [
+              800,
+              1880
+            ],
+            [
+              800,
+              1900
+            ],
+            [
+              0,
+              1900
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 18 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_97c367d5",
+      "type": "Table",
+      "content": "2.1 Phạm vi dự án và hệ thống BEMO (Project and Bemo System Scope)\nBên B đã đồng ý phát triển phần mềm cho Bên A và các dịch vụ liên quan khác với mức phí được thể hiện chi tiết tại Phụ lục đính kèm.(Phụ lục I: Nội dung chỉnh sửa theo yêu cầu).\nParty B has agreed on developing software for Party A and provide other related services at the fees detailed in the attached Appendix.(Appendix: content modified as requested).\n\nCác phần thay đổi hoặc mở rộng khác theo yêu cầu của Bên A (nếu có) sẽ được xem như là thay đổi đối với dự án và phải được Hai Bên xem xét và thỏa thuận trong từng trường hợp cụ thể.\nAny changes or expansions requested by Party A (if any) will be considered as changes to the project and must be reviewed and agreed upon by both parties on a case-by-case basis.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1920
+            ],
+            [
+              800,
+              1920
+            ],
+            [
+              800,
+              1940
+            ],
+            [
+              0,
+              1940
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 1 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_36cd5656",
+      "type": "Table",
+      "content": "2.2 Thời hạn hợp đồng (Contract Duration): 17/02/2025 - 17/05/2025 2.3 Nơi thực hiện dịch vụ (Service Location)\n\nToàn bộ các công việc phát triển và chỉnh sửa hệ thống sẽ được thực hiện tập trung tại văn phòng Bên B.\nAll development and customization work will be carried out centrally at Party B's offices.\nThời gian khiển khai và hướng dẫn sử dụng sẽ được triển khai tập trung tại văn phòng chính của Bên A nếu bên A mua gói “User Manual” (Gói hướng dẫn sử dụng, ) .Trong trường hợp nhân viên của Bên B đi làm việc tại các văn phòng chi nhánh ở các tỉnh thành khác ngoài địa điểm trên theo yêu cầu của Bên A và/hoặc phải được Bên A đồng ý trước, Bên A sẽ tổ chức và chịu chi phí cho phương tiện di chuyển, nơi ở, công tác phí cho nhân viên Bên B.\nThe implementation and user training will be carried out centrally at Party A's main office if Party A purchases the \"User Manual Package\" (includes guidance two-times centralized training session). In the event that Party B's employees are required to work at branch offices in other provinces or cities outside the specified location, with the consent of Party A, Party A will organize and bear the costs for transportation, accommodation, and travel expenses for Party B's employees. 2.4 Quy định về giờ làm việc, ngày nghỉ phép nghỉ lễ (Provisions Concerning Working Hours, Leave, and Holidays): \n\nTeam phát triển sẽ làm việc theo chính sách về giờ làm việc của Bên B và đảm bảo làm đủ 8 tiếng/ngày. (Ngày nghỉ phép, nghỉ lễ của thành viên Team phát triển phần mềm của Bên B tuân thủ theo các quy định trong luật lao động của nước Cộng hoà xã hội chủ nghĩa Việt Nam)\nThe development team shall adhere to Party B's working hours policy and ensure a complete eight-hour workday (Leave and holiday entitlements for members of  Party B’s software development team are governed by the labor laws of the Socialist Republic of Vietnam)",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1940
+            ],
+            [
+              800,
+              1940
+            ],
+            [
+              800,
+              1960
+            ],
+            [
+              0,
+              1960
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_57376461",
+      "type": "Table",
+      "content": "{'headers': ['2.2', 'Thời hạn hợp đồng (Contract Duration): 17/02/2025 - 17/05/2025'], 'rows': [{'2.2': '2.3', 'Thời hạn hợp đồng (Contract Duration): 17/02/2025 - 17/05/2025': 'Nơi thực hiện dịch vụ (Service Location)\\n\\nToàn bộ các công việc phát triển và chỉnh sửa hệ thống sẽ được thực hiện tập trung tại văn phòng Bên B.\\nAll development and customization work will be carried out centrally at Party B\\'s offices.\\nThời gian khiển khai và hướng dẫn sử dụng sẽ được triển khai tập trung tại văn phòng chính của Bên A nếu bên A mua gói “User Manual” (Gói hướng dẫn sử dụng, ) .Trong trường hợp nhân viên của Bên B đi làm việc tại các văn phòng chi nhánh ở các tỉnh thành khác ngoài địa điểm trên theo yêu cầu của Bên A và/hoặc phải được Bên A đồng ý trước, Bên A sẽ tổ chức và chịu chi phí cho phương tiện di chuyển, nơi ở, công tác phí cho nhân viên Bên B.\\nThe implementation and user training will be carried out centrally at Party A\\'s main office if Party A purchases the \"User Manual Package\" (includes guidance two-times centralized training session). In the event that Party B\\'s employees are required to work at branch offices in other provinces or cities outside the specified location, with the consent of Party A, Party A will organize and bear the costs for transportation, accommodation, and travel expenses for Party B\\'s employees.'}, {'2.2': '2.4', 'Thời hạn hợp đồng (Contract Duration): 17/02/2025 - 17/05/2025': \"Quy định về giờ làm việc, ngày nghỉ phép nghỉ lễ (Provisions Concerning Working Hours, Leave, and Holidays): \\n\\nTeam phát triển sẽ làm việc theo chính sách về giờ làm việc của Bên B và đảm bảo làm đủ 8 tiếng/ngày. (Ngày nghỉ phép, nghỉ lễ của thành viên Team phát triển phần mềm của Bên B tuân thủ theo các quy định trong luật lao động của nước Cộng hoà xã hội chủ nghĩa Việt Nam)\\nThe development team shall adhere to Party B's working hours policy and ensure a complete eight-hour workday (Leave and holiday entitlements for members of  Party B’s software development team are governed by the labor laws of the Socialist Republic of Vietnam)\"}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1940
+            ],
+            [
+              800,
+              1940
+            ],
+            [
+              800,
+              1960
+            ],
+            [
+              0,
+              1960
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_34d78bd4",
+      "type": "Table",
+      "content": "3.1 Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices. 3.2 Bên B sẽ thực hiện dự án bằng nỗ lực tối đa nhằm đạt được những mốc công việc và thời gian quy định trong phạm vi dự án, trong đó Bên B đã cung cấp cho Bên A những ước tính về chi phí, thời gian thực hiện dự án hoặc nguồn lực cần thiết cho các dịch vụ, những ước tính đó được tính toán trên cơ sở những thông tin do Bên A cung cấp. Trường hợp có thay đổi về thời gian, yêu cầu dự án, Bên A phải thông báo cho Bên B trong các báo cáo tiến độ hàng tuần, hàng tháng hoặc sớm nhất có thể dựa vào độ ưu tiên và phức tạp của sự thay đổi.\nParty B will carry out the project with maximum effort to achieve the work milestones and timeline specified within the project scope, for which Party B has provided Party A with estimates for project costs, execution time, or required resources for the services. These estimates are based on the information provided by Party A. In case of any changes to the timeline or project requirements, Party A must notify Party B in the weekly or monthly progress reports, or as soon as possible, depending on the priority and complexity of the change. 3.3 Kế hoạch triển khai dự án  Trưởng Dự án của Bên B lập ra cần được sự chấp thuận trước của đại diện được chỉ định của Bên A.\nThe project implementation plan prepared by Party B's Project Manager must be approved in advance by the designated representative of Party A. 3.5 Bên B cam kết đảm bảo ổn định về nhân sự trong suốt thời gian triển khai và hỗ trợ của dự án. Trong trường hợp bất khả kháng có sự thay đổi thành viên dự án thì Bên B sẽ thông báo trước cho Bên A. Ngoài ra Bên A có quyền đề xuất thay đổi nhân lực tư vấn của Bên B nếu trong quá trình triển khai nhân lực tư vấn Bên B không đáp ứng được yêu cầu công việc thực tế triển khai.\nParty B commits to ensuring personnel stability throughout the project implementation and support period. In the event of an unavoidable change in project team members, Party B will notify Party A in advance. Additionally, Party A has the right to propose changes to Party B's consulting staff if, during the implementation process, Party B’s personnel fail to meet the practical requirements of the project. 3.6 Bên B cam kết đảm bảo tuân thủ quyền sở hữu trí tuệ liên quan mà Bên B sử dụng trong khi triển khai dự án và giữ cho Bên A không bị phương hại vì bất cứ lý do gì liên quan đến việc vi phạm quyền sở hữu trí tuệ (nếu có) của Bên B.\nParty B commits to ensuring compliance with the intellectual property rights related to any materials used during the project implementation and will hold Party A harmless from any harm or liability arising from any potential intellectual property violations (if any) by Party B. 3.7 Bên B có trách nhiệm thực hiện đúng nội dung công việc và tiến độ trong phạm vi chức năng của dự án được liệt kê theo các Phụ lục đính kèm, trong trường hợp có yêu cầu phát triển thêm các báo cáo, biểu mẫu thì sẽ tính theo mức phí của dịch vụ phát triển thêm (customization).\nParty B is responsible for carrying out the tasks and meeting the timeline within the scope of the project functions listed in the attached appendices. In case of any additional requests for reports or forms, these will be charged according to the fee for additional development (customization) services 3.8 Chuyển đổi dữ liệu bao gồm chuyển đổi dữ liệu chủ (như thông tin sản phẩm, khách hàng, nhà cung cấp, nhân viên, hợp đồng…) và số dư đầu kỳ, không bao gồm dữ liệu lịch sử. Cụ thể: phần cấu trúc dữ liệu và chuyển dữ liệu vào BEMO sẽ do Bên B thực hiện; phần thông tin số liệu sẽ do Bên A thu thập. Việc chuẩn bị số liệu cần được bắt đầu thực hiện ngay từ ngày đầu tiên của dự án.\nData migration includes the conversion of master data (such as product information, customer data, suppliers, employees, contracts, etc.) and opening balances, excluding historical data. Specifically, the data structure setup and migration into BEMO will be carried out by Party B; while the collection of numerical data will be done by Party A. The preparation of data should begin from the first day of the project. 3.9 Bên B đào tạo người sử dụng chính (chủ chốt) trong thành phần đội dự án của Bên A tại công ty do Bên A chỉ định hoặc đào tạo tập trung tương ứng theo thời gian triển khai toàn dự án. Đào tạo người dùng cuối sau thời gian đào tạo tập trung do Bên A thực hiện nếu bên A mua gói “User Manual” (Gói hướng dẫn sử dụng, đào tạo tập trung 1 buổi)\nTrường hợp Bên A yêu cầu Bên B thực hiện đào tạo người dùng cuối sau thời gian đào tạo tập trung, Bên A phải thanh toán phí đào tạo với đơn giá 20$/h/ ngày. Cơ sở vật chất cho đào tạo do Bên A cung cấp. \nParty B will train the key users within Party A’s project team at the company designated by Party A or provide centralized training in accordance with the project timeline. End-user training after the centralized training will be carried out by Party A.\nIf Party A requires Party B to conduct end-user training after the centralized training period, Party A will pay training fees at a rate of $20/hour/day. The training facilities will be provided by Party A 3.10 Bên B sẽ không chịu trách nhiệm về thời gian chậm trễ hoặc gia tăng khối lượng công việc (nếu có) do các quyết định, phê duyệt, cung cấp thông tin, thực hiện công việc hoặc nhân lực tham gia không kịp thời từ phía Bên A, hoặc do các phát sinh ngoài phạm vi khác từ phía Bên A. Trong trường hợp có sự chậm trễ hoặc phát sinh thêm này, Bên B sẽ cố gắng sắp xếp lại kế hoạch thực hiện công việc của dự án và có thể yêu cầu chi phí bổ sung từ Bên A trong trường hợp cần thiết (do thời gian hoặc công việc tăng thêm) theo mức phí của dịch vụ phát triển thêm (customization)\nParty B will not be responsible for any delays or increases in the scope of work (if any) caused by delays in decisions, approvals, provision of information, execution of tasks, or the timely involvement of personnel from Party A, or any other issues outside the agreed scope caused by Party A. In the event of such delays or additional developments, Party B will make efforts to adjust the project implementation plan and may request additional fees from Party A if necessary (due to extra time or work) at the rate for customization services. 3. Thay đổi và điều chỉnh (Changes and Adjustments)\nMọi yêu cầu thay đổi sau khi hoàn tất kiểm tra chấp thuận sẽ được đưa vào phạm vi của một dự án khác tách biệt và sẽ được cân nhắc thực hiện bởi Bên A và Bên B sau.\nAny change requests after the approval testing is completed will be considered as part of a separate project and will be considered for implementation by Party A and Party B at a later stage.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1980
+            ],
+            [
+              800,
+              1980
+            ],
+            [
+              800,
+              2000
+            ],
+            [
+              0,
+              2000
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 10 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a2f6b7d2",
+      "type": "Table",
+      "content": "{'headers': ['3.1', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.'], 'rows': [{'3.1': '3.2', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': 'Bên B sẽ thực hiện dự án bằng nỗ lực tối đa nhằm đạt được những mốc công việc và thời gian quy định trong phạm vi dự án, trong đó Bên B đã cung cấp cho Bên A những ước tính về chi phí, thời gian thực hiện dự án hoặc nguồn lực cần thiết cho các dịch vụ, những ước tính đó được tính toán trên cơ sở những thông tin do Bên A cung cấp. Trường hợp có thay đổi về thời gian, yêu cầu dự án, Bên A phải thông báo cho Bên B trong các báo cáo tiến độ hàng tuần, hàng tháng hoặc sớm nhất có thể dựa vào độ ưu tiên và phức tạp của sự thay đổi.\\nParty B will carry out the project with maximum effort to achieve the work milestones and timeline specified within the project scope, for which Party B has provided Party A with estimates for project costs, execution time, or required resources for the services. These estimates are based on the information provided by Party A. In case of any changes to the timeline or project requirements, Party A must notify Party B in the weekly or monthly progress reports, or as soon as possible, depending on the priority and complexity of the change.'}, {'3.1': '3.3', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': \"Kế hoạch triển khai dự án  Trưởng Dự án của Bên B lập ra cần được sự chấp thuận trước của đại diện được chỉ định của Bên A.\\nThe project implementation plan prepared by Party B's Project Manager must be approved in advance by the designated representative of Party A.\"}, {'3.1': '3.5', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': \"Bên B cam kết đảm bảo ổn định về nhân sự trong suốt thời gian triển khai và hỗ trợ của dự án. Trong trường hợp bất khả kháng có sự thay đổi thành viên dự án thì Bên B sẽ thông báo trước cho Bên A. Ngoài ra Bên A có quyền đề xuất thay đổi nhân lực tư vấn của Bên B nếu trong quá trình triển khai nhân lực tư vấn Bên B không đáp ứng được yêu cầu công việc thực tế triển khai.\\nParty B commits to ensuring personnel stability throughout the project implementation and support period. In the event of an unavoidable change in project team members, Party B will notify Party A in advance. Additionally, Party A has the right to propose changes to Party B's consulting staff if, during the implementation process, Party B’s personnel fail to meet the practical requirements of the project.\"}, {'3.1': '3.6', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': 'Bên B cam kết đảm bảo tuân thủ quyền sở hữu trí tuệ liên quan mà Bên B sử dụng trong khi triển khai dự án và giữ cho Bên A không bị phương hại vì bất cứ lý do gì liên quan đến việc vi phạm quyền sở hữu trí tuệ (nếu có) của Bên B.\\nParty B commits to ensuring compliance with the intellectual property rights related to any materials used during the project implementation and will hold Party A harmless from any harm or liability arising from any potential intellectual property violations (if any) by Party B.'}, {'3.1': '3.7', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': 'Bên B có trách nhiệm thực hiện đúng nội dung công việc và tiến độ trong phạm vi chức năng của dự án được liệt kê theo các Phụ lục đính kèm, trong trường hợp có yêu cầu phát triển thêm các báo cáo, biểu mẫu thì sẽ tính theo mức phí của dịch vụ phát triển thêm (customization).\\nParty B is responsible for carrying out the tasks and meeting the timeline within the scope of the project functions listed in the attached appendices. In case of any additional requests for reports or forms, these will be charged according to the fee for additional development (customization) services'}, {'3.1': '3.8', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': 'Chuyển đổi dữ liệu bao gồm chuyển đổi dữ liệu chủ (như thông tin sản phẩm, khách hàng, nhà cung cấp, nhân viên, hợp đồng…) và số dư đầu kỳ, không bao gồm dữ liệu lịch sử. Cụ thể: phần cấu trúc dữ liệu và chuyển dữ liệu vào BEMO sẽ do Bên B thực hiện; phần thông tin số liệu sẽ do Bên A thu thập. Việc chuẩn bị số liệu cần được bắt đầu thực hiện ngay từ ngày đầu tiên của dự án.\\nData migration includes the conversion of master data (such as product information, customer data, suppliers, employees, contracts, etc.) and opening balances, excluding historical data. Specifically, the data structure setup and migration into BEMO will be carried out by Party B; while the collection of numerical data will be done by Party A. The preparation of data should begin from the first day of the project.'}, {'3.1': '3.9', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': 'Bên B đào tạo người sử dụng chính (chủ chốt) trong thành phần đội dự án của Bên A tại công ty do Bên A chỉ định hoặc đào tạo tập trung tương ứng theo thời gian triển khai toàn dự án. Đào tạo người dùng cuối sau thời gian đào tạo tập trung do Bên A thực hiện nếu bên A mua gói “User Manual” (Gói hướng dẫn sử dụng, đào tạo tập trung 1 buổi)\\nTrường hợp Bên A yêu cầu Bên B thực hiện đào tạo người dùng cuối sau thời gian đào tạo tập trung, Bên A phải thanh toán phí đào tạo với đơn giá 20$/h/ ngày. Cơ sở vật chất cho đào tạo do Bên A cung cấp. \\nParty B will train the key users within Party A’s project team at the company designated by Party A or provide centralized training in accordance with the project timeline. End-user training after the centralized training will be carried out by Party A.\\nIf Party A requires Party B to conduct end-user training after the centralized training period, Party A will pay training fees at a rate of $20/hour/day. The training facilities will be provided by Party A'}, {'3.1': '3.10', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': 'Bên B sẽ không chịu trách nhiệm về thời gian chậm trễ hoặc gia tăng khối lượng công việc (nếu có) do các quyết định, phê duyệt, cung cấp thông tin, thực hiện công việc hoặc nhân lực tham gia không kịp thời từ phía Bên A, hoặc do các phát sinh ngoài phạm vi khác từ phía Bên A. Trong trường hợp có sự chậm trễ hoặc phát sinh thêm này, Bên B sẽ cố gắng sắp xếp lại kế hoạch thực hiện công việc của dự án và có thể yêu cầu chi phí bổ sung từ Bên A trong trường hợp cần thiết (do thời gian hoặc công việc tăng thêm) theo mức phí của dịch vụ phát triển thêm (customization)\\nParty B will not be responsible for any delays or increases in the scope of work (if any) caused by delays in decisions, approvals, provision of information, execution of tasks, or the timely involvement of personnel from Party A, or any other issues outside the agreed scope caused by Party A. In the event of such delays or additional developments, Party B will make efforts to adjust the project implementation plan and may request additional fees from Party A if necessary (due to extra time or work) at the rate for customization services.'}, {'3.1': '3.', 'Bên B có trách nhiệm cung cấp và đảm bảo chất lượng của phần mềm và các giải pháp, dịch vụ để triển khai ứng dụng BEMO cho Bên A theo đúng Phạm vi và Thời gian triển khai được quy định trong Hợp đồng và các Phụ lục đính kèm.\\nParty B is responsible for providing and ensuring the quality of the software, solutions, and services to implement the BEMO application for Party A in accordance with the Scope and Implementation Timeline specified in the Contract and its attached Appendices.': 'Thay đổi và điều chỉnh (Changes and Adjustments)\\nMọi yêu cầu thay đổi sau khi hoàn tất kiểm tra chấp thuận sẽ được đưa vào phạm vi của một dự án khác tách biệt và sẽ được cân nhắc thực hiện bởi Bên A và Bên B sau.\\nAny change requests after the approval testing is completed will be considered as part of a separate project and will be considered for implementation by Party A and Party B at a later stage.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              1980
+            ],
+            [
+              800,
+              1980
+            ],
+            [
+              800,
+              2000
+            ],
+            [
+              0,
+              2000
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 10 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_77b26c6a",
+      "type": "Table",
+      "content": "4.1 Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project. 4.2 Bên A cần nêu rõ ít nhất một người có quyền ra quyết định (ở các phòng ban khác nhau) và người ra quyết định cuối cùng xuyên suốt quá trình hợp tác. Những người này sẽ theo dõi tiến độ, chất lượng dự án và có quyền quyết định nhằm đảm bảo xử lý thông tin trong vòng chậm nhất ba (03) ngày làm việc.\nParty A must designate at least one decision-maker (from different departments) and the final decision-maker throughout the collaboration process. These individuals will monitor the project's progress and quality and have the authority to make decisions to ensure that information is processed within a maximum of three (03) working days. 4.3 Nhóm dự án Bên A cần được bổ nhiệm chặt chẽ theo kế hoạch của dự án. Các thành viên được bổ nhiệm dành thời gian phù hợp làm việc cùng dự án theo đúng phương pháp và kế hoạch triển khai trong suốt quá trình thực hiện dự án. Các thành viên cần có kiến thức tốt về các lĩnh vực nghiệp vụ liên quan, có khả năng kiểm nghiệm các quy trình và kết quả. Bên B sẽ thực hiện đánh giá sự sẵn sàng của nhóm dự án Bên A và có thể đề xuất thay đổi, bổ sung nhân sự hoặc các bước chuẩn bị khác để đảm bảo đúng yêu cầu về nhân sự tham gia dự án.\nParty A's project team must be appointed in accordance with the project plan. The appointed members should allocate appropriate time to work on the project, following the implementation methodology and plan throughout the project execution. The team members should have a strong knowledge of the relevant business areas and the ability to evaluate processes and results. Party B will assess the readiness of Party A's project team and may suggest changes, additions to personnel, or other preparatory steps to ensure the project team meets the required personnel standards for the project. 4.4 Ban Lãnh Đạo/Người có quyền quyết định của Bên A sẽ giữ vai trò chính trong việc hoạch định nguồn lực, đưa ra phương hướng chỉ đạo cho nhóm dự án trong các vấn đề ra quyết định, lập kế hoạch và quản lý phạm vi công việc của Dự án.\nThe Leadership/Decision-Makers of Party A will play a key role in resource planning and providing strategic direction for the project team in decision-making, planning, and managing the project’s scope of work. 4.5 Bên A có trách nhiệm kiểm nghiệm và phê duyệt các quy trình nghiệp vụ được hiện thực trong hệ thống BEMO theo đúng kế hoạch dự án đã được đồng thuận giữa Hai Bên.\nParty A is responsible for testing and approving the business processes implemented in the BEMO system in accordance with the project plan agreed upon by both Parties. 4.6 Kiến trúc phần mềm hiện tại được thiết kế để hỗ trợ tối đa 800 người dùng. Việc điều chỉnh cấu hình máy chủ có thể được thực hiện linh hoạt để đáp ứng quy mô từ 100, 200 người dùng trở lên, tùy theo nhu cầu thực tế của Khách hàng. \nTuy nhiên, trong trường hợp số lượng người dùng vượt quá 800, việc thay đổi cấu hình máy chủ sẽ không còn đáp ứng đủ, mà cần điều chỉnh và nâng cấp kiến trúc phần mềm. Các giải pháp cụ thể và chi phí liên quan đến sự thay đổi trên sẽ được thỏa thuận riêng và ghi nhận trong Phụ lục hợp đồng theo yêu cầu của Khách hàng.\nThe current software architecture is designed to support a maximum of 800 users. Server configuration adjustments can be flexibly made to accommodate a scale of 100, 200 users, or more, depending on the Customer’s actual needs.\nHowever, if the number of users exceeds 800, server configuration changes alone will no longer be sufficient, and adjustments and upgrades to the software architecture will be required. Specific solutions and related costs for such changes will be separately agreed upon and documented in a Contract Appendix based on the Customer’s request. 4.7 Bên A có trách nhiệm cung cấp đầy đủ các thông tin, kịp thời dữ liệu đảm bảo cho việc phát triển phần mềm được thực hiện nhanh chóng, thuận lợi đạt kết quả. Hợp tác cùng Bên B xem, chỉnh sửa, duyệt phần mềm demo đúng tiến độ. Sau khi phần mềm demo được duyệt, Bên A không được yêu cầu Bên B chỉnh sửa lại trừ trường hợp các bên có thỏa thuận khác. \nParty A is responsible for providing complete and timely information and data to ensure the software development process is carried out quickly and efficiently. Party A will cooperate with Party B to review, edit, and approve the demo software on schedule. Once the demo software is approved, Party A cannot request Party B to make further changes, unless otherwise agreed by both parties 4.8 Bên A bổ nhiệm nhân sự cần thiết với thời gian phù hợp (tương đương ít nhất 50% thời gian làm việc mỗi ngày làm việc) cùng tham gia với Bên B trong suốt thời gian thực hiện dự án.\nParty A will appoint the necessary personnel for an appropriate amount of time (equivalent to at least 50% of their working hours each day) to work alongside Party B throughout the duration of the project.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2020
+            ],
+            [
+              800,
+              2020
+            ],
+            [
+              800,
+              2040
+            ],
+            [
+              0,
+              2040
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 8 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d0240993",
+      "type": "Table",
+      "content": "{'headers': ['4.1', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\"], 'rows': [{'4.1': '4.2', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\": \"Bên A cần nêu rõ ít nhất một người có quyền ra quyết định (ở các phòng ban khác nhau) và người ra quyết định cuối cùng xuyên suốt quá trình hợp tác. Những người này sẽ theo dõi tiến độ, chất lượng dự án và có quyền quyết định nhằm đảm bảo xử lý thông tin trong vòng chậm nhất ba (03) ngày làm việc.\\nParty A must designate at least one decision-maker (from different departments) and the final decision-maker throughout the collaboration process. These individuals will monitor the project's progress and quality and have the authority to make decisions to ensure that information is processed within a maximum of three (03) working days.\"}, {'4.1': '4.3', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\": \"Nhóm dự án Bên A cần được bổ nhiệm chặt chẽ theo kế hoạch của dự án. Các thành viên được bổ nhiệm dành thời gian phù hợp làm việc cùng dự án theo đúng phương pháp và kế hoạch triển khai trong suốt quá trình thực hiện dự án. Các thành viên cần có kiến thức tốt về các lĩnh vực nghiệp vụ liên quan, có khả năng kiểm nghiệm các quy trình và kết quả. Bên B sẽ thực hiện đánh giá sự sẵn sàng của nhóm dự án Bên A và có thể đề xuất thay đổi, bổ sung nhân sự hoặc các bước chuẩn bị khác để đảm bảo đúng yêu cầu về nhân sự tham gia dự án.\\nParty A's project team must be appointed in accordance with the project plan. The appointed members should allocate appropriate time to work on the project, following the implementation methodology and plan throughout the project execution. The team members should have a strong knowledge of the relevant business areas and the ability to evaluate processes and results. Party B will assess the readiness of Party A's project team and may suggest changes, additions to personnel, or other preparatory steps to ensure the project team meets the required personnel standards for the project.\"}, {'4.1': '4.4', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\": 'Ban Lãnh Đạo/Người có quyền quyết định của Bên A sẽ giữ vai trò chính trong việc hoạch định nguồn lực, đưa ra phương hướng chỉ đạo cho nhóm dự án trong các vấn đề ra quyết định, lập kế hoạch và quản lý phạm vi công việc của Dự án.\\nThe Leadership/Decision-Makers of Party A will play a key role in resource planning and providing strategic direction for the project team in decision-making, planning, and managing the project’s scope of work.'}, {'4.1': '4.5', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\": 'Bên A có trách nhiệm kiểm nghiệm và phê duyệt các quy trình nghiệp vụ được hiện thực trong hệ thống BEMO theo đúng kế hoạch dự án đã được đồng thuận giữa Hai Bên.\\nParty A is responsible for testing and approving the business processes implemented in the BEMO system in accordance with the project plan agreed upon by both Parties.'}, {'4.1': '4.6', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\": 'Kiến trúc phần mềm hiện tại được thiết kế để hỗ trợ tối đa 800 người dùng. Việc điều chỉnh cấu hình máy chủ có thể được thực hiện linh hoạt để đáp ứng quy mô từ 100, 200 người dùng trở lên, tùy theo nhu cầu thực tế của Khách hàng. \\nTuy nhiên, trong trường hợp số lượng người dùng vượt quá 800, việc thay đổi cấu hình máy chủ sẽ không còn đáp ứng đủ, mà cần điều chỉnh và nâng cấp kiến trúc phần mềm. Các giải pháp cụ thể và chi phí liên quan đến sự thay đổi trên sẽ được thỏa thuận riêng và ghi nhận trong Phụ lục hợp đồng theo yêu cầu của Khách hàng.\\nThe current software architecture is designed to support a maximum of 800 users. Server configuration adjustments can be flexibly made to accommodate a scale of 100, 200 users, or more, depending on the Customer’s actual needs.\\nHowever, if the number of users exceeds 800, server configuration changes alone will no longer be sufficient, and adjustments and upgrades to the software architecture will be required. Specific solutions and related costs for such changes will be separately agreed upon and documented in a Contract Appendix based on the Customer’s request.'}, {'4.1': '4.7', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\": 'Bên A có trách nhiệm cung cấp đầy đủ các thông tin, kịp thời dữ liệu đảm bảo cho việc phát triển phần mềm được thực hiện nhanh chóng, thuận lợi đạt kết quả. Hợp tác cùng Bên B xem, chỉnh sửa, duyệt phần mềm demo đúng tiến độ. Sau khi phần mềm demo được duyệt, Bên A không được yêu cầu Bên B chỉnh sửa lại trừ trường hợp các bên có thỏa thuận khác. \\nParty A is responsible for providing complete and timely information and data to ensure the software development process is carried out quickly and efficiently. Party A will cooperate with Party B to review, edit, and approve the demo software on schedule. Once the demo software is approved, Party A cannot request Party B to make further changes, unless otherwise agreed by both parties'}, {'4.1': '4.8', \"Theo yêu cầu của Bên B, Bên A sẽ cung cấp cho Bên B tất cả những thông tin, tài liệu đặc biệt liên quan đến yêu cầu của bên A một cách rõ ràng và cụ thể, đồng thời cho phép Bên B sử dụng nguồn dữ liệu và các tiện ích hợp lý của Bên A để thực hiện dự án một cách hiệu quả và tối ưu nhất. Bên A sẽ thông báo trong thời gian sớm nhất cho Bên B ngay khi Bên A dự đoán được bất cứ sự thay đổi nào ảnh hưởng đến phạm vi hoặc thời gian thực hiện dự án.\\nAs requested by Party B, Party A will provide all relevant information and documents specifically related to Party A's requirements in a clear and detailed manner. Party A will also allow Party B to use Party A's data sources and reasonable tools to execute the project as effectively and optimally as possible. Party A will notify Party B as soon as possible if any changes are anticipated that may affect the scope or timeline of the project.\": 'Bên A bổ nhiệm nhân sự cần thiết với thời gian phù hợp (tương đương ít nhất 50% thời gian làm việc mỗi ngày làm việc) cùng tham gia với Bên B trong suốt thời gian thực hiện dự án.\\nParty A will appoint the necessary personnel for an appropriate amount of time (equivalent to at least 50% of their working hours each day) to work alongside Party B throughout the duration of the project.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2020
+            ],
+            [
+              800,
+              2020
+            ],
+            [
+              800,
+              2040
+            ],
+            [
+              0,
+              2040
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 8 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f3cdbdd7",
+      "type": "Table",
+      "content": "5.1 Bên A sẽ thanh toán cho Bên B chi phí mua gói phát triển hệ thống & chỉnh sửa theo yêu cầu đặc thù, chi tiết công việc được thể hiện tại Phụ lục I đính kèm.\nParty A will make payments to Party B for the cost of purchasing the system development package and custom modifications based on specific requirements, with the detailed scope of work outlined in Appendix I attached.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2060
+            ],
+            [
+              800,
+              2060
+            ],
+            [
+              800,
+              2080
+            ],
+            [
+              0,
+              2080
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 1 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6d5ff39a",
+      "type": "Table",
+      "content": "5.2 Hình thức thanh toán: Chuyển khoản \nPayment method: Through bank transfer \nTiền tệ/Currency: VND\nThông tin tài khoản/Bank account information:\nTên ngân hàng/Bank name: Vietnam Technological and Commercial Joint Stock Bank (TECHCOMBANK)\nMã ngân hàng/Swift code: VTCBVNVX\nTên tài khoản/Account name: BAP IT CO.,JSC\nSố tài khoản/Account number: 19130219669013\nĐịa chỉ/Address: 244-248 NGUYEN VAN LINH, HAI CHAU, DA NANG, VIETNAM\nBank Tel: (+84) (0511) 365 5118\nBank Fax :(+84) (0511) 365 5455",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2080
+            ],
+            [
+              800,
+              2080
+            ],
+            [
+              800,
+              2100
+            ],
+            [
+              0,
+              2100
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 1 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_0b5ad7c5",
+      "type": "Table",
+      "content": "6.1 Bên B cam kết bảo mật các thông tin, dữ liệu, quy trình, bí mật kinh doanh… có liên quan đến Bên A và hoạt động kinh doanh của Bên A, cũng như các chi tiết của Hợp đồng này; không sử dụng các thông tin nêu trên cho bất cứ mục đích nào khác dưới bất kỳ hình thức nào mà không được sự đồng ý bằng văn bản trước đó của đại diện hợp pháp của Bên A.\nParty B commits to keeping confidential all information, data, processes, business secrets, etc., related to Party A and Party A's business operations, as well as the details of this Contract. Party B will not use the aforementioned information for any other purpose or in any form without the prior written consent of Party A's authorized representative. 6.2 Bên A cam kết bảo mật các thông tin, dữ liệu, quy trình, mã nguồn chương trình, bí mật kinh doanh có liên quan đến Bên B và hoạt động kinh doanh của Bên B, cũng\nnhư các chi tiết của Hợp đồng này; không sử dụng các thông tin nêu trên cho bất cứ mục đích nào khác dưới bất kỳ hình thức nào mà không được sự đồng ý bằng văn bản trước đó của đại diện hợp pháp của Bên B.\nParty A commits to keeping confidential all information, data, processes, program source code, business secrets, etc., related to Party B and Party B's business operations, as well as the details of this Contract. Party A will not use the aforementioned information for any other purpose or in any form without the prior written consent of Party B's authorized representative. 6.3 Thỏa Thuận Bảo Mật Song Phương (Non-Disclosure Agreement) được ký kết là cam kết bảo mật chính thức giữa Hai Bên trong quá trình hợp tác, bao gồm cả phạm vi của Hợp đồng này.\nThe Mutual Non-Disclosure Agreement (NDA) signed is the official confidentiality commitment between the two parties during the collaboration, including the scope of this Contract.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2100
+            ],
+            [
+              800,
+              2100
+            ],
+            [
+              800,
+              2120
+            ],
+            [
+              0,
+              2120
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_3d06cd47",
+      "type": "Table",
+      "content": "{'headers': ['6.1', \"Bên B cam kết bảo mật các thông tin, dữ liệu, quy trình, bí mật kinh doanh… có liên quan đến Bên A và hoạt động kinh doanh của Bên A, cũng như các chi tiết của Hợp đồng này; không sử dụng các thông tin nêu trên cho bất cứ mục đích nào khác dưới bất kỳ hình thức nào mà không được sự đồng ý bằng văn bản trước đó của đại diện hợp pháp của Bên A.\\nParty B commits to keeping confidential all information, data, processes, business secrets, etc., related to Party A and Party A's business operations, as well as the details of this Contract. Party B will not use the aforementioned information for any other purpose or in any form without the prior written consent of Party A's authorized representative.\"], 'rows': [{'6.1': '6.2', \"Bên B cam kết bảo mật các thông tin, dữ liệu, quy trình, bí mật kinh doanh… có liên quan đến Bên A và hoạt động kinh doanh của Bên A, cũng như các chi tiết của Hợp đồng này; không sử dụng các thông tin nêu trên cho bất cứ mục đích nào khác dưới bất kỳ hình thức nào mà không được sự đồng ý bằng văn bản trước đó của đại diện hợp pháp của Bên A.\\nParty B commits to keeping confidential all information, data, processes, business secrets, etc., related to Party A and Party A's business operations, as well as the details of this Contract. Party B will not use the aforementioned information for any other purpose or in any form without the prior written consent of Party A's authorized representative.\": \"Bên A cam kết bảo mật các thông tin, dữ liệu, quy trình, mã nguồn chương trình, bí mật kinh doanh có liên quan đến Bên B và hoạt động kinh doanh của Bên B, cũng\\nnhư các chi tiết của Hợp đồng này; không sử dụng các thông tin nêu trên cho bất cứ mục đích nào khác dưới bất kỳ hình thức nào mà không được sự đồng ý bằng văn bản trước đó của đại diện hợp pháp của Bên B.\\nParty A commits to keeping confidential all information, data, processes, program source code, business secrets, etc., related to Party B and Party B's business operations, as well as the details of this Contract. Party A will not use the aforementioned information for any other purpose or in any form without the prior written consent of Party B's authorized representative.\"}, {'6.1': '6.3', \"Bên B cam kết bảo mật các thông tin, dữ liệu, quy trình, bí mật kinh doanh… có liên quan đến Bên A và hoạt động kinh doanh của Bên A, cũng như các chi tiết của Hợp đồng này; không sử dụng các thông tin nêu trên cho bất cứ mục đích nào khác dưới bất kỳ hình thức nào mà không được sự đồng ý bằng văn bản trước đó của đại diện hợp pháp của Bên A.\\nParty B commits to keeping confidential all information, data, processes, business secrets, etc., related to Party A and Party A's business operations, as well as the details of this Contract. Party B will not use the aforementioned information for any other purpose or in any form without the prior written consent of Party A's authorized representative.\": 'Thỏa Thuận Bảo Mật Song Phương (Non-Disclosure Agreement) được ký kết là cam kết bảo mật chính thức giữa Hai Bên trong quá trình hợp tác, bao gồm cả phạm vi của Hợp đồng này.\\nThe Mutual Non-Disclosure Agreement (NDA) signed is the official confidentiality commitment between the two parties during the collaboration, including the scope of this Contract.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2100
+            ],
+            [
+              800,
+              2100
+            ],
+            [
+              800,
+              2120
+            ],
+            [
+              0,
+              2120
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_4574250b",
+      "type": "Table",
+      "content": "Bên B cam kết các sản phẩm mà Bên B cung cấp cho Bên A là các sản phẩm trí tuệ mà Bên B sở hữu hoàn toàn, nếu như có xảy ra tranh chấp nào với một đối tác thứ ba về các sản phẩm mà Bên B cung cấp cho Bên A thì Bên B sẽ chịu trách nhiệm giải quyết hoàn toàn và bồi thường toàn bộ thiệt hại có liên quan cho Bên A cũng như Bên thứ ba bị thiệt hại, Bên A không chịu trách nhiệm gì về các tranh chấp này.\nParty B commits that the products provided to Party A are intellectual property fully owned by Party B. In the event of any disputes with a third party regarding the products provided to Party A, Party B will be fully responsible for resolving the dispute and compensating all related damages to both Party A and the affected third party. Party A will not bear any responsibility for these disputes.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2140
+            ],
+            [
+              800,
+              2140
+            ],
+            [
+              800,
+              2160
+            ],
+            [
+              0,
+              2160
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 1 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c59627d8",
+      "type": "Table",
+      "content": "8.1 Bên A và Bên B thừa nhận và thỏa thuận rằng mỗi bên đã đầu tư nhiều thời gian và chi phí để tuyển dụng, đào tạo và duy trì nhân viên và tư vấn của hai bên. Nếu Bên A tuyển dụng nhân sự hoặc tư vấn viên của Bên B, và ngược lại, vì nhân sự hoặc tư vấn đó đang tham gia hợp đồng này và trong thời gian thực hiện hợp đồng này, bên tuyển dụng sẽ có lợi và gây thiệt hại cho bên kia. Do đó, nếu Bên A hay Bên B, trong thời gian thực hiện Hợp đồng và trong vòng 360 ngày kể từ ngày hợp đồng này chấm dứt, có tuyển dụng bất kỳ nhân sự hoặc tư vấn của bên kia có tham gia vào dự án thì bên tuyển dụng phải bồi thường cho bên bị thiệt hại số tiền tương đương với 12 tháng lương của người được thuê kể từ khi nhân viên đó chính thức vào công ty làm việc dưới bất kỳ hình thức nào như hợp đồng thử việc, chính thức, hợp đồng cộng tác viên trong vòng 1 tháng trước khi việc tuyển dụng bắt đầu. \nParty A and Party B acknowledge and agree that each party has invested significant time and cost in recruiting, training, and maintaining their employees and consultants. If Party A hires an employee or consultant of Party B, or vice versa, because the employee or consultant is involved in this contract and during the contract period, the hiring party will benefit and cause harm to the other party. Therefore, if either Party A or Party B hires any employee or consultant of the other party who has participated in the project, during the term of this Agreement and within 360 days from the termination of this Agreement, the hiring party must compensate the other party with an amount equivalent to 12 months' salary of the hired person based on the last month's salary prior to their employment under any form, such as probation, permanent, or contract, within one (01) month before the employee officially starts working with the hiring party.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2160
+            ],
+            [
+              800,
+              2160
+            ],
+            [
+              800,
+              2180
+            ],
+            [
+              0,
+              2180
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 1 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_852808af",
+      "type": "Table",
+      "content": "9.1 Chi phí nêu ở Điều 5 mục 5.1 tương ứng với tổng thời gian Dự án theo kế hoạch được hai Bên thống nhất. Trong trường hợp thời gian Dự án bị kéo dài \n\nThe costs mentioned in Article 5, Section 5.1 correspond to the total project duration as agreed upon by both parties. In the event that the project timeline is extended due to Party's be responsible for any additional incurred costs   9. Điều khoản phạt không áp dụng cho trường hợp bất khả kháng hoặc thỏa thuận khác được hai bên đồng ý bằng văn bản.\nThe penalty clause do not apply in cases of force majeure or any other agreement mutually accepted by both parties in writing.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2180
+            ],
+            [
+              800,
+              2180
+            ],
+            [
+              800,
+              2200
+            ],
+            [
+              0,
+              2200
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e1686416",
+      "type": "Table",
+      "content": "{'headers': ['9.1', \"Chi phí nêu ở Điều 5 mục 5.1 tương ứng với tổng thời gian Dự án theo kế hoạch được hai Bên thống nhất. Trong trường hợp thời gian Dự án bị kéo dài \\n\\nThe costs mentioned in Article 5, Section 5.1 correspond to the total project duration as agreed upon by both parties. In the event that the project timeline is extended due to Party's be responsible for any additional incurred costs\"], 'rows': [{'9.1': '', \"Chi phí nêu ở Điều 5 mục 5.1 tương ứng với tổng thời gian Dự án theo kế hoạch được hai Bên thống nhất. Trong trường hợp thời gian Dự án bị kéo dài \\n\\nThe costs mentioned in Article 5, Section 5.1 correspond to the total project duration as agreed upon by both parties. In the event that the project timeline is extended due to Party's be responsible for any additional incurred costs\": ''}, {'9.1': '9.', \"Chi phí nêu ở Điều 5 mục 5.1 tương ứng với tổng thời gian Dự án theo kế hoạch được hai Bên thống nhất. Trong trường hợp thời gian Dự án bị kéo dài \\n\\nThe costs mentioned in Article 5, Section 5.1 correspond to the total project duration as agreed upon by both parties. In the event that the project timeline is extended due to Party's be responsible for any additional incurred costs\": 'Điều khoản phạt không áp dụng cho trường hợp bất khả kháng hoặc thỏa thuận khác được hai bên đồng ý bằng văn bản.\\nThe penalty clause do not apply in cases of force majeure or any other agreement mutually accepted by both parties in writing.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2180
+            ],
+            [
+              800,
+              2180
+            ],
+            [
+              800,
+              2200
+            ],
+            [
+              0,
+              2200
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_cb27b65d",
+      "type": "Table",
+      "content": "10.1 Tạm dừng Hợp đồng (Contract Suspension):\n10.1.1 Các trường hợp tạm dừng thực hiện Hợp đồng (Circumstances for suspending the execution of the Contract):\nDo lỗi Bên A hoặc Bên B gây ra do không thực hiện đúng các nghĩa vụ theo như Điều 3 và Điều 4 của Hợp đồng này;\nDue to the fault of Party A or Party B for not fulfilling their obligations as specified in Clause 3 and Clause 4 of this Contract;\nCác trường hợp bất khả kháng;\nForce majeure cases;\n10.1.2 Một bên có quyền quyết định tạm dừng Hợp đồng do lỗi của bên kia gây ra hoặc bất khả kháng, nhưng phải thông báo cho bên kia biết trước 15 ngày bằng văn bản và cùng bàn bạc giải quyết để tiếp tục thực hiện đúng Hợp đồng đã ký kết. Trường hợp không thông báo mà việc tạm dừng gây thiệt hại thì phải bồi thường cho bên thiệt hại.\nOne party has the right to decide to suspend the Contract due to the fault of the other party or force majeure but must notify the other party in writing 15 days in advance and discuss a resolution to continue performing the signed Contract. In case of suspension without prior notification, causing damage, the suspending party must compensate the harmed party.\n10.2.3 Thời gian và mức đền bù thiệt hại do tạm dừng Hợp đồng do hai bên thỏa thuận để khắc phục.\nThe duration and the compensation for damages caused by the suspension of the Contract will be agreed upon by both parties in order to remedy the situation. 10.2 Hủy bỏ Hợp đồng (Contract Cancellation): \n10.2.1 Điều kiện hủy bỏ Hợp đồng (Conditions for Contract Cancellation): \nBên A có quyền hủy bỏ Hợp đồng trong các trường hợp sau:\nParty A has the right to  the Contract in the following cases:\nSau 15 ngày kể từ ngày Bên A gửi thông báo cho Bên B về các sai sót hoặc chậm trễ nghiêm trọng của Bên B trong việc thực hiện các nghĩa vụ đã cam kết trong Hợp đồng mà Bên B không có biện pháp khắc phục, sửa chữa hoặc cố tình không sửa chữa;\nAfter 15 days from the date Party A sends a notification to Party B regarding serious errors or delays by Party B in fulfilling the obligations committed under the Contract, and Party B has taken no corrective measures, failed to address the issues, or deliberately refused to remedy them;\nTrong trường hợp Bên B bị giải thể, phá sản hoặc bị cơ quan nhà nước có thẩm quyền đình chỉ hoạt động.\nIn the event that Party B is dissolved, declared bankrupt, or suspended from operations by a competent state authority.\nBên B có quyền hủy bỏ Hợp đồng trong trường hợp sau:\nParty B has the right to  the Contract in the following cases:\nSau 15 ngày kể từ ngày Bên B gửi thông báo cho Bên A về các sai sót hoặc chậm trễ của Bên A trong việc thực hiện các nghĩa vụ đã cam kết trong  Bên A không có biện pháp khắc phục, sửa chữa hoặc cố tình không sửa chữa\nAfter 15 days from the date Party B sends a notice to Party A regarding significant errors or delays by Party A in fulfilling its obligations under the contract, if Party A fails to take remedial actions or deliberately refuses to do so.\nBên A không thanh toán sau 15 ngày kể từ khi nhận được thông báo của bên B về các khoản chậm thanh toán theo quy định của Hợp đồng này.\nParty A fails to make payment within 15 days from the date of receiving Party B's notice regarding overdue payments as stipulated in this Contract.\n10.2.2 Hủy bỏ Hợp đồng (Contract Cancellation):\nMột bên có quyền hủy bỏ hợp đồng và không phải bồi thường thiệt hại khi bên kia vi phạm hợp đồng là điều kiện hủy bỏ mà hai bên đã thỏa thuận hoặc pháp luật có quy định. Bên vi phạm hợp đồng phải chịu phạt và bồi thường thiệt hại;\nA party has the right to  the contract without compensation for damages if the other party breaches the contract under the conditions agreed upon by both parties or as stipulated by law. The breaching party shall be subject to penalties and compensation for damage.\nBên hủy bỏ hợp đồng phải thông báo ngay cho bên kia biết về việc hủy bỏ, nếu không thông báo mà gây thiệt hại cho bên kia, thì bên hủy bỏ hợp đồng phải bồi thường;\nThe party  the contract must immediately notify the other party of the . Failure to  such notification, resulting in damage to the other party, will  the terminating party to compensate for the damage.\nKhi hợp đồng bị hủy bỏ thì hợp đồng không có hiệu lực từ thời điểm giao kết và các bên phải hoàn trả cho nhau tài sản đã nhận, nếu không hoàn trả được bằng tài sản thì hoàn trả bằng tiền.\nWhen the contract is , it will have no effect from the moment it was concluded, and the parties must return any assets they have received. If returning the assets is not possible, the return must be made in cash.\n10.2.3 Thời gian và mức đền bù thiệt hại do Hủy bỏ Hợp đồng do hai bên thỏa thuận để khắc phục.\nThe duration and amount of compensation for damages due to contract cancellation shall be agreed upon by both parties for resolution. 10.3 Chấm dứt hợp đồng (Contract Termination) \n\n\nHợp đồng đã được hoàn thành;\nThe contract has been completed;\nTheo thỏa thuận của các bên;\nAs agreed by both parties;\nđơn phương thông báo chấm dứt hợp đồng cho bên trước tối thiểu 15 ngày\n\nTrong trường hợp chấm dứt hợp đồng, hai bên có trách nhiệm thực hiện nghĩa vụ của mình đến thời điểm chấm dứt hợp đồng. Bên đã thực hiện nghĩa vụ có quyền yêu cầu bên kia thanh toán phần nghĩa vụ đã thực hiện. Trường hợp vi phạm thỏa thuận gây thiệt hại cho bên còn lại thì bên vi phạm có trách nhiệm bồi thường thiệt hại thực tế phát sinh.\nIn the event of contract termination, both parties are responsible for fulfilling their obligations up to the termination date. The party that has fulfilled its obligations has the right to request payment from the other party for the obligations already performed. In case of a breach causing damage to the other party, the breaching party is responsible for compensating the actual damages incurred.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2220
+            ],
+            [
+              800,
+              2220
+            ],
+            [
+              800,
+              2240
+            ],
+            [
+              0,
+              2240
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b58a4163",
+      "type": "Table",
+      "content": "{'headers': ['10.1', 'Tạm dừng Hợp đồng (Contract Suspension):\\n10.1.1 Các trường hợp tạm dừng thực hiện Hợp đồng (Circumstances for suspending the execution of the Contract):\\nDo lỗi Bên A hoặc Bên B gây ra do không thực hiện đúng các nghĩa vụ theo như Điều 3 và Điều 4 của Hợp đồng này;\\nDue to the fault of Party A or Party B for not fulfilling their obligations as specified in Clause 3 and Clause 4 of this Contract;\\nCác trường hợp bất khả kháng;\\nForce majeure cases;\\n10.1.2 Một bên có quyền quyết định tạm dừng Hợp đồng do lỗi của bên kia gây ra hoặc bất khả kháng, nhưng phải thông báo cho bên kia biết trước 15 ngày bằng văn bản và cùng bàn bạc giải quyết để tiếp tục thực hiện đúng Hợp đồng đã ký kết. Trường hợp không thông báo mà việc tạm dừng gây thiệt hại thì phải bồi thường cho bên thiệt hại.\\nOne party has the right to decide to suspend the Contract due to the fault of the other party or force majeure but must notify the other party in writing 15 days in advance and discuss a resolution to continue performing the signed Contract. In case of suspension without prior notification, causing damage, the suspending party must compensate the harmed party.\\n10.2.3 Thời gian và mức đền bù thiệt hại do tạm dừng Hợp đồng do hai bên thỏa thuận để khắc phục.\\nThe duration and the compensation for damages caused by the suspension of the Contract will be agreed upon by both parties in order to remedy the situation.'], 'rows': [{'10.1': '10.2', 'Tạm dừng Hợp đồng (Contract Suspension):\\n10.1.1 Các trường hợp tạm dừng thực hiện Hợp đồng (Circumstances for suspending the execution of the Contract):\\nDo lỗi Bên A hoặc Bên B gây ra do không thực hiện đúng các nghĩa vụ theo như Điều 3 và Điều 4 của Hợp đồng này;\\nDue to the fault of Party A or Party B for not fulfilling their obligations as specified in Clause 3 and Clause 4 of this Contract;\\nCác trường hợp bất khả kháng;\\nForce majeure cases;\\n10.1.2 Một bên có quyền quyết định tạm dừng Hợp đồng do lỗi của bên kia gây ra hoặc bất khả kháng, nhưng phải thông báo cho bên kia biết trước 15 ngày bằng văn bản và cùng bàn bạc giải quyết để tiếp tục thực hiện đúng Hợp đồng đã ký kết. Trường hợp không thông báo mà việc tạm dừng gây thiệt hại thì phải bồi thường cho bên thiệt hại.\\nOne party has the right to decide to suspend the Contract due to the fault of the other party or force majeure but must notify the other party in writing 15 days in advance and discuss a resolution to continue performing the signed Contract. In case of suspension without prior notification, causing damage, the suspending party must compensate the harmed party.\\n10.2.3 Thời gian và mức đền bù thiệt hại do tạm dừng Hợp đồng do hai bên thỏa thuận để khắc phục.\\nThe duration and the compensation for damages caused by the suspension of the Contract will be agreed upon by both parties in order to remedy the situation.': \"Hủy bỏ Hợp đồng (Contract Cancellation): \\n10.2.1 Điều kiện hủy bỏ Hợp đồng (Conditions for Contract Cancellation): \\nBên A có quyền hủy bỏ Hợp đồng trong các trường hợp sau:\\nParty A has the right to  the Contract in the following cases:\\nSau 15 ngày kể từ ngày Bên A gửi thông báo cho Bên B về các sai sót hoặc chậm trễ nghiêm trọng của Bên B trong việc thực hiện các nghĩa vụ đã cam kết trong Hợp đồng mà Bên B không có biện pháp khắc phục, sửa chữa hoặc cố tình không sửa chữa;\\nAfter 15 days from the date Party A sends a notification to Party B regarding serious errors or delays by Party B in fulfilling the obligations committed under the Contract, and Party B has taken no corrective measures, failed to address the issues, or deliberately refused to remedy them;\\nTrong trường hợp Bên B bị giải thể, phá sản hoặc bị cơ quan nhà nước có thẩm quyền đình chỉ hoạt động.\\nIn the event that Party B is dissolved, declared bankrupt, or suspended from operations by a competent state authority.\\nBên B có quyền hủy bỏ Hợp đồng trong trường hợp sau:\\nParty B has the right to  the Contract in the following cases:\\nSau 15 ngày kể từ ngày Bên B gửi thông báo cho Bên A về các sai sót hoặc chậm trễ của Bên A trong việc thực hiện các nghĩa vụ đã cam kết trong  Bên A không có biện pháp khắc phục, sửa chữa hoặc cố tình không sửa chữa\\nAfter 15 days from the date Party B sends a notice to Party A regarding significant errors or delays by Party A in fulfilling its obligations under the contract, if Party A fails to take remedial actions or deliberately refuses to do so.\\nBên A không thanh toán sau 15 ngày kể từ khi nhận được thông báo của bên B về các khoản chậm thanh toán theo quy định của Hợp đồng này.\\nParty A fails to make payment within 15 days from the date of receiving Party B's notice regarding overdue payments as stipulated in this Contract.\\n10.2.2 Hủy bỏ Hợp đồng (Contract Cancellation):\\nMột bên có quyền hủy bỏ hợp đồng và không phải bồi thường thiệt hại khi bên kia vi phạm hợp đồng là điều kiện hủy bỏ mà hai bên đã thỏa thuận hoặc pháp luật có quy định. Bên vi phạm hợp đồng phải chịu phạt và bồi thường thiệt hại;\\nA party has the right to  the contract without compensation for damages if the other party breaches the contract under the conditions agreed upon by both parties or as stipulated by law. The breaching party shall be subject to penalties and compensation for damage.\\nBên hủy bỏ hợp đồng phải thông báo ngay cho bên kia biết về việc hủy bỏ, nếu không thông báo mà gây thiệt hại cho bên kia, thì bên hủy bỏ hợp đồng phải bồi thường;\\nThe party  the contract must immediately notify the other party of the . Failure to  such notification, resulting in damage to the other party, will  the terminating party to compensate for the damage.\\nKhi hợp đồng bị hủy bỏ thì hợp đồng không có hiệu lực từ thời điểm giao kết và các bên phải hoàn trả cho nhau tài sản đã nhận, nếu không hoàn trả được bằng tài sản thì hoàn trả bằng tiền.\\nWhen the contract is , it will have no effect from the moment it was concluded, and the parties must return any assets they have received. If returning the assets is not possible, the return must be made in cash.\\n10.2.3 Thời gian và mức đền bù thiệt hại do Hủy bỏ Hợp đồng do hai bên thỏa thuận để khắc phục.\\nThe duration and amount of compensation for damages due to contract cancellation shall be agreed upon by both parties for resolution.\"}, {'10.1': '10.3', 'Tạm dừng Hợp đồng (Contract Suspension):\\n10.1.1 Các trường hợp tạm dừng thực hiện Hợp đồng (Circumstances for suspending the execution of the Contract):\\nDo lỗi Bên A hoặc Bên B gây ra do không thực hiện đúng các nghĩa vụ theo như Điều 3 và Điều 4 của Hợp đồng này;\\nDue to the fault of Party A or Party B for not fulfilling their obligations as specified in Clause 3 and Clause 4 of this Contract;\\nCác trường hợp bất khả kháng;\\nForce majeure cases;\\n10.1.2 Một bên có quyền quyết định tạm dừng Hợp đồng do lỗi của bên kia gây ra hoặc bất khả kháng, nhưng phải thông báo cho bên kia biết trước 15 ngày bằng văn bản và cùng bàn bạc giải quyết để tiếp tục thực hiện đúng Hợp đồng đã ký kết. Trường hợp không thông báo mà việc tạm dừng gây thiệt hại thì phải bồi thường cho bên thiệt hại.\\nOne party has the right to decide to suspend the Contract due to the fault of the other party or force majeure but must notify the other party in writing 15 days in advance and discuss a resolution to continue performing the signed Contract. In case of suspension without prior notification, causing damage, the suspending party must compensate the harmed party.\\n10.2.3 Thời gian và mức đền bù thiệt hại do tạm dừng Hợp đồng do hai bên thỏa thuận để khắc phục.\\nThe duration and the compensation for damages caused by the suspension of the Contract will be agreed upon by both parties in order to remedy the situation.': 'Chấm dứt hợp đồng (Contract Termination) \\n\\n\\nHợp đồng đã được hoàn thành;\\nThe contract has been completed;\\nTheo thỏa thuận của các bên;\\nAs agreed by both parties;\\nđơn phương thông báo chấm dứt hợp đồng cho bên trước tối thiểu 15 ngày\\n\\nTrong trường hợp chấm dứt hợp đồng, hai bên có trách nhiệm thực hiện nghĩa vụ của mình đến thời điểm chấm dứt hợp đồng. Bên đã thực hiện nghĩa vụ có quyền yêu cầu bên kia thanh toán phần nghĩa vụ đã thực hiện. Trường hợp vi phạm thỏa thuận gây thiệt hại cho bên còn lại thì bên vi phạm có trách nhiệm bồi thường thiệt hại thực tế phát sinh.\\nIn the event of contract termination, both parties are responsible for fulfilling their obligations up to the termination date. The party that has fulfilled its obligations has the right to request payment from the other party for the obligations already performed. In case of a breach causing damage to the other party, the breaching party is responsible for compensating the actual damages incurred.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2220
+            ],
+            [
+              800,
+              2220
+            ],
+            [
+              800,
+              2240
+            ],
+            [
+              0,
+              2240
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_4722f7f0",
+      "type": "Table",
+      "content": "11.1 Nếu việc thực hiện Hợp đồng bị kéo dài do ảnh hưởng bởi thiên tai, chiến tranh, bạo loạn, dịch bệnh hay những sự kiện tương tự khác nằm ngoài tầm kiểm soát của mỗi bên, không bên nào sẽ phải chịu trách nhiệm cho sự kéo dài thời gian của Hợp đồng.\nIf the performance of the Contract is delayed due to natural disasters, war, riots, epidemics, or other similar events beyond the control of either party, neither party will be held responsible for the delay in the Contract's timeline. 11.2 Bên nào gặp phải trường hợp bất khả kháng sẽ phải thông báo với bên kia bằng văn bản trong vòng 05 ngày làm việc khi biết có trường hợp bất khả kháng.\nThe party facing a force majeure event must notify the other party in writing within 5 working days upon becoming aware of the force majeure event.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2260
+            ],
+            [
+              800,
+              2260
+            ],
+            [
+              800,
+              2280
+            ],
+            [
+              0,
+              2280
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 2 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_22769de4",
+      "type": "Table",
+      "content": "{'headers': ['11.1', \"Nếu việc thực hiện Hợp đồng bị kéo dài do ảnh hưởng bởi thiên tai, chiến tranh, bạo loạn, dịch bệnh hay những sự kiện tương tự khác nằm ngoài tầm kiểm soát của mỗi bên, không bên nào sẽ phải chịu trách nhiệm cho sự kéo dài thời gian của Hợp đồng.\\nIf the performance of the Contract is delayed due to natural disasters, war, riots, epidemics, or other similar events beyond the control of either party, neither party will be held responsible for the delay in the Contract's timeline.\"], 'rows': [{'11.1': '11.2', \"Nếu việc thực hiện Hợp đồng bị kéo dài do ảnh hưởng bởi thiên tai, chiến tranh, bạo loạn, dịch bệnh hay những sự kiện tương tự khác nằm ngoài tầm kiểm soát của mỗi bên, không bên nào sẽ phải chịu trách nhiệm cho sự kéo dài thời gian của Hợp đồng.\\nIf the performance of the Contract is delayed due to natural disasters, war, riots, epidemics, or other similar events beyond the control of either party, neither party will be held responsible for the delay in the Contract's timeline.\": 'Bên nào gặp phải trường hợp bất khả kháng sẽ phải thông báo với bên kia bằng văn bản trong vòng 05 ngày làm việc khi biết có trường hợp bất khả kháng.\\nThe party facing a force majeure event must notify the other party in writing within 5 working days upon becoming aware of the force majeure event.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2260
+            ],
+            [
+              800,
+              2260
+            ],
+            [
+              800,
+              2280
+            ],
+            [
+              0,
+              2280
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 2 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e5c1cdf7",
+      "type": "Table",
+      "content": "12.1 Hai bên nhất trí rằng thời hạn và điều kiện nêu trong Hợp đồng được xây dựng trên tinh thần hợp tác đôi bên. Trong trường hợp xảy ra tranh chấp hoặc vi phạm của một trong hai bên, các bên sẽ giải quyết tranh chấp thông qua đàm phán, thương lượng một cách hữu nghị, có thiện chí.\nThe two parties agree that the terms and conditions outlined in the Contract are based on mutual cooperation. In the event of a dispute or breach by either party, the parties will resolve the dispute through amicable negotiation and good faith discussions. 12.2 Trình tự xử lý tranh chấp: Trường hợp xảy ra tranh chấp, đại diện có thẩm quyền của các Bên tham gia dự án sẽ phối hợp để phối hợp xử lý. Nếu vấn đề chưa được giải quyết, Ban Giám đốc của hai Công ty sẽ tiếp tục đàm phán thương lượng. Nếu hai Bên vẫn không thể thống nhất, vụ việc sẽ được đưa ra Tòa án có thẩm quyền để giải quyết và quyết định của Tòa án sẽ là quyết định cuối cùng.\nDispute Resolution Procedure: In the event of a dispute, the authorized representatives of the parties involved in the project will cooperate to address the issue. If the matter remains unresolved, the Board of Directors of both companies will continue negotiations. If the two parties are still unable to reach an agreement, the case will be brought before the competent court for resolution, and the court's decision will be final. 12.3 Trong mọi trường hợp, việc giải quyết tranh chấp được căn cứ vào Luật Việt Nam.\nIn all cases, the resolution of disputes shall be based on Vietnamese law.",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2300
+            ],
+            [
+              800,
+              2300
+            ],
+            [
+              800,
+              2320
+            ],
+            [
+              0,
+              2320
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_42f21f42",
+      "type": "Table",
+      "content": "{'headers': ['12.1', 'Hai bên nhất trí rằng thời hạn và điều kiện nêu trong Hợp đồng được xây dựng trên tinh thần hợp tác đôi bên. Trong trường hợp xảy ra tranh chấp hoặc vi phạm của một trong hai bên, các bên sẽ giải quyết tranh chấp thông qua đàm phán, thương lượng một cách hữu nghị, có thiện chí.\\nThe two parties agree that the terms and conditions outlined in the Contract are based on mutual cooperation. In the event of a dispute or breach by either party, the parties will resolve the dispute through amicable negotiation and good faith discussions.'], 'rows': [{'12.1': '12.2', 'Hai bên nhất trí rằng thời hạn và điều kiện nêu trong Hợp đồng được xây dựng trên tinh thần hợp tác đôi bên. Trong trường hợp xảy ra tranh chấp hoặc vi phạm của một trong hai bên, các bên sẽ giải quyết tranh chấp thông qua đàm phán, thương lượng một cách hữu nghị, có thiện chí.\\nThe two parties agree that the terms and conditions outlined in the Contract are based on mutual cooperation. In the event of a dispute or breach by either party, the parties will resolve the dispute through amicable negotiation and good faith discussions.': \"Trình tự xử lý tranh chấp: Trường hợp xảy ra tranh chấp, đại diện có thẩm quyền của các Bên tham gia dự án sẽ phối hợp để phối hợp xử lý. Nếu vấn đề chưa được giải quyết, Ban Giám đốc của hai Công ty sẽ tiếp tục đàm phán thương lượng. Nếu hai Bên vẫn không thể thống nhất, vụ việc sẽ được đưa ra Tòa án có thẩm quyền để giải quyết và quyết định của Tòa án sẽ là quyết định cuối cùng.\\nDispute Resolution Procedure: In the event of a dispute, the authorized representatives of the parties involved in the project will cooperate to address the issue. If the matter remains unresolved, the Board of Directors of both companies will continue negotiations. If the two parties are still unable to reach an agreement, the case will be brought before the competent court for resolution, and the court's decision will be final.\"}, {'12.1': '12.3', 'Hai bên nhất trí rằng thời hạn và điều kiện nêu trong Hợp đồng được xây dựng trên tinh thần hợp tác đôi bên. Trong trường hợp xảy ra tranh chấp hoặc vi phạm của một trong hai bên, các bên sẽ giải quyết tranh chấp thông qua đàm phán, thương lượng một cách hữu nghị, có thiện chí.\\nThe two parties agree that the terms and conditions outlined in the Contract are based on mutual cooperation. In the event of a dispute or breach by either party, the parties will resolve the dispute through amicable negotiation and good faith discussions.': 'Trong mọi trường hợp, việc giải quyết tranh chấp được căn cứ vào Luật Việt Nam.\\nIn all cases, the resolution of disputes shall be based on Vietnamese law.'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2300
+            ],
+            [
+              800,
+              2300
+            ],
+            [
+              800,
+              2320
+            ],
+            [
+              0,
+              2320
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 3 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d249e848",
+      "type": "Table",
+      "content": "ĐẠI DIỆN BÊN A\nON BEHALF OF THE PARTY A ĐẠI DIỆN BÊN B\nON BEHALF OF THE PARTY B PRAWEEN WIROTPAN\nTổng Giám Đốc\nGeneral Director NGUYEN TRUNG QUAN\nGiám Đốc\nDirector",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2340
+            ],
+            [
+              800,
+              2340
+            ],
+            [
+              800,
+              2360
+            ],
+            [
+              0,
+              2360
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 2 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_eeb6938d",
+      "type": "Table",
+      "content": "{'headers': ['ĐẠI DIỆN BÊN A\\nON BEHALF OF THE PARTY A', 'ĐẠI DIỆN BÊN B\\nON BEHALF OF THE PARTY B'], 'rows': [{'ĐẠI DIỆN BÊN A\\nON BEHALF OF THE PARTY A': 'PRAWEEN WIROTPAN\\nTổng Giám Đốc\\nGeneral Director', 'ĐẠI DIỆN BÊN B\\nON BEHALF OF THE PARTY B': 'NGUYEN TRUNG QUAN\\nGiám Đốc\\nDirector'}]}",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2340
+            ],
+            [
+              800,
+              2340
+            ],
+            [
+              800,
+              2360
+            ],
+            [
+              0,
+              2360
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": "Table with 2 rows",
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6c03ca1e",
+      "type": "NarrativeText",
+      "content": "1/1",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2380
+            ],
+            [
+              800,
+              2380
+            ],
+            [
+              800,
+              2400
+            ],
+            [
+              0,
+              2400
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ec431cc4",
+      "type": "NarrativeText",
+      "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự Do – Hạnh phúc SOCIALIST REPUBLIC OF VIETNAM Independence - Freedom - Happiness -----o0o----- HỢP ĐỒNG PHÁT TRIỂN PHẦN MỀM SOFTWARE DEVELOPMENT CONTRACT Số/No:  Căn cứ Bộ luật dân sự số 91/2015/QH13 ban hành ngày 24 tháng 11 năm 2015, có hiệu lực từ ngày 01/01/2017 và các văn bản hướng dẫn hiện hành; Based on the Civil Code No. 91/2015/QH13, issued on November 24, 2015, effective from January 1, 2017, and the current guiding documents; Căn cứ Luật Thương mại số 36/2005/QH11 ban hành ngày 14 tháng 6 năm 2005, có hiệu lực từ ngày 01 /01/2006 và các văn bản hướng dẫn hiện hành; Based on the Commercial Law No. 36/2005/QH11, issued on June 14, 2005, effective from January 1, 2006, and the current guiding documents; Căn cứ vào nhu cầu và khả năng của cả hai bên; Based on the capabilities and needs of the parties; Hôm nay,  ngày 10  tháng 02 năm 2025 , đại diện cho các bên ký Hợp đồng, gồm có: Today,  10/02/2025 , the representatives of the parties sign the Contract, including: [TABLE] [TABLE] Hai bên đã thỏa thuận và đồng ý ký kết hợp đồng này với các nội dung, điều khoản sau: The two parties have mutually agreed to enter into this contract with the following terms and conditions: ĐIỀU 1: ĐỊNH NGHĨA ARTICLE 01: DEFINITIONS [TABLE] ĐIỀU 2: NỘI DUNG ARTICLE 2: CONTENT [TABLE] [TABLE] ĐIỀU 3: TRÁCH NHIỆM BÊN B ARTICLE  3: RESPONSIBILITIES OF PARTY B [TABLE] ĐIỀU 4:  TRÁCH NHIỆM BÊN A ARTICLE  4: RESPONSIBILITIES OF PARTY A [TABLE] ĐIỀU 5 : GIÁ TRỊ VÀ THANH TOÁN ARTICLE  5: VALUE AND PAYMENT [TABLE] [TABLE] ĐIỀU 6:  BẢO MẬT Article  6: CONFIDENTIALITY [TABLE] ĐIỀU 7:  SỞ HỮU TRÍ TUỆ ARTICLE  7: INTELLECTUAL PROPERTY [TABLE] ĐIỀU 8:  KHÔNG TUYỂN DỤNG NHÂN SỰ ARTICLE 8: NO RECRUITMENT OF PERSONNEL [TABLE] ĐIỀU 9:  PHẠT HỢP ĐỒNG ARTICLE 9: CONTRACT PENALTY [TABLE] ĐIỀU 10:  TẠM DỪNG, HỦY BỎ, CHẤM DỨT HỢP ĐỒNG ARTICLE 10: SUSPENSION, TERMINATION, CANCELLATION OF THE CONTRACT [TABLE] ĐIỀU 11:  TRƯỜNG HỢP BẤT KHẢ KHÁNG ARTICLE 11: FORCE MAJEURE [TABLE] ĐIỀU 12:  GIẢI QUYẾT TRANH CHẤP ARTICLE 12: DISPUTE RESOLUTION [TABLE] Hợp đồng có hiệu lực kể từ ngày ký và được lập thành 02 (hai) bản, mỗi bản    bằng song ngữ tiếng Anh và tiếng Việt có giá trị pháp lý như nhau. Mồi bên giữ 01 (một) bản. Trong trường hợp có sự khác nhau giữa nội dung bằng tiếng Việt và tiếng Anh, nội dung bằng tiếng Việt sẽ   được ưu tiên áp dụng. The contract takes effect after its signing  and was made  in 02 (two) copies, each  consisting of    in  bilingual Vietnamese  and English with equa legal validity. Each Party  s 01 (an) original. In case of any difference between the content in Vietnamese and in English, the Vietnamese version shall prevail. [TABLE]",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              0,
+              2400
+            ],
+            [
+              800,
+              2400
+            ],
+            [
+              800,
+              2420
+            ],
+            [
+              0,
+              2420
+            ]
+          ],
+          "system": "DOCX"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": null,
+        "font_weight": null,
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 121,
+    "text_elements": 92,
+    "table_elements": 29,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 0.0
+  }
+}

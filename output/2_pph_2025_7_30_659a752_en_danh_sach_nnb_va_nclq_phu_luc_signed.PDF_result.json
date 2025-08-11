@@ -1,0 +1,6658 @@
+{
+  "filename": "2_pph_2025_7_30_659a752_en_danh_sach_nnb_va_nclq_phu_luc_signed.PDF",
+  "file_path": "documents\\2_pph_2025_7_30_659a752_en_danh_sach_nnb_va_nclq_phu_luc_signed.PDF",
+  "processing_time": "2025-08-11T00:42:45.865886",
+  "parsing_success": true,
+  "strategy_used": "unstructured_ocr",
+  "elements_count": 189,
+  "document_metadata": {
+    "document_id": "doc_a5d9f1b2",
+    "source_filename": "2_pph_2025_7_30_659a752_en_danh_sach_nnb_va_nclq_phu_luc_signed.PDF",
+    "source_path": "documents\\2_pph_2025_7_30_659a752_en_danh_sach_nnb_va_nclq_phu_luc_signed.PDF",
+    "ingestion_timestamp": "2025-08-11T00:42:45.860367",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 1.3956851959228516,
+    "file_type": "pdf",
+    "page_count": 10,
+    "language": "en",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_13cad7a3",
+      "type": "Title",
+      "content": "APPENDIX I: LIST OF SHARES OF INTERNAL PERSONS AND THEIR AFFILIATED PERSONS",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              190.6649932861328,
+              29.729999542236328
+            ],
+            [
+              673.5386962890625,
+              29.729999542236328
+            ],
+            [
+              673.5386962890625,
+              76.06753540039062
+            ],
+            [
+              190.6649932861328,
+              76.06753540039062
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 17.745033264160156,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a78ad976",
+      "type": "Title",
+      "content": "Market: UPCoMIListed — Submission Date: 29/7/2025",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              220.93299865722656,
+              88.53001403808594
+            ],
+            [
+              639.5162963867188,
+              88.53001403808594
+            ],
+            [
+              639.5162963867188,
+              112.76751708984375
+            ],
+            [
+              220.93299865722656,
+              112.76751708984375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 17.511369705200195,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d2792f9e",
+      "type": "Title",
+      "content": "Full Name Position in the Company - Relationship with internal person Type of Owner's identification DOcument",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              217.9709930419922,
+              121.19349670410156
+            ],
+            [
+              652.618408203125,
+              121.19349670410156
+            ],
+            [
+              652.618408203125,
+              149.73052978515625
+            ],
+            [
+              217.9709930419922,
+              149.73052978515625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.80327033996582,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1ea90a01",
+      "type": "Title",
+      "content": "Owner's identification DOcument Date of Issue",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              664.0159912109375,
+              114.33802032470703
+            ],
+            [
+              805.3385009765625,
+              114.33802032470703
+            ],
+            [
+              805.3385009765625,
+              156.68051147460938
+            ],
+            [
+              664.0159912109375,
+              156.68051147460938
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.806331634521484,
+        "font_weight": "bold",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c6f32cbd",
+      "type": "NarrativeText",
+      "content": "Number( 10) Varchar( 10) Varchar(50) Varchar( 100) Varchar( 100) Integer (CIC; Passport; BRC) Varchar(3 0) Date (dd/mm/yyyy)",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              44.52399826049805,
+              154.5435028076172
+            ],
+            [
+              806.547607421875,
+              154.5435028076172
+            ],
+            [
+              806.547607421875,
+              182.70050048828125
+            ],
+            [
+              44.52399826049805,
+              182.70050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.602920532226562,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_553ef7e7",
+      "type": "NarrativeText",
+      "content": "I PPH Tran Quang Nghi Chairman of the Board of Directors CIC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              96.06099700927734,
+              181.28799438476562
+            ],
+            [
+              556.4769897460938,
+              181.28799438476562
+            ],
+            [
+              556.4769897460938,
+              209.73052978515625
+            ],
+            [
+              96.06099700927734,
+              209.73052978515625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 8.18191909790039,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_961e3a0f",
+      "type": "NarrativeText",
+      "content": "2 PPH Tran Thi Tram Thanh Wife dc",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              94.48500061035156,
+              213.34352111816406
+            ],
+            [
+              559.1907958984375,
+              213.34352111816406
+            ],
+            [
+              559.1907958984375,
+              233.85052490234375
+            ],
+            [
+              94.48500061035156,
+              233.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.361004829406738,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_76ef79c6",
+      "type": "NarrativeText",
+      "content": "3 PPH Tran Duong Phuong Hung Child cic",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              94.33799743652344,
+              239.49351501464844
+            ],
+            [
+              557.8764038085938,
+              239.49351501464844
+            ],
+            [
+              557.8764038085938,
+              260.87451171875
+            ],
+            [
+              94.33799743652344,
+              260.87451171875
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.546622276306152,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7c7a55a0",
+      "type": "NarrativeText",
+      "content": "4 PPH Le Thi Hong Phuong Child cic",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              94.42400360107422,
+              265.4435119628906
+            ],
+            [
+              557.8060302734375,
+              265.4435119628906
+            ],
+            [
+              557.8060302734375,
+              287.0245056152344
+            ],
+            [
+              94.42400360107422,
+              287.0245056152344
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.466873168945312,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1457f7fc",
+      "type": "NarrativeText",
+      "content": "5 PPH Tran Duong Phuong Hoang Child cic",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              94.92400360107422,
+              291.3435363769531
+            ],
+            [
+              557.8060302734375,
+              291.3435363769531
+            ],
+            [
+              557.8060302734375,
+              312.9745178222656
+            ],
+            [
+              94.92400360107422,
+              312.9745178222656
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 9.054949760437012,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d9911cfd",
+      "type": "NarrativeText",
+      "content": "6 PPH Phan Thi Dung Sister-in-law CIC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              94.18199920654297,
+              317.4935302734375
+            ],
+            [
+              556.4290771484375,
+              317.4935302734375
+            ],
+            [
+              556.4290771484375,
+              338.0005187988281
+            ],
+            [
+              94.18199920654297,
+              338.0005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.788461685180664,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_194e166f",
+      "type": "NarrativeText",
+      "content": "7 PPH Vietnam National Textile And Garment Group Vice Chairman of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              94.33999633789062,
+              336.9435119628906
+            ],
+            [
+              615.0070190429688,
+              336.9435119628906
+            ],
+            [
+              615.0070190429688,
+              365.10052490234375
+            ],
+            [
+              94.33999633789062,
+              365.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.552891731262207,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_88fd6be8",
+      "type": "NarrativeText",
+      "content": "8 PPH Coats Phong Phu Limited LiabiliTY Company Chairman of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              93.99299621582031,
+              362.8435363769531
+            ],
+            [
+              615.2703247070312,
+              362.8435363769531
+            ],
+            [
+              615.2703247070312,
+              391.2505187988281
+            ],
+            [
+              93.99299621582031,
+              391.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.835878372192383,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6588447a",
+      "type": "NarrativeText",
+      "content": "9 PPH Duong Tran Investment Commercial Real Estate Corporation",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              93.78500366210938,
+              390.9435119628906
+            ],
+            [
+              282.17095947265625,
+              390.9435119628906
+            ],
+            [
+              282.17095947265625,
+              432.8005065917969
+            ],
+            [
+              93.78500366210938,
+              432.8005065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.826208114624023,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_615e6232",
+      "type": "NarrativeText",
+      "content": "Chairman of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              315.9540100097656,
+              398.1435241699219
+            ],
+            [
+              615.2703247070312,
+              398.1435241699219
+            ],
+            [
+              615.2703247070312,
+              434.0005187988281
+            ],
+            [
+              315.9540100097656,
+              434.0005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.780795097351074,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_383f2216",
+      "type": "NarrativeText",
+      "content": "10 PPH Duong Khue Member of the Board of Directors I General Director dC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              88.58499908447266,
+              437.8380126953125
+            ],
+            [
+              557.8718872070312,
+              437.8380126953125
+            ],
+            [
+              557.8718872070312,
+              482.2505187988281
+            ],
+            [
+              88.58499908447266,
+              482.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.393939018249512,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d090ddaa",
+      "type": "NarrativeText",
+      "content": "11 PPH Duong Thuy Anh Father CIC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              88.13500213623047,
+              487.6435241699219
+            ],
+            [
+              556.4769897460938,
+              487.6435241699219
+            ],
+            [
+              556.4769897460938,
+              508.4005126953125
+            ],
+            [
+              88.13500213623047,
+              508.4005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.292142868041992,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_3643e3f1",
+      "type": "NarrativeText",
+      "content": "12 PPH Duong Thi Quan Mother CIC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              88.13500213623047,
+              513.593505859375
+            ],
+            [
+              556.4769897460938,
+              513.593505859375
+            ],
+            [
+              556.4769897460938,
+              534.300537109375
+            ],
+            [
+              88.13500213623047,
+              534.300537109375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.515738487243652,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8e0ac4ff",
+      "type": "NarrativeText",
+      "content": "13 PPH Pham Van De Father-in-law CIC",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              88.13500213623047,
+              539.7434692382812
+            ],
+            [
+              556.4769897460938,
+              539.7434692382812
+            ],
+            [
+              556.4769897460938,
+              560.25048828125
+            ],
+            [
+              88.13500213623047,
+              560.25048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.371109008789062,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d160a9f0",
+      "type": "NarrativeText",
+      "content": "Digitally signed by TỔNG CÔNG TY CỔ PHẦN PHONG PHÚ DN: C=VN, S=TP Hồ Chí Minh, L=\"48 Tăng Nhơn Phú, Khu Phố 18, Phường Tăng Nhơn Phú B, Thành Phố Thủ Đức, Thành Phố Hồ Chí Minh\", O=TỔNG CÔNG TY CỔ PHẦN PHONG PHÚ, CN=TỔNG CÔNG TY CỔ PHẦN PHONG PHÚ, OID.0.9.2342.19200300.100.1.1= MST:0301446006, E=ltltam@phongphucorp.com Reason: I am the author of this DOcument Location: your signing location here Date: 2025-07-30 10:15:41 Foxit Reader Version: 9.6.0",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              753.31298828125,
+              4.64771842956543
+            ],
+            [
+              825.2562255859375,
+              4.64771842956543
+            ],
+            [
+              825.2562255859375,
+              108.47010803222656
+            ],
+            [
+              753.31298828125,
+              108.47010803222656
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 4.837499141693115,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9a6cc774",
+      "type": "Title",
+      "content": "TỔNG CÔNG TY CỔ PHẦN",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              680.6959228515625,
+              9.54478645324707
+            ],
+            [
+              757.80615234375,
+              9.54478645324707
+            ],
+            [
+              757.80615234375,
+              67.06106567382812
+            ],
+            [
+              680.6959228515625,
+              67.06106567382812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 15.949996948242188,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a519a93e",
+      "type": "Title",
+      "content": "PHONG",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              685.568603515625,
+              62.945770263671875
+            ],
+            [
+              748.4913330078125,
+              62.945770263671875
+            ],
+            [
+              748.4913330078125,
+              84.86106872558594
+            ],
+            [
+              685.568603515625,
+              84.86106872558594
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 15.949996948242188,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_befe04c7",
+      "type": "Title",
+      "content": "PHÚ",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              700.1709594726562,
+              80.74576568603516
+            ],
+            [
+              733.8414306640625,
+              80.74576568603516
+            ],
+            [
+              733.8414306640625,
+              102.66106414794922
+            ],
+            [
+              700.1709594726562,
+              102.66106414794922
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 15.949996948242188,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_502eb697",
+      "type": "NarrativeText",
+      "content": "14 PPH Mai Thi Thuong Mother-in-law cc",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.88500213623047,
+              23.493488311767578
+            ],
+            [
+              555.1484375,
+              23.493488311767578
+            ],
+            [
+              555.1484375,
+              44.28603744506836
+            ],
+            [
+              87.88500213623047,
+              44.28603744506836
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.38863468170166,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d0835ef6",
+      "type": "NarrativeText",
+      "content": "15 PPH Pham Thi Sam Wife dc",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.63500213623047,
+              49.44350051879883
+            ],
+            [
+              555.2536010742188,
+              49.44350051879883
+            ],
+            [
+              555.2536010742188,
+              68.70050048828125
+            ],
+            [
+              87.63500213623047,
+              68.70050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.47950553894043,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b15371d0",
+      "type": "NarrativeText",
+      "content": "16 PPH Duong Lien Minh Child CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.88500213623047,
+              75.09352111816406
+            ],
+            [
+              552.5791015625,
+              75.09352111816406
+            ],
+            [
+              552.5791015625,
+              94.6505126953125
+            ],
+            [
+              87.88500213623047,
+              94.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.412485122680664,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e4609364",
+      "type": "NarrativeText",
+      "content": "17 PPH Nguyen Anh Tuan SOn-in-law cic",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.63500213623047,
+              101.04350280761719
+            ],
+            [
+              554.0106811523438,
+              101.04350280761719
+            ],
+            [
+              554.0106811523438,
+              121.78600311279297
+            ],
+            [
+              87.63500213623047,
+              121.78600311279297
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.559679985046387,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_35a0d089",
+      "type": "NarrativeText",
+      "content": "18 PPH Duong Bao Minh Child CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.63500213623047,
+              126.94349670410156
+            ],
+            [
+              552.8770141601562,
+              126.94349670410156
+            ],
+            [
+              552.8770141601562,
+              146.25051879882812
+            ],
+            [
+              87.63500213623047,
+              146.25051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.603960037231445,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_cb3a36ab",
+      "type": "NarrativeText",
+      "content": "19 PPH DuongDuy Sibling cic",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.63500213623047,
+              153.34352111816406
+            ],
+            [
+              554.5819091796875,
+              153.34352111816406
+            ],
+            [
+              554.5819091796875,
+              173.88601684570312
+            ],
+            [
+              87.63500213623047,
+              173.88601684570312
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.491071701049805,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ac4ee982",
+      "type": "NarrativeText",
+      "content": "20 PPH Nguyen Thi Thao Sister-in-law dC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              179.49351501464844
+            ],
+            [
+              554.591796875,
+              179.49351501464844
+            ],
+            [
+              554.591796875,
+              198.80050659179688
+            ],
+            [
+              87.28500366210938,
+              198.80050659179688
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.5878324508667,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_37dd7d2a",
+      "type": "NarrativeText",
+      "content": "21 PPH Duong Cam Dung Sibling CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              205.6435089111328
+            ],
+            [
+              553.0791015625,
+              205.6435089111328
+            ],
+            [
+              553.0791015625,
+              225.20050048828125
+            ],
+            [
+              87.28500366210938,
+              225.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.399771690368652,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_eb8f58e5",
+      "type": "NarrativeText",
+      "content": "22 PPH Trinh Chi GIAO Brother-in-law CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              231.59352111816406
+            ],
+            [
+              553.318603515625,
+              231.59352111816406
+            ],
+            [
+              553.318603515625,
+              251.10052490234375
+            ],
+            [
+              87.28500366210938,
+              251.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.461077690124512,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7768e0db",
+      "type": "NarrativeText",
+      "content": "23 PPH Duong Ho Nam Sibling CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              257.7435302734375
+            ],
+            [
+              553.2686157226562,
+              257.7435302734375
+            ],
+            [
+              553.2686157226562,
+              277.2505187988281
+            ],
+            [
+              87.28500366210938,
+              277.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.57689380645752,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_cf9c5a37",
+      "type": "NarrativeText",
+      "content": "24 PPH Pham Thi Bac Sister-in-law CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              283.6435241699219
+            ],
+            [
+              553.568603515625,
+              283.6435241699219
+            ],
+            [
+              553.568603515625,
+              302.95050048828125
+            ],
+            [
+              87.28500366210938,
+              302.95050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.610197067260742,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_616f2355",
+      "type": "NarrativeText",
+      "content": "25 PPH Duong Kim Anh Sibling did",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.4229965209961,
+              309.5935363769531
+            ],
+            [
+              554.230712890625,
+              309.5935363769531
+            ],
+            [
+              554.230712890625,
+              329.10052490234375
+            ],
+            [
+              87.4229965209961,
+              329.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.331167221069336,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1cbfc006",
+      "type": "NarrativeText",
+      "content": "26 PPH Nguyen Tran Nghi Brother-in-law dId",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.03500366210938,
+              335.7435302734375
+            ],
+            [
+              554.0631713867188,
+              335.7435302734375
+            ],
+            [
+              554.0631713867188,
+              355.2505187988281
+            ],
+            [
+              87.03500366210938,
+              355.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.763396263122559,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d515c43d",
+      "type": "NarrativeText",
+      "content": "27 PPH Nam Duong Phu Joint Stock Company Chairman of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              87.03500366210938,
+              354.6935119628906
+            ],
+            [
+              612.1069946289062,
+              354.6935119628906
+            ],
+            [
+              612.1069946289062,
+              383.10052490234375
+            ],
+            [
+              87.03500366210938,
+              383.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.741864204406738,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8bd60fb8",
+      "type": "NarrativeText",
+      "content": "28 PPH Pham Minh Huong Member of the Board of Directors CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              86.78500366210938,
+              381.4380187988281
+            ],
+            [
+              553.8280029296875,
+              381.4380187988281
+            ],
+            [
+              553.8280029296875,
+              409.8805236816406
+            ],
+            [
+              86.78500366210938,
+              409.8805236816406
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.915961265563965,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2bb62628",
+      "type": "NarrativeText",
+      "content": "29 PPH Pham Minh Father CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              86.78500366210938,
+              413.9935302734375
+            ],
+            [
+              553.8280029296875,
+              413.9935302734375
+            ],
+            [
+              553.8280029296875,
+              433.7505187988281
+            ],
+            [
+              86.78500366210938,
+              433.7505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.809901237487793,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c1e72486",
+      "type": "NarrativeText",
+      "content": "30 PPH Tran Thi Duong Mother Deceased",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              86.63800048828125,
+              440.1435241699219
+            ],
+            [
+              577.8687133789062,
+              440.1435241699219
+            ],
+            [
+              577.8687133789062,
+              459.6505126953125
+            ],
+            [
+              86.63800048828125,
+              459.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.798166275024414,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_cdf30aaf",
+      "type": "NarrativeText",
+      "content": "31 PPH Pham Minh Phuong Em CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              86.63800048828125,
+              466.29351806640625
+            ],
+            [
+              554.1279296875,
+              466.29351806640625
+            ],
+            [
+              554.1279296875,
+              485.85052490234375
+            ],
+            [
+              86.63800048828125,
+              485.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.631476402282715,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2cc8c90a",
+      "type": "NarrativeText",
+      "content": "32 PPH Nguyen Thi Quynh Giang Sister-in-law CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              86.43800354003906,
+              492.2435302734375
+            ],
+            [
+              554.1279296875,
+              492.2435302734375
+            ],
+            [
+              554.1279296875,
+              511.7505187988281
+            ],
+            [
+              86.43800354003906,
+              511.7505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.777727127075195,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_593c5c0f",
+      "type": "NarrativeText",
+      "content": "33 PPH Pham Phu Chung Member of the Board of Directors / DepuTY CIC",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              86.63800048828125,
+              511.7380065917969
+            ],
+            [
+              554.1279296875,
+              511.7380065917969
+            ],
+            [
+              554.1279296875,
+              540.2305297851562
+            ],
+            [
+              86.63800048828125,
+              540.2305297851562
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.548189163208008,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_003ec068",
+      "type": "NarrativeText",
+      "content": "34 PPH Pham Phu Bon Father dc",
+      "metadata": {
+        "page_number": 2,
+        "coordinates": {
+          "points": [
+            [
+              86.43800354003906,
+              544.2935180664062
+            ],
+            [
+              556.8767700195312,
+              544.2935180664062
+            ],
+            [
+              556.8767700195312,
+              563.8505249023438
+            ],
+            [
+              86.43800354003906,
+              563.8505249023438
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.795103073120117,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_5c62144a",
+      "type": "NarrativeText",
+      "content": "35 PPH Vo Thi Tam Mother cc",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              86.18800354003906,
+              21.843524932861328
+            ],
+            [
+              554.2864990234375,
+              21.843524932861328
+            ],
+            [
+              554.2864990234375,
+              43.53603744506836
+            ],
+            [
+              86.18800354003906,
+              43.53603744506836
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.75571060180664,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_63662332",
+      "type": "NarrativeText",
+      "content": "36 PPH Truong Van Phan Father-in-law cic",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.93800354003906,
+              47.74348831176758
+            ],
+            [
+              553.1318969726562,
+              47.74348831176758
+            ],
+            [
+              553.1318969726562,
+              69.4859848022461
+            ],
+            [
+              85.93800354003906,
+              69.4859848022461
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.818568229675293,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d1a621fe",
+      "type": "NarrativeText",
+      "content": "37 PPH Bui Thi Thanh Huong Mother-in-law cic",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.93800354003906,
+              73.44349670410156
+            ],
+            [
+              553.1318969726562,
+              73.44349670410156
+            ],
+            [
+              553.1318969726562,
+              95.1360092163086
+            ],
+            [
+              85.93800354003906,
+              95.1360092163086
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.824679374694824,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f52a1017",
+      "type": "NarrativeText",
+      "content": "38 PPH Truong Thi Thanh Xuan Wife cic",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.93800354003906,
+              99.34352111816406
+            ],
+            [
+              552.8106689453125,
+              99.34352111816406
+            ],
+            [
+              552.8106689453125,
+              121.08602142333984
+            ],
+            [
+              85.93800354003906,
+              121.08602142333984
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.866865158081055,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b495e11c",
+      "type": "NarrativeText",
+      "content": "39 PPH Pham Truong Thuc Nguyen Child cic",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.68800354003906,
+              125.24351501464844
+            ],
+            [
+              553.1318969726562,
+              125.24351501464844
+            ],
+            [
+              553.1318969726562,
+              146.98602294921875
+            ],
+            [
+              85.68800354003906,
+              146.98602294921875
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.892200469970703,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_877a10eb",
+      "type": "NarrativeText",
+      "content": "40 PPM Pham Phu Bao Huy Child CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.77400207519531,
+              151.44349670410156
+            ],
+            [
+              551.6780395507812,
+              151.44349670410156
+            ],
+            [
+              551.6780395507812,
+              171.9005126953125
+            ],
+            [
+              85.77400207519531,
+              171.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.617467880249023,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_32d80b1a",
+      "type": "NarrativeText",
+      "content": "41 PPH Pham Thi Thuy Sister CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.77400207519531,
+              177.59352111816406
+            ],
+            [
+              551.6780395507812,
+              177.59352111816406
+            ],
+            [
+              551.6780395507812,
+              198.30050659179688
+            ],
+            [
+              85.77400207519531,
+              198.30050659179688
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.293213844299316,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_4fa4c5b0",
+      "type": "NarrativeText",
+      "content": "42 PPH Pham Van Cung Brother-in-law cc",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.5739974975586,
+              203.99351501464844
+            ],
+            [
+              554.2864990234375,
+              203.99351501464844
+            ],
+            [
+              554.2864990234375,
+              225.93600463867188
+            ],
+            [
+              85.5739974975586,
+              225.93600463867188
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.597200393676758,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_bb6c2a30",
+      "type": "NarrativeText",
+      "content": "43 PPM Pham Phu Tu Em CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.5739974975586,
+              230.1435089111328
+            ],
+            [
+              551.6780395507812,
+              230.1435089111328
+            ],
+            [
+              551.6780395507812,
+              250.6505126953125
+            ],
+            [
+              85.5739974975586,
+              250.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.581062316894531,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d4c86170",
+      "type": "NarrativeText",
+      "content": "44 PPM Dong Thi Be Sister-in-law CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.5739974975586,
+              256.04351806640625
+            ],
+            [
+              551.6780395507812,
+              256.04351806640625
+            ],
+            [
+              551.6780395507812,
+              276.5505065917969
+            ],
+            [
+              85.5739974975586,
+              276.5505065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.6138334274292,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_cbe5d43d",
+      "type": "NarrativeText",
+      "content": "45 PPH Dong Nam Textile Joint Stock Company Chairman of the Board of Directors Related parTY of an insider CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.53399658203125,
+              275.4935302734375
+            ],
+            [
+              551.6780395507812,
+              275.4935302734375
+            ],
+            [
+              551.6780395507812,
+              303.9005126953125
+            ],
+            [
+              85.53399658203125,
+              303.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.429941177368164,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c6ec80c0",
+      "type": "NarrativeText",
+      "content": "46 PPH Nam Duong Phu Joint Stock Company Member of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.3239974975586,
+              301.4435119628906
+            ],
+            [
+              609.6876831054688,
+              301.4435119628906
+            ],
+            [
+              609.6876831054688,
+              329.85052490234375
+            ],
+            [
+              85.3239974975586,
+              329.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.63614273071289,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_286d906f",
+      "type": "NarrativeText",
+      "content": "47 PPH Le Thi Hoang Trang DepuTY General Director dC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.0739974975586,
+              328.13800048828125
+            ],
+            [
+              553.141845703125,
+              328.13800048828125
+            ],
+            [
+              553.141845703125,
+              356.6305236816406
+            ],
+            [
+              85.0739974975586,
+              356.6305236816406
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.743404388427734,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e2eae49d",
+      "type": "NarrativeText",
+      "content": "48 PPH Le Tan Thanh Father CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.0739974975586,
+              359.9935302734375
+            ],
+            [
+              551.6780395507812,
+              359.9935302734375
+            ],
+            [
+              551.6780395507812,
+              380.70050048828125
+            ],
+            [
+              85.0739974975586,
+              380.70050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.78335189819336,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_702c9526",
+      "type": "NarrativeText",
+      "content": "49 PPM Huynh Thi Sieu Mother CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              85.0739974975586,
+              386.1435241699219
+            ],
+            [
+              551.6780395507812,
+              386.1435241699219
+            ],
+            [
+              551.6780395507812,
+              406.85052490234375
+            ],
+            [
+              85.0739974975586,
+              406.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.680621147155762,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ae5c24ea",
+      "type": "NarrativeText",
+      "content": "50 PPH Tran Le Dong Nghi Child cic",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              84.8740005493164,
+              412.54351806640625
+            ],
+            [
+              552.8106689453125,
+              412.54351806640625
+            ],
+            [
+              552.8106689453125,
+              434.2860107421875
+            ],
+            [
+              84.8740005493164,
+              434.2860107421875
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.593037605285645,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_94dfa694",
+      "type": "NarrativeText",
+      "content": "51 PPH Le Tan Phat Sibling cc",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              84.8740005493164,
+              438.6935119628906
+            ],
+            [
+              553.9484252929688,
+              438.6935119628906
+            ],
+            [
+              553.9484252929688,
+              460.6860046386719
+            ],
+            [
+              84.8740005493164,
+              460.6860046386719
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.405600547790527,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_56243205",
+      "type": "NarrativeText",
+      "content": "52 PPH Le Tan Dat Sibling CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              84.8740005493164,
+              464.6435241699219
+            ],
+            [
+              551.380126953125,
+              464.6435241699219
+            ],
+            [
+              551.380126953125,
+              485.35052490234375
+            ],
+            [
+              84.8740005493164,
+              485.35052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.466873168945312,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e11fd423",
+      "type": "NarrativeText",
+      "content": "53 PPH Le Dang Khoa Sibling CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              84.6240005493164,
+              490.54351806640625
+            ],
+            [
+              551.380126953125,
+              490.54351806640625
+            ],
+            [
+              551.380126953125,
+              511.2505187988281
+            ],
+            [
+              84.6240005493164,
+              511.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.444201469421387,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6200ab5e",
+      "type": "NarrativeText",
+      "content": "54 PPH Bui Ngoc Xuyen Sister-in-law CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              84.6240005493164,
+              516.4434814453125
+            ],
+            [
+              551.130126953125,
+              516.4434814453125
+            ],
+            [
+              551.130126953125,
+              537.2005004882812
+            ],
+            [
+              84.6240005493164,
+              537.2005004882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.483712196350098,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b33e0608",
+      "type": "NarrativeText",
+      "content": "55 PPH Le Ngoc BINH Sister-in-law CIC",
+      "metadata": {
+        "page_number": 3,
+        "coordinates": {
+          "points": [
+            [
+              84.3740005493164,
+              542.6434936523438
+            ],
+            [
+              551.130126953125,
+              542.6434936523438
+            ],
+            [
+              551.130126953125,
+              563.3505249023438
+            ],
+            [
+              84.3740005493164,
+              563.3505249023438
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.541916847229004,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_42f0cec8",
+      "type": "NarrativeText",
+      "content": "56 PPH Labor Union of Phong Phu Corporation Chairman of the Labor Union Related parTY of an insider Decision on Establishment",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              88.2239990234375,
+              14.643512725830078
+            ],
+            [
+              653.1416015625,
+              14.643512725830078
+            ],
+            [
+              653.1416015625,
+              43.050537109375
+            ],
+            [
+              88.2239990234375,
+              43.050537109375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.505773544311523,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_308e5a0c",
+      "type": "NarrativeText",
+      "content": "57 PPH Ly Anh Tai DepuTY General Director CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              87.9739990234375,
+              41.337989807128906
+            ],
+            [
+              552.5791015625,
+              41.337989807128906
+            ],
+            [
+              552.5791015625,
+              69.58049774169922
+            ],
+            [
+              87.9739990234375,
+              69.58049774169922
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.74802017211914,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d3ca09b1",
+      "type": "NarrativeText",
+      "content": "58 PPH Ly Nang Phat Father CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              87.9739990234375,
+              72.44349670410156
+            ],
+            [
+              552.5791015625,
+              72.44349670410156
+            ],
+            [
+              552.5791015625,
+              93.6505126953125
+            ],
+            [
+              87.9739990234375,
+              93.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.654784202575684,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_87272e01",
+      "type": "NarrativeText",
+      "content": "59 PPH Tran Thi Te Mother CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              88.23600006103516,
+              98.39350891113281
+            ],
+            [
+              552.6270141601562,
+              98.39350891113281
+            ],
+            [
+              552.6270141601562,
+              119.60052490234375
+            ],
+            [
+              88.23600006103516,
+              119.60052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.360472679138184,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6d044b97",
+      "type": "NarrativeText",
+      "content": "60 PPI-1 Vu Thi Lanh Mother-in-law CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              87.48200225830078,
+              124.29350280761719
+            ],
+            [
+              552.6270141601562,
+              124.29350280761719
+            ],
+            [
+              552.6270141601562,
+              145.50051879882812
+            ],
+            [
+              87.48200225830078,
+              145.50051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.589394569396973,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_49453af2",
+      "type": "NarrativeText",
+      "content": "61 PPH Vu Thi Thanh Dung Wife CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              87.23200225830078,
+              150.44349670410156
+            ],
+            [
+              552.6270141601562,
+              150.44349670410156
+            ],
+            [
+              552.6270141601562,
+              171.6505126953125
+            ],
+            [
+              87.23200225830078,
+              171.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.429941177368164,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_3e35ca8e",
+      "type": "NarrativeText",
+      "content": "62 PPH Ly The Khoa Child CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.98200225830078,
+              176.6435089111328
+            ],
+            [
+              552.6270141601562,
+              176.6435089111328
+            ],
+            [
+              552.6270141601562,
+              197.85052490234375
+            ],
+            [
+              86.98200225830078,
+              197.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.621621131896973,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f41b84a8",
+      "type": "NarrativeText",
+      "content": "63 PPH Ly Bao Khanh Child CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.98200225830078,
+              203.0435028076172
+            ],
+            [
+              552.66748046875,
+              203.0435028076172
+            ],
+            [
+              552.66748046875,
+              224.25051879882812
+            ],
+            [
+              86.98200225830078,
+              224.25051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.606559753417969,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_26845e7b",
+      "type": "NarrativeText",
+      "content": "64 PPH Ly Thuc Hoang Kim Child CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.73200225830078,
+              228.94349670410156
+            ],
+            [
+              552.66748046875,
+              228.94349670410156
+            ],
+            [
+              552.66748046875,
+              250.1505126953125
+            ],
+            [
+              86.73200225830078,
+              250.1505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.769028663635254,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_dc70d87b",
+      "type": "NarrativeText",
+      "content": "65 PPH Le Dien Dat Older brother CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.73200225830078,
+              255.09352111816406
+            ],
+            [
+              552.66748046875,
+              255.09352111816406
+            ],
+            [
+              552.66748046875,
+              276.0505065917969
+            ],
+            [
+              86.73200225830078,
+              276.0505065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.701761245727539,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b436b46f",
+      "type": "NarrativeText",
+      "content": "66 PPH Tran Thi Kim Lien Sister-in-law CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.53199768066406,
+              281.04351806640625
+            ],
+            [
+              552.66748046875,
+              281.04351806640625
+            ],
+            [
+              552.66748046875,
+              302.0005187988281
+            ],
+            [
+              86.53199768066406,
+              302.0005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.76595687866211,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_84766e3a",
+      "type": "NarrativeText",
+      "content": "67 PPH Ly Thai SOn Older brother CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.53199768066406,
+              306.6935119628906
+            ],
+            [
+              552.36962890625,
+              306.6935119628906
+            ],
+            [
+              552.36962890625,
+              327.9005126953125
+            ],
+            [
+              86.53199768066406,
+              327.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.744942665100098,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_37aad874",
+      "type": "NarrativeText",
+      "content": "68 PPH Khuu Thi Bich Phuong Sister-in-law CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.28199768066406,
+              332.8435363769531
+            ],
+            [
+              552.36962890625,
+              332.8435363769531
+            ],
+            [
+              552.36962890625,
+              354.0505065917969
+            ],
+            [
+              86.28199768066406,
+              354.0505065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.785906791687012,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_67e6b0c8",
+      "type": "NarrativeText",
+      "content": "69 PPH Ly Thi Thu Hong Sister CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.03199768066406,
+              359.04351806640625
+            ],
+            [
+              552.11962890625,
+              359.04351806640625
+            ],
+            [
+              552.11962890625,
+              380.2505187988281
+            ],
+            [
+              86.03199768066406,
+              380.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.812451362609863,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_db912a17",
+      "type": "NarrativeText",
+      "content": "70 PPH Nguyen Bang Brother-in-law CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              86.19000244140625,
+              384.9435119628906
+            ],
+            [
+              552.11962890625,
+              384.9435119628906
+            ],
+            [
+              552.11962890625,
+              406.1505126953125
+            ],
+            [
+              86.19000244140625,
+              406.1505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.531976699829102,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_894f935b",
+      "type": "NarrativeText",
+      "content": "71 PPH Ly Thi Thu Huong Sister CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              85.94000244140625,
+              411.0935363769531
+            ],
+            [
+              552.11962890625,
+              411.0935363769531
+            ],
+            [
+              552.11962890625,
+              432.5505065917969
+            ],
+            [
+              85.94000244140625,
+              432.5505065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.484238624572754,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_baaef7ee",
+      "type": "NarrativeText",
+      "content": "72 PPH Ly Anh Tuan Sibling CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              85.94000244140625,
+              437.2435302734375
+            ],
+            [
+              552.11962890625,
+              437.2435302734375
+            ],
+            [
+              552.11962890625,
+              458.45050048828125
+            ],
+            [
+              85.94000244140625,
+              458.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.537732124328613,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2212d45b",
+      "type": "NarrativeText",
+      "content": "73 PPH Ly Anh Tam Sibling CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              85.69000244140625,
+              463.1935119628906
+            ],
+            [
+              552.16748046875,
+              463.1935119628906
+            ],
+            [
+              552.16748046875,
+              484.4005126953125
+            ],
+            [
+              85.69000244140625,
+              484.4005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.518882751464844,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1cdd504f",
+      "type": "NarrativeText",
+      "content": "74 PPH Nguyen Thi My Nhan Sister-in-law CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              85.48999786376953,
+              489.0935363769531
+            ],
+            [
+              552.16748046875,
+              489.0935363769531
+            ],
+            [
+              552.16748046875,
+              510.3005065917969
+            ],
+            [
+              85.48999786376953,
+              510.3005065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.658405303955078,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e0a6e1fd",
+      "type": "NarrativeText",
+      "content": "75 PPH Ly Anh Thong Sibling DC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              85.48999786376953,
+              515.0435180664062
+            ],
+            [
+              552.5645751953125,
+              515.0435180664062
+            ],
+            [
+              552.5645751953125,
+              536.25048828125
+            ],
+            [
+              85.48999786376953,
+              536.25048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.478452682495117,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2412047d",
+      "type": "NarrativeText",
+      "content": "76 PPH Ly Thi Thu Huong Sibling CIC",
+      "metadata": {
+        "page_number": 4,
+        "coordinates": {
+          "points": [
+            [
+              85.23999786376953,
+              541.1934814453125
+            ],
+            [
+              551.9779663085938,
+              541.1934814453125
+            ],
+            [
+              551.9779663085938,
+              562.4005126953125
+            ],
+            [
+              85.23999786376953,
+              562.4005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.55027961730957,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6bad0b4f",
+      "type": "NarrativeText",
+      "content": "77 PPH Huynh Thien Tn Brother-in-law cic",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.88999938964844,
+              23.743488311767578
+            ],
+            [
+              553.542724609375,
+              23.743488311767578
+            ],
+            [
+              553.542724609375,
+              42.800537109375
+            ],
+            [
+              87.88999938964844,
+              42.800537109375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.52412223815918,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_3d43c29e",
+      "type": "NarrativeText",
+      "content": "78 PPH Nam Duong Phu Joint Stock Company Member of the Board of Directors / General Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.88999938964844,
+              42.69350051879883
+            ],
+            [
+              610.4404296875,
+              42.69350051879883
+            ],
+            [
+              610.4404296875,
+              71.10052490234375
+            ],
+            [
+              87.88999938964844,
+              71.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.56385612487793,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d98180b0",
+      "type": "NarrativeText",
+      "content": "79 PPH Nguyen Van Nhiem Chief Executive Officer CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.88999938964844,
+              68.93802642822266
+            ],
+            [
+              552.0310668945312,
+              68.93802642822266
+            ],
+            [
+              552.0310668945312,
+              97.18050384521484
+            ],
+            [
+              87.88999938964844,
+              97.18050384521484
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.462658882141113,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_bb73e55e",
+      "type": "NarrativeText",
+      "content": "80 PPH Nguyen Van Muoi Father CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              101.24351501464844
+            ],
+            [
+              552.3291015625,
+              101.24351501464844
+            ],
+            [
+              552.3291015625,
+              120.55050659179688
+            ],
+            [
+              87.54299926757812,
+              120.55050659179688
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.558114051818848,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6dd92704",
+      "type": "NarrativeText",
+      "content": "81 PPH Nguyen Thi Anh Mother dC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              127.19349670410156
+            ],
+            [
+              554.0218505859375,
+              127.19349670410156
+            ],
+            [
+              554.0218505859375,
+              146.45050048828125
+            ],
+            [
+              87.54299926757812,
+              146.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.240595817565918,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1f78c5af",
+      "type": "NarrativeText",
+      "content": "82 PPH Vu Van Be Father-in-law dc",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              153.34352111816406
+            ],
+            [
+              555.2536010742188,
+              153.34352111816406
+            ],
+            [
+              555.2536010742188,
+              172.6505126953125
+            ],
+            [
+              87.54299926757812,
+              172.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.56385612487793,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d9fde152",
+      "type": "NarrativeText",
+      "content": "83 PPH Phan Thi Hue Mother-in-law dId",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              179.49351501464844
+            ],
+            [
+              553.0146484375,
+              179.49351501464844
+            ],
+            [
+              553.0146484375,
+              198.80050659179688
+            ],
+            [
+              87.54299926757812,
+              198.80050659179688
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.574286460876465,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b908eea3",
+      "type": "NarrativeText",
+      "content": "84 PPH Vu Thi Lien Wife CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              205.8935089111328
+            ],
+            [
+              553.1270141601562,
+              205.8935089111328
+            ],
+            [
+              553.1270141601562,
+              225.20050048828125
+            ],
+            [
+              87.54299926757812,
+              225.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.715660095214844,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c626a2be",
+      "type": "NarrativeText",
+      "content": "85 PPH Nguyen Vu Hoang Phuong Child CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              232.0435028076172
+            ],
+            [
+              553.1270141601562,
+              232.0435028076172
+            ],
+            [
+              553.1270141601562,
+              251.10052490234375
+            ],
+            [
+              87.54299926757812,
+              251.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.671843528747559,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_560f04e0",
+      "type": "NarrativeText",
+      "content": "86 PPH Nguyen Vu Hoang Long Child CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              257.9935302734375
+            ],
+            [
+              553.0791015625,
+              257.9935302734375
+            ],
+            [
+              553.0791015625,
+              277.2505187988281
+            ],
+            [
+              87.54299926757812,
+              277.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.738784790039062,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ced565fe",
+      "type": "NarrativeText",
+      "content": "87 PPH Nguyen Van Thanh Older brother CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.74299621582031,
+              283.8935241699219
+            ],
+            [
+              553.0791015625,
+              283.8935241699219
+            ],
+            [
+              553.0791015625,
+              303.20050048828125
+            ],
+            [
+              87.74299621582031,
+              303.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.743404388427734,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_84de51c5",
+      "type": "NarrativeText",
+      "content": "88 PPH Le Thi Thuy Sister-in-law dId",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              309.8435363769531
+            ],
+            [
+              553.759033203125,
+              309.8435363769531
+            ],
+            [
+              553.759033203125,
+              329.10052490234375
+            ],
+            [
+              87.54299926757812,
+              329.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.894730567932129,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_14e362de",
+      "type": "NarrativeText",
+      "content": "89 PPH Nguyen Van Tin Older brother CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.54299926757812,
+              335.7435302734375
+            ],
+            [
+              553.2686157226562,
+              335.7435302734375
+            ],
+            [
+              553.2686157226562,
+              355.2505187988281
+            ],
+            [
+              87.54299926757812,
+              355.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.785906791687012,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_bc50da3a",
+      "type": "NarrativeText",
+      "content": "90 PPH Vo Thi Minh Thi Sister-in-law CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.53500366210938,
+              361.6435241699219
+            ],
+            [
+              553.2686157226562,
+              361.6435241699219
+            ],
+            [
+              553.2686157226562,
+              381.20050048828125
+            ],
+            [
+              87.53500366210938,
+              381.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.691969871520996,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_eeb79914",
+      "type": "NarrativeText",
+      "content": "91 PPH Nguyen Thi Nghe Sister dc",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.53500366210938,
+              388.04351806640625
+            ],
+            [
+              556.2730712890625,
+              388.04351806640625
+            ],
+            [
+              556.2730712890625,
+              407.60052490234375
+            ],
+            [
+              87.53500366210938,
+              407.60052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.370576858520508,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_df384d91",
+      "type": "NarrativeText",
+      "content": "92 PPH Nguyen Van Chi Brother-in-law dId",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.53500366210938,
+              413.9935302734375
+            ],
+            [
+              554.0205078125,
+              413.9935302734375
+            ],
+            [
+              554.0205078125,
+              433.7505187988281
+            ],
+            [
+              87.53500366210938,
+              433.7505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.566986083984375,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e65866ea",
+      "type": "NarrativeText",
+      "content": "93 PPH Nguyen Thi Diep Sister CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.53500366210938,
+              440.3935241699219
+            ],
+            [
+              553.5300903320312,
+              440.3935241699219
+            ],
+            [
+              553.5300903320312,
+              459.9005126953125
+            ],
+            [
+              87.53500366210938,
+              459.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.57689380645752,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_53c3a82e",
+      "type": "NarrativeText",
+      "content": "94 PPH Nguyen Cong Chanh Brother-in-law CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.53500366210938,
+              466.29351806640625
+            ],
+            [
+              553.5300903320312,
+              466.29351806640625
+            ],
+            [
+              553.5300903320312,
+              485.85052490234375
+            ],
+            [
+              87.53500366210938,
+              485.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.714631080627441,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_62e527a4",
+      "type": "NarrativeText",
+      "content": "95 PPH Nguyen Thi Ha Sibling CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              492.2435302734375
+            ],
+            [
+              553.5300903320312,
+              492.2435302734375
+            ],
+            [
+              553.5300903320312,
+              511.7505187988281
+            ],
+            [
+              87.28500366210938,
+              511.7505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.806840896606445,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_fe2cf8a0",
+      "type": "NarrativeText",
+      "content": "96 PPH Nguyen Thi Huong Sibling CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              518.1434936523438
+            ],
+            [
+              553.5300903320312,
+              518.1434936523438
+            ],
+            [
+              553.5300903320312,
+              537.6505126953125
+            ],
+            [
+              87.28500366210938,
+              537.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.866865158081055,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_63a3f3af",
+      "type": "NarrativeText",
+      "content": "97 PPH Nguyen Doan Hung Brother-in-law CIC",
+      "metadata": {
+        "page_number": 5,
+        "coordinates": {
+          "points": [
+            [
+              87.28500366210938,
+              544.0435180664062
+            ],
+            [
+              553.7800903320312,
+              544.0435180664062
+            ],
+            [
+              553.7800903320312,
+              563.8505249023438
+            ],
+            [
+              87.28500366210938,
+              563.8505249023438
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.8480806350708,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c7dae6bc",
+      "type": "NarrativeText",
+      "content": "98 PPH Phong Phu Home Textile Joint Stock Company Chairman of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              87.78500366210938,
+              18.243488311767578
+            ],
+            [
+              611.1570434570312,
+              18.243488311767578
+            ],
+            [
+              611.1570434570312,
+              46.6505126953125
+            ],
+            [
+              87.78500366210938,
+              46.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.889669418334961,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_aef7baaa",
+      "type": "NarrativeText",
+      "content": "99 PPH Doan Kien Chief Executive Officer CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              87.78500366210938,
+              44.738014221191406
+            ],
+            [
+              552.6270141601562,
+              44.738014221191406
+            ],
+            [
+              552.6270141601562,
+              73.18053436279297
+            ],
+            [
+              87.78500366210938,
+              73.18053436279297
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.78335189819336,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b8116b9a",
+      "type": "NarrativeText",
+      "content": "100 PPH Do Huyen Anh Wife dC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              82.58499908447266,
+              75.84352111816406
+            ],
+            [
+              553.7718505859375,
+              75.84352111816406
+            ],
+            [
+              553.7718505859375,
+              97.25051879882812
+            ],
+            [
+              82.58499908447266,
+              97.25051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.524646759033203,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6d3e2748",
+      "type": "NarrativeText",
+      "content": "101 PPH Doan Dieu Han Child CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              101.74351501464844
+            ],
+            [
+              552.0696411132812,
+              101.74351501464844
+            ],
+            [
+              552.0696411132812,
+              123.20050048828125
+            ],
+            [
+              82.33499908447266,
+              123.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.314613342285156,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7a40e49e",
+      "type": "NarrativeText",
+      "content": "102 PPH Doan Thuc Father CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              127.64350891113281
+            ],
+            [
+              552.0696411132812,
+              127.64350891113281
+            ],
+            [
+              552.0696411132812,
+              149.10052490234375
+            ],
+            [
+              82.33499908447266,
+              149.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.454752922058105,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_7c690ea3",
+      "type": "NarrativeText",
+      "content": "103 PPH Dang Khanh Van Mother CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              82.13500213623047,
+              153.84352111816406
+            ],
+            [
+              552.0696411132812,
+              153.84352111816406
+            ],
+            [
+              552.0696411132812,
+              175.50051879882812
+            ],
+            [
+              82.13500213623047,
+              175.50051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.514689445495605,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d252a2ab",
+      "type": "NarrativeText",
+      "content": "104 PPH Do Van BINH Father-in-law CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              81.88500213623047,
+              180.24351501464844
+            ],
+            [
+              552.0696411132812,
+              180.24351501464844
+            ],
+            [
+              552.0696411132812,
+              201.6505126953125
+            ],
+            [
+              81.88500213623047,
+              201.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.539824485778809,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_125895e5",
+      "type": "NarrativeText",
+      "content": "105 PPH Dinh Thi Hang Mother-in-law CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              81.88500213623047,
+              206.3935089111328
+            ],
+            [
+              552.11962890625,
+              206.3935089111328
+            ],
+            [
+              552.11962890625,
+              227.85052490234375
+            ],
+            [
+              81.88500213623047,
+              227.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.48686695098877,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_76b5ce56",
+      "type": "NarrativeText",
+      "content": "106 PPH Doan Trinh Sibling CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              81.38500213623047,
+              232.5435028076172
+            ],
+            [
+              552.11962890625,
+              232.5435028076172
+            ],
+            [
+              552.11962890625,
+              254.00051879882812
+            ],
+            [
+              81.38500213623047,
+              254.00051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.646502494812012,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_27d0fac7",
+      "type": "NarrativeText",
+      "content": "107 PPH Bui Thi Hoang Lan Sister-in-law CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              81.38500213623047,
+              258.4435119628906
+            ],
+            [
+              551.880126953125,
+              258.4435119628906
+            ],
+            [
+              551.880126953125,
+              279.9005126953125
+            ],
+            [
+              81.38500213623047,
+              279.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.629920959472656,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1a3285cf",
+      "type": "NarrativeText",
+      "content": "108 PPH Phong Phu - Daewon — Thu Duc Housing Development Corporation",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              81.38500213623047,
+              280.04351806640625
+            ],
+            [
+              293.4718933105469,
+              280.04351806640625
+            ],
+            [
+              293.4718933105469,
+              321.45050048828125
+            ],
+            [
+              81.38500213623047,
+              321.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.564899444580078,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_76e6269a",
+      "type": "NarrativeText",
+      "content": "Member of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              312.385009765625,
+              287.2435302734375
+            ],
+            [
+              610.7203369140625,
+              287.2435302734375
+            ],
+            [
+              610.7203369140625,
+              323.35052490234375
+            ],
+            [
+              312.385009765625,
+              323.35052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.72440242767334,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_750ca7f8",
+      "type": "NarrativeText",
+      "content": "109 PPH Dong Nam Textile Joint Stock Company Member of the Board of Directors / General Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              80.93499755859375,
+              322.54351806640625
+            ],
+            [
+              610.45703125,
+              322.54351806640625
+            ],
+            [
+              610.45703125,
+              350.95050048828125
+            ],
+            [
+              80.93499755859375,
+              350.95050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.586791038513184,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ac45682d",
+      "type": "NarrativeText",
+      "content": "110 PPH Truong Thi Ngoc Phuong Member of the Board of Directors / Chief CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              80.68499755859375,
+              349.9880065917969
+            ],
+            [
+              551.630126953125,
+              349.9880065917969
+            ],
+            [
+              551.630126953125,
+              378.48052978515625
+            ],
+            [
+              80.68499755859375,
+              378.48052978515625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.524646759033203,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_adeddb7e",
+      "type": "NarrativeText",
+      "content": "111 PPH Truong Van Nghia Father dId",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              80.43499755859375,
+              381.5935363769531
+            ],
+            [
+              552.1746826171875,
+              381.5935363769531
+            ],
+            [
+              552.1746826171875,
+              403.2505187988281
+            ],
+            [
+              80.43499755859375,
+              403.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.393409729003906,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a5f974df",
+      "type": "NarrativeText",
+      "content": "112 PPH Nguyen Thi Ba Mother CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              80.43499755859375,
+              407.7435302734375
+            ],
+            [
+              551.6780395507812,
+              407.7435302734375
+            ],
+            [
+              551.6780395507812,
+              429.20050048828125
+            ],
+            [
+              80.43499755859375,
+              429.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.528312683105469,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a7fabf3d",
+      "type": "NarrativeText",
+      "content": "113 PPH Pham Van Hap Father-in-law CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              80.18499755859375,
+              433.8935241699219
+            ],
+            [
+              551.4280395507812,
+              433.8935241699219
+            ],
+            [
+              551.4280395507812,
+              455.60052490234375
+            ],
+            [
+              80.18499755859375,
+              455.60052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.533546447753906,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b04034ad",
+      "type": "NarrativeText",
+      "content": "114 PPH Pham Thi Loi Mother-in-law CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              79.93499755859375,
+              459.8435363769531
+            ],
+            [
+              551.130126953125,
+              459.8435363769531
+            ],
+            [
+              551.130126953125,
+              481.5005187988281
+            ],
+            [
+              79.93499755859375,
+              481.5005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.539824485778809,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_28f18615",
+      "type": "NarrativeText",
+      "content": "115 PPH Pham Xuan Thuc HusBANd CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              79.48500061035156,
+              485.7435302734375
+            ],
+            [
+              551.1685791015625,
+              485.7435302734375
+            ],
+            [
+              551.1685791015625,
+              507.45050048828125
+            ],
+            [
+              79.48500061035156,
+              507.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.673909187316895,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c3726c18",
+      "type": "NarrativeText",
+      "content": "116 PPH Pham TruongAnh Thu Child CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              79.48500061035156,
+              511.6435241699219
+            ],
+            [
+              551.1685791015625,
+              511.6435241699219
+            ],
+            [
+              551.1685791015625,
+              533.3505249023438
+            ],
+            [
+              79.48500061035156,
+              533.3505249023438
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.646502494812012,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1b5123b6",
+      "type": "NarrativeText",
+      "content": "117 PPH Pham Truong Phuong Thuy Child CIC",
+      "metadata": {
+        "page_number": 6,
+        "coordinates": {
+          "points": [
+            [
+              79.23500061035156,
+              537.843505859375
+            ],
+            [
+              550.8685913085938,
+              537.843505859375
+            ],
+            [
+              550.8685913085938,
+              559.25048828125
+            ],
+            [
+              79.23500061035156,
+              559.25048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.721831321716309,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ec2cc0b4",
+      "type": "NarrativeText",
+      "content": "118 PPH Truong Thi Ngoc Thuy Sister",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              83.33499908447266,
+              22.543537139892578
+            ],
+            [
+              447.93115234375,
+              22.543537139892578
+            ],
+            [
+              447.93115234375,
+              37.50048828125
+            ],
+            [
+              83.33499908447266,
+              37.50048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.564899444580078,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_29052e26",
+      "type": "NarrativeText",
+      "content": "119 PPH Dinh Doan Kim Brother-in-law dc",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              83.08499908447266,
+              48.44350051879883
+            ],
+            [
+              555.8407592773438,
+              48.44350051879883
+            ],
+            [
+              555.8407592773438,
+              69.20050048828125
+            ],
+            [
+              83.08499908447266,
+              69.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.678040504455566,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f68d2a31",
+      "type": "NarrativeText",
+      "content": "120 PPH Truong Thi Ngoc Huong Sibling cc",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              83.08499908447266,
+              74.14350891113281
+            ],
+            [
+              555.8853759765625,
+              74.14350891113281
+            ],
+            [
+              555.8853759765625,
+              95.10052490234375
+            ],
+            [
+              83.08499908447266,
+              95.10052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.524646759033203,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2a685255",
+      "type": "NarrativeText",
+      "content": "121 PPH Phong Phu International Joint Stock Company Member of the Board of Directors Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              82.83499908447266,
+              93.59352111816406
+            ],
+            [
+              610.6715087890625,
+              93.59352111816406
+            ],
+            [
+              610.6715087890625,
+              122.00051879882812
+            ],
+            [
+              82.83499908447266,
+              122.00051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.29428482055664,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2d02666c",
+      "type": "NarrativeText",
+      "content": "122 PPH Nam Duong Phu Joint Stock Company Member of the Board of Directors / General Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              82.58499908447266,
+              119.49351501464844
+            ],
+            [
+              610.6771240234375,
+              119.49351501464844
+            ],
+            [
+              610.6771240234375,
+              147.9005126953125
+            ],
+            [
+              82.58499908447266,
+              147.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.528312683105469,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_12f02b94",
+      "type": "NarrativeText",
+      "content": "123 PPH Nguyen Thi My Le Chairman of the SupeIVisory Board dId",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              146.23800659179688
+            ],
+            [
+              553.0704956054688,
+              146.23800659179688
+            ],
+            [
+              553.0704956054688,
+              174.68051147460938
+            ],
+            [
+              82.33499908447266,
+              174.68051147460938
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.627846717834473,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8897f759",
+      "type": "NarrativeText",
+      "content": "124 PPH Nguyen Van Lang Father dId",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              178.2935028076172
+            ],
+            [
+              553.0704956054688,
+              178.2935028076172
+            ],
+            [
+              553.0704956054688,
+              199.25051879882812
+            ],
+            [
+              82.33499908447266,
+              199.25051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.539824485778809,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a08e4ed7",
+      "type": "NarrativeText",
+      "content": "125 PPH Nguyen Thi Boi Mother CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              204.44349670410156
+            ],
+            [
+              552.5791015625,
+              204.44349670410156
+            ],
+            [
+              552.5791015625,
+              225.45050048828125
+            ],
+            [
+              82.33499908447266,
+              225.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.505773544311523,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2115e409",
+      "type": "NarrativeText",
+      "content": "126 PPH Ho Dinh Quy Father-in-law cic",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              82.13500213623047,
+              230.6435089111328
+            ],
+            [
+              554.1248779296875,
+              230.6435089111328
+            ],
+            [
+              554.1248779296875,
+              251.60052490234375
+            ],
+            [
+              82.13500213623047,
+              251.60052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.555502891540527,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_faa945a9",
+      "type": "NarrativeText",
+      "content": "127 PPH Tran Thi Tram Mother-in-law dId",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              81.88500213623047,
+              256.54351806640625
+            ],
+            [
+              553.1246337890625,
+              256.54351806640625
+            ],
+            [
+              553.1246337890625,
+              277.5005187988281
+            ],
+            [
+              81.88500213623047,
+              277.5005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.721831321716309,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f5353e43",
+      "type": "NarrativeText",
+      "content": "128 PPH Ho Ngoc Hai HusBANd dId",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              81.63500213623047,
+              282.4435119628906
+            ],
+            [
+              553.1246337890625,
+              282.4435119628906
+            ],
+            [
+              553.1246337890625,
+              303.45050048828125
+            ],
+            [
+              81.63500213623047,
+              303.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.750072479248047,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1e96c7b1",
+      "type": "NarrativeText",
+      "content": "129 PPH Ho Dinh Phu Child CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              81.63500213623047,
+              308.3935241699219
+            ],
+            [
+              552.6270141601562,
+              308.3935241699219
+            ],
+            [
+              552.6270141601562,
+              329.35052490234375
+            ],
+            [
+              81.63500213623047,
+              329.35052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.678040504455566,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_07e69047",
+      "type": "NarrativeText",
+      "content": "130 PPH Ho Dinh Phong Child CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              81.38500213623047,
+              334.29351806640625
+            ],
+            [
+              552.66748046875,
+              334.29351806640625
+            ],
+            [
+              552.66748046875,
+              355.2505187988281
+            ],
+            [
+              81.38500213623047,
+              355.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.61539077758789,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_45a95e7e",
+      "type": "NarrativeText",
+      "content": "131 PPH Nguyen Van Cham Older brother CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              81.13500213623047,
+              360.4435119628906
+            ],
+            [
+              552.36962890625,
+              360.4435119628906
+            ],
+            [
+              552.36962890625,
+              381.45050048828125
+            ],
+            [
+              81.13500213623047,
+              381.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.491596221923828,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8db87636",
+      "type": "NarrativeText",
+      "content": "132 PPH Nguyen Thi Tuyet Hoa Sister-in-law CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              80.93499755859375,
+              386.6435241699219
+            ],
+            [
+              552.36962890625,
+              386.6435241699219
+            ],
+            [
+              552.36962890625,
+              407.60052490234375
+            ],
+            [
+              80.93499755859375,
+              407.60052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.601360321044922,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_54077731",
+      "type": "NarrativeText",
+      "content": "133 PPH Nguyen Thi Thang Sister CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              80.68499755859375,
+              412.79351806640625
+            ],
+            [
+              552.11962890625,
+              412.79351806640625
+            ],
+            [
+              552.11962890625,
+              434.0005187988281
+            ],
+            [
+              80.68499755859375,
+              434.0005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.60915756225586,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_a640a191",
+      "type": "NarrativeText",
+      "content": "134 PPH Le Luong Tai Brother-in-law CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              80.68499755859375,
+              438.6935119628906
+            ],
+            [
+              552.11962890625,
+              438.6935119628906
+            ],
+            [
+              552.11962890625,
+              459.9005126953125
+            ],
+            [
+              80.68499755859375,
+              459.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.630958557128906,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_27f7a25c",
+      "type": "NarrativeText",
+      "content": "135 PPH Nguyen Van Phuong Older brother CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              80.43499755859375,
+              464.8435363769531
+            ],
+            [
+              552.11962890625,
+              464.8435363769531
+            ],
+            [
+              552.11962890625,
+              486.0505065917969
+            ],
+            [
+              80.43499755859375,
+              486.0505065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.673909187316895,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_0bab89cc",
+      "type": "NarrativeText",
+      "content": "136 PPH Nguyen Thi Dieu Sister CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              80.18499755859375,
+              490.79351806640625
+            ],
+            [
+              552.16748046875,
+              490.79351806640625
+            ],
+            [
+              552.16748046875,
+              511.7505187988281
+            ],
+            [
+              80.18499755859375,
+              511.7505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.737244606018066,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e4f1a8d6",
+      "type": "NarrativeText",
+      "content": "137 PPH Nguyen Thi Hien Sister CIC",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              80.18499755859375,
+              516.6934814453125
+            ],
+            [
+              551.9280395507812,
+              516.6934814453125
+            ],
+            [
+              551.9280395507812,
+              537.9005126953125
+            ],
+            [
+              80.18499755859375,
+              537.9005126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.721831321716309,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_439943bf",
+      "type": "NarrativeText",
+      "content": "138 PPH Mai Duy Thuan Brother-in-law cic",
+      "metadata": {
+        "page_number": 7,
+        "coordinates": {
+          "points": [
+            [
+              79.93499755859375,
+              542.843505859375
+            ],
+            [
+              553.4945678710938,
+              542.843505859375
+            ],
+            [
+              553.4945678710938,
+              564.050537109375
+            ],
+            [
+              79.93499755859375,
+              564.050537109375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.750072479248047,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c542c50c",
+      "type": "NarrativeText",
+      "content": "139 PPH Nguyen Van Luong Older brother cc",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              80.93499755859375,
+              26.143512725830078
+            ],
+            [
+              553.8270874023438,
+              26.143512725830078
+            ],
+            [
+              553.8270874023438,
+              45.45050048828125
+            ],
+            [
+              80.93499755859375,
+              45.45050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.586791038513184,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_597d3e23",
+      "type": "NarrativeText",
+      "content": "140 PPH Nguyen Thi Ngoc Thu Sister-in-law cc",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.13500213623047,
+              52.04353713989258
+            ],
+            [
+              553.7354125976562,
+              52.04353713989258
+            ],
+            [
+              553.7354125976562,
+              71.35052490234375
+            ],
+            [
+              81.13500213623047,
+              71.35052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.451061248779297,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d3942a14",
+      "type": "NarrativeText",
+      "content": "141 PPH Nguyen Van Loi Older brother cic",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.13500213623047,
+              77.99351501464844
+            ],
+            [
+              552.4110107421875,
+              77.99351501464844
+            ],
+            [
+              552.4110107421875,
+              97.05050659179688
+            ],
+            [
+              81.13500213623047,
+              97.05050659179688
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.21472454071045,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_1f386909",
+      "type": "NarrativeText",
+      "content": "142 PPH Dao Thi TuyetNhung Sister-in-law cic",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.38500213623047,
+              103.64350891113281
+            ],
+            [
+              552.6610107421875,
+              103.64350891113281
+            ],
+            [
+              552.6610107421875,
+              122.95050048828125
+            ],
+            [
+              81.38500213623047,
+              122.95050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.362601280212402,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_6148d514",
+      "type": "NarrativeText",
+      "content": "143 PPH Nguyen Thi Le Hang Sibling cic",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.13500213623047,
+              129.84352111816406
+            ],
+            [
+              552.9248657226562,
+              129.84352111816406
+            ],
+            [
+              552.9248657226562,
+              148.85052490234375
+            ],
+            [
+              81.13500213623047,
+              148.85052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.533546447753906,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f9b9b342",
+      "type": "NarrativeText",
+      "content": "144 PPH Vu Thi Thuy Duong Member of the SupeIVisory Board CIC",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.38500213623047,
+              149.8380126953125
+            ],
+            [
+              551.4280395507812,
+              149.8380126953125
+            ],
+            [
+              551.4280395507812,
+              178.530517578125
+            ],
+            [
+              81.38500213623047,
+              178.530517578125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.447896003723145,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_aee60d71",
+      "type": "NarrativeText",
+      "content": "145 PPH Vu Huu Xich Father dc",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.2239990234375,
+              182.3935089111328
+            ],
+            [
+              554.3908081054688,
+              182.3935089111328
+            ],
+            [
+              554.3908081054688,
+              201.20050048828125
+            ],
+            [
+              82.2239990234375,
+              201.20050048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.117118835449219,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_0f43c86c",
+      "type": "NarrativeText",
+      "content": "146 PPH Pham Thi Van Mother dc",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.38500213623047,
+              208.5435028076172
+            ],
+            [
+              554.3036499023438,
+              208.5435028076172
+            ],
+            [
+              554.3036499023438,
+              227.60052490234375
+            ],
+            [
+              81.38500213623047,
+              227.60052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.555502891540527,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_37b6f093",
+      "type": "NarrativeText",
+      "content": "147 PPH Nguyen Dang Nghe Father-in-law cic",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.63500213623047,
+              234.44349670410156
+            ],
+            [
+              553.6109619140625,
+              234.44349670410156
+            ],
+            [
+              553.6109619140625,
+              253.50051879882812
+            ],
+            [
+              81.63500213623047,
+              253.50051879882812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.537208557128906,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9e5264c1",
+      "type": "NarrativeText",
+      "content": "148 PPH Nguyen Thi Suong Mother-in-law cic",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.88500213623047,
+              260.3935241699219
+            ],
+            [
+              553.6109619140625,
+              260.3935241699219
+            ],
+            [
+              553.6109619140625,
+              279.6505126953125
+            ],
+            [
+              81.88500213623047,
+              279.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.564899444580078,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b0209329",
+      "type": "NarrativeText",
+      "content": "149 PPH Nguyen DangNam HusBANd cic",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.88500213623047,
+              286.54351806640625
+            ],
+            [
+              553.8609619140625,
+              286.54351806640625
+            ],
+            [
+              553.8609619140625,
+              305.35052490234375
+            ],
+            [
+              81.88500213623047,
+              305.35052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.586791038513184,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_759f1486",
+      "type": "NarrativeText",
+      "content": "150 PPH Nguyen Thuy Khanh Child CIC",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.88500213623047,
+              312.4435119628906
+            ],
+            [
+              552.6270141601562,
+              312.4435119628906
+            ],
+            [
+              552.6270141601562,
+              331.5005187988281
+            ],
+            [
+              81.88500213623047,
+              331.5005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.524646759033203,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_92dd2738",
+      "type": "NarrativeText",
+      "content": "151 PPH Nguyen Minh Anh Child CIC",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              81.88500213623047,
+              338.3935241699219
+            ],
+            [
+              552.6270141601562,
+              338.3935241699219
+            ],
+            [
+              552.6270141601562,
+              357.6505126953125
+            ],
+            [
+              81.88500213623047,
+              357.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.29428482055664,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_db008599",
+      "type": "NarrativeText",
+      "content": "152 PPH Vu Nam Tranh Older brother dId",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.13500213623047,
+              364.29351806640625
+            ],
+            [
+              553.0704956054688,
+              364.29351806640625
+            ],
+            [
+              553.0704956054688,
+              383.60052490234375
+            ],
+            [
+              82.13500213623047,
+              383.60052490234375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.43628215789795,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_bdbcb194",
+      "type": "NarrativeText",
+      "content": "153 PPH Phan Thi Chau Sister-in-law dId",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.13500213623047,
+              390.4435119628906
+            ],
+            [
+              553.6787719726562,
+              390.4435119628906
+            ],
+            [
+              553.6787719726562,
+              410.0005187988281
+            ],
+            [
+              82.13500213623047,
+              410.0005187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.419894218444824,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f961770a",
+      "type": "NarrativeText",
+      "content": "154 PPH Vu Thi Thuy Nga Sister DC",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              416.8435363769531
+            ],
+            [
+              553.7645874023438,
+              416.8435363769531
+            ],
+            [
+              553.7645874023438,
+              436.1505126953125
+            ],
+            [
+              82.33499908447266,
+              436.1505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.46634578704834,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_76d78643",
+      "type": "NarrativeText",
+      "content": "155 PPH Tang Phuoc Hung Brother-in-law dId",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              442.79351806640625
+            ],
+            [
+              553.6246337890625,
+              442.79351806640625
+            ],
+            [
+              553.6246337890625,
+              462.0505065917969
+            ],
+            [
+              82.33499908447266,
+              462.0505065917969
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.505773544311523,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_00247114",
+      "type": "NarrativeText",
+      "content": "156 PPH Viet Thang Corporation Chairman of the SupeIVisory Board Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              462.2435302734375
+            ],
+            [
+              611.6514282226562,
+              462.2435302734375
+            ],
+            [
+              611.6514282226562,
+              490.6505126953125
+            ],
+            [
+              82.33499908447266,
+              490.6505126953125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.555502891540527,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9b09bdaa",
+      "type": "NarrativeText",
+      "content": "157 PPH Le Hong Linh Member of the SupeIVisory Board dId",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              488.9380187988281
+            ],
+            [
+              554.1190185546875,
+              488.9380187988281
+            ],
+            [
+              554.1190185546875,
+              517.4305419921875
+            ],
+            [
+              82.33499908447266,
+              517.4305419921875
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.629920959472656,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ce7afe8e",
+      "type": "NarrativeText",
+      "content": "158 PPH Le Van Thong Father CIC",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              520.7935180664062
+            ],
+            [
+              553.568603515625,
+              520.7935180664062
+            ],
+            [
+              553.568603515625,
+              541.50048828125
+            ],
+            [
+              82.33499908447266,
+              541.50048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.657888412475586,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_b3dad991",
+      "type": "NarrativeText",
+      "content": "159 PPH Tran Thi Phan Mother CIC",
+      "metadata": {
+        "page_number": 8,
+        "coordinates": {
+          "points": [
+            [
+              82.33499908447266,
+              546.6934814453125
+            ],
+            [
+              553.568603515625,
+              546.6934814453125
+            ],
+            [
+              553.568603515625,
+              566.00048828125
+            ],
+            [
+              82.33499908447266,
+              566.00048828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.586791038513184,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c96c032b",
+      "type": "NarrativeText",
+      "content": "160 PPH Nguyen Van Ha Father-in-law cc",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              85.42900085449219,
+              20.56702423095703
+            ],
+            [
+              558.3652954101562,
+              20.56702423095703
+            ],
+            [
+              558.3652954101562,
+              44.390987396240234
+            ],
+            [
+              85.42900085449219,
+              44.390987396240234
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.864971160888672,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_238e2d79",
+      "type": "NarrativeText",
+      "content": "161 PPH Khuong Thi Ly Mother-in-law cc",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              85.17900085449219,
+              46.26703643798828
+            ],
+            [
+              558.1152954101562,
+              46.26703643798828
+            ],
+            [
+              558.1152954101562,
+              70.291015625
+            ],
+            [
+              85.17900085449219,
+              70.291015625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.638199806213379,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_0dfbe595",
+      "type": "NarrativeText",
+      "content": "162 PPH Nguyen Thi Phuong Boi Wife",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              84.67900085449219,
+              72.16699981689453
+            ],
+            [
+              446.9239501953125,
+              72.16699981689453
+            ],
+            [
+              446.9239501953125,
+              89.49102783203125
+            ],
+            [
+              84.67900085449219,
+              89.49102783203125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.869424819946289,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_fe22df8e",
+      "type": "NarrativeText",
+      "content": "163 PPH Le Hong Hai Child CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              84.67900085449219,
+              97.86701202392578
+            ],
+            [
+              554.501708984375,
+              97.86701202392578
+            ],
+            [
+              554.501708984375,
+              121.64102172851562
+            ],
+            [
+              84.67900085449219,
+              121.64102172851562
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.781682968139648,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_69faaab3",
+      "type": "NarrativeText",
+      "content": "164 PPH Le Anh Khoa Child CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              84.47899627685547,
+              123.76700592041016
+            ],
+            [
+              554.5511474609375,
+              123.76700592041016
+            ],
+            [
+              554.5511474609375,
+              147.791015625
+            ],
+            [
+              84.47899627685547,
+              147.791015625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.787854194641113,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_604dbd13",
+      "type": "NarrativeText",
+      "content": "165 PPH Le Thi Anh Tuyet Child cic",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              83.97899627685547,
+              149.9169921875
+            ],
+            [
+              555.8826293945312,
+              149.9169921875
+            ],
+            [
+              555.8826293945312,
+              173.99102783203125
+            ],
+            [
+              83.97899627685547,
+              173.99102783203125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.829833984375,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_290c9ff3",
+      "type": "NarrativeText",
+      "content": "166 PPH Le Hong SOn Sibling CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              83.97899627685547,
+              176.3170166015625
+            ],
+            [
+              554.062744140625,
+              176.3170166015625
+            ],
+            [
+              554.062744140625,
+              200.39102172851562
+            ],
+            [
+              83.97899627685547,
+              200.39102172851562
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.803545951843262,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_319c425b",
+      "type": "NarrativeText",
+      "content": "167 PPH Nguyen Thi Mai Hoa Sister-in-law CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              83.72899627685547,
+              202.51699829101562
+            ],
+            [
+              554.1101684570312,
+              202.51699829101562
+            ],
+            [
+              554.1101684570312,
+              226.541015625
+            ],
+            [
+              83.72899627685547,
+              226.541015625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.879995346069336,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_2c65005c",
+      "type": "NarrativeText",
+      "content": "168 PPH Viet Nam Textile Garment Materials Trading And Director Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              83.27899932861328,
+              222.9169921875
+            ],
+            [
+              612.097900390625,
+              222.9169921875
+            ],
+            [
+              612.097900390625,
+              252.94100952148438
+            ],
+            [
+              83.27899932861328,
+              252.94100952148438
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.984038352966309,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d8dfd34b",
+      "type": "NarrativeText",
+      "content": "169 PPH Pham Thi Dieu Thuy Authorized Person for Information CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              83.27899932861328,
+              250.1160125732422
+            ],
+            [
+              553.5516967773438,
+              250.1160125732422
+            ],
+            [
+              553.5516967773438,
+              279.5010070800781
+            ],
+            [
+              83.27899932861328,
+              279.5010070800781
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.910536766052246,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_f69e0246",
+      "type": "NarrativeText",
+      "content": "170 PPH Vo Duy Sang Chng CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              82.77899932861328,
+              280.5169982910156
+            ],
+            [
+              553.6011352539062,
+              280.5169982910156
+            ],
+            [
+              553.6011352539062,
+              304.541015625
+            ],
+            [
+              82.77899932861328,
+              304.541015625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.957568168640137,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_cd4070c7",
+      "type": "NarrativeText",
+      "content": "171 PPH Vo Duy Khuong Child CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              82.77899932861328,
+              306.1669921875
+            ],
+            [
+              553.1127319335938,
+              306.1669921875
+            ],
+            [
+              553.1127319335938,
+              330.4410095214844
+            ],
+            [
+              82.77899932861328,
+              330.4410095214844
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.536484718322754,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_e14c0c1f",
+      "type": "NarrativeText",
+      "content": "172 PPH Vo Pham Thuy Vy Child CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              82.27899932861328,
+              332.3170166015625
+            ],
+            [
+              553.16015625,
+              332.3170166015625
+            ],
+            [
+              553.16015625,
+              356.3910217285156
+            ],
+            [
+              82.27899932861328,
+              356.3910217285156
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.869424819946289,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_699c57c3",
+      "type": "NarrativeText",
+      "content": "173 PPH Pham Van Nam Father CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              81.8290023803711,
+              358.2669982910156
+            ],
+            [
+              552.6127319335938,
+              358.2669982910156
+            ],
+            [
+              552.6127319335938,
+              382.541015625
+            ],
+            [
+              81.8290023803711,
+              382.541015625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.954255104064941,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_8fc53a95",
+      "type": "NarrativeText",
+      "content": "174 PPH Nguyen Thi Loi Mother CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              81.8290023803711,
+              384.4169921875
+            ],
+            [
+              552.651123046875,
+              384.4169921875
+            ],
+            [
+              552.651123046875,
+              408.6910095214844
+            ],
+            [
+              81.8290023803711,
+              408.6910095214844
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.881107330322266,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_04480eab",
+      "type": "NarrativeText",
+      "content": "175 PPH Dang Thi Ba Mother-in-law",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              81.3290023803711,
+              410.5670166015625
+            ],
+            [
+              486.1243591308594,
+              410.5670166015625
+            ],
+            [
+              486.1243591308594,
+              428.59100341796875
+            ],
+            [
+              81.3290023803711,
+              428.59100341796875
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.925498008728027,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_9a48f10a",
+      "type": "NarrativeText",
+      "content": "176 PPH Pham Anh Tuan Older brother CIC 177 PPH Do Thi Ngoc Lien Sister-in-law CIC 178 PPH Pham Thi Thanh Thuy Sibling CIC 179 PPH Le Thi Tu Anh Chief Accountant CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              80.37899780273438,
+              436.7170104980469
+            ],
+            [
+              552.1016845703125,
+              436.7170104980469
+            ],
+            [
+              552.1016845703125,
+              538.791015625
+            ],
+            [
+              80.37899780273438,
+              538.791015625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.989544868469238,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_c0cfb434",
+      "type": "NarrativeText",
+      "content": "ISO PPH Le Tan Dung Father CIC",
+      "metadata": {
+        "page_number": 9,
+        "coordinates": {
+          "points": [
+            [
+              80.9020004272461,
+              540.6669921875
+            ],
+            [
+              551.1516723632812,
+              540.6669921875
+            ],
+            [
+              551.1516723632812,
+              564.6910400390625
+            ],
+            [
+              80.9020004272461,
+              564.6910400390625
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.25303840637207,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_950e28fd",
+      "type": "NarrativeText",
+      "content": "181 PPH Dao Thi Loi Mother dc 182 PPH Tran Duoc Father-in-law dc 183 PPH Hoang Thi Suong Mother-in-law dc 184 PPH Tran Quoc Tuan Chng dc 185 PPH Tran Ba Long Child CIC 186 PPH Tran Le UYen Nhi Child CIC 187 PPH Le Tuan Anh Older brother CIC 188 PPH Le 1-BANg Anh Sibling CIC 189 PPH Do Thi Thu Trang Sister-in-law CIC 190 PPH Dong Nam Textile Joint Stock Company Chairman of the SupeIVisory Board Related parTY of an insider Business License",
+      "metadata": {
+        "page_number": 10,
+        "coordinates": {
+          "points": [
+            [
+              65.33499908447266,
+              17.993488311767578
+            ],
+            [
+              595.0770874023438,
+              17.993488311767578
+            ],
+            [
+              595.0770874023438,
+              283.2505187988281
+            ],
+            [
+              65.33499908447266,
+              283.2505187988281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 10.113849639892578,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 189,
+    "text_elements": 189,
+    "table_elements": 0,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 4.266641855239868
+  }
+}

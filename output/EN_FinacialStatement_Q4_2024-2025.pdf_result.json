@@ -1,0 +1,113 @@
+{
+  "filename": "EN_FinacialStatement_Q4_2024-2025.pdf",
+  "file_path": "documents\\EN_FinacialStatement_Q4_2024-2025.pdf",
+  "processing_time": "2025-08-11T00:42:56.076961",
+  "parsing_success": true,
+  "strategy_used": "unstructured_ocr",
+  "elements_count": 2,
+  "document_metadata": {
+    "document_id": "doc_b1ee5238",
+    "source_filename": "EN_FinacialStatement_Q4_2024-2025.pdf",
+    "source_path": "documents\\EN_FinacialStatement_Q4_2024-2025.pdf",
+    "ingestion_timestamp": "2025-08-11T00:42:56.075923",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 8.702157020568848,
+    "file_type": "pdf",
+    "page_count": 1,
+    "language": "vi",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_1ae1ed03",
+      "type": "NarrativeText",
+      "content": "Ký bởi: NGUYỄN THỊ KHƯƠNG Ký ngày: 20/7/2025 17:06:40",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              2.0,
+              824.9984741210938
+            ],
+            [
+              120.7845687866211,
+              824.9984741210938
+            ],
+            [
+              120.7845687866211,
+              841.8684692382812
+            ],
+            [
+              2.0,
+              841.8684692382812
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 8.4399995803833,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_d9e43de6",
+      "type": "NarrativeText",
+      "content": "Signature Not Verified",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              2.0,
+              815.1649780273438
+            ],
+            [
+              47.04751968383789,
+              815.1649780273438
+            ],
+            [
+              47.04751968383789,
+              820.0849609375
+            ],
+            [
+              2.0,
+              820.0849609375
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 4.920000076293945,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 2,
+    "text_elements": 2,
+    "table_elements": 0,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 0.27958035469055176
+  }
+}

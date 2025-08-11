@@ -1,0 +1,29 @@
+{
+  "report_generated_at": "2025-08-11T00:42:58.663951",
+  "total_documents": 24,
+  "successful_parses": 24,
+  "failed_parses": 0,
+  "total_elements_extracted": 7146,
+  "average_quality_score": 0.0,
+  "strategy_usage": {
+    "unstructured_ocr": 11,
+    "unstructured_fast": 11,
+    "unknown": 2
+  },
+  "file_type_distribution": {
+    "pdf": 22,
+    "docx": 2
+  },
+  "processing_performance": {
+    "total_processing_time": 49.18460273742676,
+    "average_processing_time": 2.0493584473927817,
+    "fastest_parse": 0.0,
+    "slowest_parse": 12.724241971969604
+  },
+  "element_type_distribution": {
+    "text_elements": 7111,
+    "table_elements": 35,
+    "image_elements": 0,
+    "formula_elements": 0
+  }
+}

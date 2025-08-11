@@ -1,0 +1,78 @@
+{
+  "filename": "5_cst_2025_8_6_fc02996_nghi_quyet_va_bien_ban_dai_hoi_dong_co_dong_bat_thuong_nam_2025.pdf",
+  "file_path": "documents\\5_cst_2025_8_6_fc02996_nghi_quyet_va_bien_ban_dai_hoi_dong_co_dong_bat_thuong_nam_2025.pdf",
+  "processing_time": "2025-08-11T00:42:52.102163",
+  "parsing_success": true,
+  "strategy_used": "unstructured_ocr",
+  "elements_count": 1,
+  "document_metadata": {
+    "document_id": "doc_5afd023b",
+    "source_filename": "5_cst_2025_8_6_fc02996_nghi_quyet_va_bien_ban_dai_hoi_dong_co_dong_bat_thuong_nam_2025.pdf",
+    "source_path": "documents\\5_cst_2025_8_6_fc02996_nghi_quyet_va_bien_ban_dai_hoi_dong_co_dong_bat_thuong_nam_2025.pdf",
+    "ingestion_timestamp": "2025-08-11T00:42:52.100869",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 6.197600364685059,
+    "file_type": "pdf",
+    "page_count": 1,
+    "language": "vi",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_69c3a6d3",
+      "type": "NarrativeText",
+      "content": "Ký bởi: Phạm Phú Mỹ Ngày ký: 30/07/2025 18:29:01 Tổ chức xác thực: VNPT Certification AuthoriTY",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              11.239999771118164,
+              152.70108032226562
+            ],
+            [
+              186.7669677734375,
+              152.70108032226562
+            ],
+            [
+              186.7669677734375,
+              179.70108032226562
+            ],
+            [
+              11.239999771118164,
+              179.70108032226562
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 9.0,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 1,
+    "text_elements": 1,
+    "table_elements": 0,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 0.16592764854431152
+  }
+}

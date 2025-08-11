@@ -1,0 +1,78 @@
+{
+  "filename": "4_cst_2025_8_6_a785ca5_bao_cao_kiem_tra_tu_cac_dai_bieu_du_dai_hoi.pdf",
+  "file_path": "documents\\4_cst_2025_8_6_a785ca5_bao_cao_kiem_tra_tu_cac_dai_bieu_du_dai_hoi.pdf",
+  "processing_time": "2025-08-11T00:42:49.665958",
+  "parsing_success": true,
+  "strategy_used": "unstructured_ocr",
+  "elements_count": 1,
+  "document_metadata": {
+    "document_id": "doc_d7b8db3f",
+    "source_filename": "4_cst_2025_8_6_a785ca5_bao_cao_kiem_tra_tu_cac_dai_bieu_du_dai_hoi.pdf",
+    "source_path": "documents\\4_cst_2025_8_6_a785ca5_bao_cao_kiem_tra_tu_cac_dai_bieu_du_dai_hoi.pdf",
+    "ingestion_timestamp": "2025-08-11T00:42:49.664753",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 1.3533649444580078,
+    "file_type": "pdf",
+    "page_count": 1,
+    "language": "vi",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_f1c51fd0",
+      "type": "NarrativeText",
+      "content": "Ký bởi: Phạm Phú Mỹ Ngày ký: 05/08/2025 12:04:30 Tổ chức xác thực: VNPT Certification AuthoriTY",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              390.239990234375,
+              122.70108032226562
+            ],
+            [
+              565.7669677734375,
+              122.70108032226562
+            ],
+            [
+              565.7669677734375,
+              149.70108032226562
+            ],
+            [
+              390.239990234375,
+              149.70108032226562
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 9.0,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 1,
+    "text_elements": 1,
+    "table_elements": 0,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 0.06573700904846191
+  }
+}

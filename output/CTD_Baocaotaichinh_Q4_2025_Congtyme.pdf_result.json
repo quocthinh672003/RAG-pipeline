@@ -1,0 +1,113 @@
+{
+  "filename": "CTD_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "file_path": "documents\\CTD_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "processing_time": "2025-08-11T00:42:52.560887",
+  "parsing_success": true,
+  "strategy_used": "unstructured_fast",
+  "elements_count": 2,
+  "document_metadata": {
+    "document_id": "doc_9087c2bc",
+    "source_filename": "CTD_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+    "source_path": "documents\\CTD_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+    "ingestion_timestamp": "2025-08-11T00:42:52.559937",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 7.295588493347168,
+    "file_type": "pdf",
+    "page_count": 1,
+    "language": "en",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_da12fad7",
+      "type": "NarrativeText",
+      "content": "Digitally signed by CÔNG TY CỔ PHẦN XÂY DỰNG COTECCONS DN: C=VN, S=THÀNH PHỐ HỒ CHÍ MINH, CN=CÔNG TY CỔ PHẦN XÂY DỰNG COTECCONS, OID.0.9.2342.19200300.100.1.1= MST:0303443233 Reason: I am the author of this DOcument Location: your signing location here Date: 2025.07.31 14:49:22+07'00' Foxit Reader Version: 10.1.0",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              101.48178100585938,
+              187.45401000976562
+            ],
+            [
+              221.45538330078125,
+              187.45401000976562
+            ],
+            [
+              221.45538330078125,
+              314.4233703613281
+            ],
+            [
+              101.48178100585938,
+              314.4233703613281
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 8.125,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_df663f4d",
+      "type": "Title",
+      "content": "CÔNG TY CỔ PHẦN XÂY DỰNG COTECCON S",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              100.40973663330078,
+              63.80891418457031
+            ],
+            [
+              223.59149169921875,
+              63.80891418457031
+            ],
+            [
+              223.59149169921875,
+              184.54312133789062
+            ],
+            [
+              100.40973663330078,
+              184.54312133789062
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 21.099998474121094,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 2,
+    "text_elements": 2,
+    "table_elements": 0,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 0.22341060638427734
+  }
+}

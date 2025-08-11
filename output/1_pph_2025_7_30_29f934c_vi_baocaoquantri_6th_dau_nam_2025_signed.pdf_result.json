@@ -1,0 +1,113 @@
+{
+  "filename": "1_pph_2025_7_30_29f934c_vi_baocaoquantri_6th_dau_nam_2025_signed.pdf",
+  "file_path": "documents\\1_pph_2025_7_30_29f934c_vi_baocaoquantri_6th_dau_nam_2025_signed.pdf",
+  "processing_time": "2025-08-11T00:42:22.566731",
+  "parsing_success": true,
+  "strategy_used": "unstructured_fast",
+  "elements_count": 2,
+  "document_metadata": {
+    "document_id": "doc_9b4f12bc",
+    "source_filename": "1_pph_2025_7_30_29f934c_vi_baocaoquantri_6th_dau_nam_2025_signed.pdf",
+    "source_path": "documents\\1_pph_2025_7_30_29f934c_vi_baocaoquantri_6th_dau_nam_2025_signed.pdf",
+    "ingestion_timestamp": "2025-08-11T00:42:22.565903",
+    "permission_groups": [
+      "default_access"
+    ],
+    "file_size_mb": 10.755640029907227,
+    "file_type": "pdf",
+    "page_count": 1,
+    "language": "en",
+    "title": null,
+    "author": null,
+    "subject": null,
+    "keywords": []
+  },
+  "elements": [
+    {
+      "element_id": "elem_c76ae3a7",
+      "type": "NarrativeText",
+      "content": "Digitally signed by TỔNG CÔNG TY CỔ PHẦN PHONG PHÚ DN: C=VN, S=TP Hồ Chí Minh, L=\"48 Tăng Nhơn Phú, Khu Phố 18, Phường Tăng Nhơn Phú B, Thành Phố Thủ Đức, Thành Phố Hồ Chí Minh\", O=TỔNG CÔNG TY CỔ PHẦN PHONG PHÚ, CN=TỔNG CÔNG TY CỔ PHẦN PHONG PHÚ, OID.0.9.2342.19200300.100.1.1=MST: 0301446006, E=ltltam@phongphucorp.com Reason: I am the author of this DOcument Location: your signing location here Date: 2025-07-29 18:19:52 Foxit Reader Version: 9.6.0",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              12.265999794006348,
+              57.94788360595703
+            ],
+            [
+              70.82469177246094,
+              57.94788360595703
+            ],
+            [
+              70.82469177246094,
+              105.19659423828125
+            ],
+            [
+              12.265999794006348,
+              105.19659423828125
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 2.9749741554260254,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    },
+    {
+      "element_id": "elem_ce8f6bff",
+      "type": "NarrativeText",
+      "content": "TỔNG CÔNG TY CỔ PHẦN PHONG PHÚ",
+      "metadata": {
+        "page_number": 1,
+        "coordinates": {
+          "points": [
+            [
+              12.281204223632812,
+              12.0172758102417
+            ],
+            [
+              70.72061157226562,
+              12.0172758102417
+            ],
+            [
+              70.72061157226562,
+              57.5843620300293
+            ],
+            [
+              12.281204223632812,
+              57.5843620300293
+            ]
+          ],
+          "system": "PDF"
+        },
+        "parent_id": null,
+        "language": "vi",
+        "font_size": 9.64991569519043,
+        "font_weight": "normal",
+        "table_title": null,
+        "image_path": null
+      }
+    }
+  ],
+  "validation": {
+    "completeness_score": 0.0,
+    "accuracy_score": 0.0,
+    "consistency_score": 0.0,
+    "readability_score": 0.0,
+    "overall_score": 0.0,
+    "confidence_level": 0.5
+  },
+  "processing_metrics": {
+    "total_elements": 2,
+    "text_elements": 2,
+    "table_elements": 0,
+    "image_elements": 0,
+    "formula_elements": 0,
+    "processing_time_seconds": 2.539977550506592
+  }
+}

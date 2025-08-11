@@ -1,0 +1,389 @@
+{
+  "total_documents": 24,
+  "total_elements": 6964,
+  "average_accuracy": 71.03,
+  "accuracy_distribution": {
+    "excellent": 2,
+    "good": 15,
+    "fair": 1,
+    "poor": 6
+  },
+  "strategy_performance": {
+    "unstructured_ocr": {
+      "count": 11,
+      "total_accuracy": 875.84,
+      "avg_accuracy": 79.62181818181818
+    },
+    "unstructured_fast": {
+      "count": 11,
+      "total_accuracy": 680.58,
+      "avg_accuracy": 61.870909090909095
+    },
+    "unknown": {
+      "count": 2,
+      "total_accuracy": 148.39999999999998,
+      "avg_accuracy": 74.19999999999999
+    }
+  },
+  "detailed_results": [
+    {
+      "file": "1_cst_2025_8_6_1a84cb4_cac_to_trinh_cua_dai_hoi.pdf_result.json",
+      "total_elements": 1,
+      "accuracy_score": 75.0,
+      "issues": [
+        "Element 1: 2 lỗi encoding",
+        "Element 1: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:01:39.183485"
+    },
+    {
+      "file": "1_gkm_2025_7_28_3bf3498_bc_tv_ban_cong_bo.pdf_result.json",
+      "total_elements": 359,
+      "accuracy_score": 90.12,
+      "issues": [
+        "Element 1: 2 lỗi ký tự",
+        "Element 2: 2 lỗi ký tự",
+        "Element 3: 4 lỗi ký tự",
+        "Element 4: 1 lỗi ký tự",
+        "Element 5: 2 lỗi ký tự",
+        "Element 9: 1 lỗi ký tự",
+        "Element 10: 1 lỗi ký tự",
+        "Element 11: 1 lỗi encoding",
+        "Element 12: 1 lỗi ký tự",
+        "Element 13: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:01:48.262365"
+    },
+    {
+      "file": "1_kts_2025_7_22_1bac920_en_financialstatement_q4_2025.pdf_result.json",
+      "total_elements": 858,
+      "accuracy_score": 86.25,
+      "issues": [
+        "Element 1: 5 lỗi ký tự",
+        "Element 2: 2 lỗi encoding",
+        "Element 2: 1 lỗi ký tự",
+        "Element 3: 7 lỗi ký tự",
+        "Element 4: 4 lỗi encoding",
+        "Element 4: 5 lỗi ký tự",
+        "Element 4: Điểm khả năng đọc thấp (35)",
+        "Element 5: 12 lỗi ký tự",
+        "Element 5: Điểm khả năng đọc thấp (40)",
+        "Element 8: 2 lỗi encoding"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:01:55.667313"
+    },
+    {
+      "file": "1_pph_2025_7_30_29f934c_vi_baocaoquantri_6th_dau_nam_2025_signed.pdf_result.json",
+      "total_elements": 2,
+      "accuracy_score": 35.0,
+      "issues": [
+        "Element 1: 8 lỗi encoding",
+        "Element 1: 24 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (0)",
+        "Element 2: 6 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:00.217293"
+    },
+    {
+      "file": "1_tet_2025_7_24_53b95de_en_reportoncorporategovernance_6_months_2025ky.pdf_result.json",
+      "total_elements": 4,
+      "accuracy_score": 48.12,
+      "issues": [
+        "Element 1: 6 lỗi encoding",
+        "Element 1: 15 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (0)",
+        "Element 2: 3 lỗi ký tự",
+        "Element 3: 1 lỗi ký tự",
+        "Element 4: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:00.416615"
+    },
+    {
+      "file": "2_cst_2025_8_6_318075a_quy_che_lam_viec__bieu_quyet_tai_dhdcdbt_2025.pdf_result.json",
+      "total_elements": 1,
+      "accuracy_score": 75.0,
+      "issues": [
+        "Element 1: 2 lỗi encoding",
+        "Element 1: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:00.900221"
+    },
+    {
+      "file": "2_gkm_2025_7_28_f6bd490_bc_ta_ban_cong_bo.pdf_result.json",
+      "total_elements": 270,
+      "accuracy_score": 89.7,
+      "issues": [
+        "Element 1: 3 lỗi ký tự",
+        "Element 2: 2 lỗi ký tự",
+        "Element 3: 1 lỗi encoding",
+        "Element 3: 2 lỗi ký tự",
+        "Element 4: 4 lỗi ký tự",
+        "Element 6: 1 lỗi ký tự",
+        "Element 9: 1 lỗi encoding",
+        "Element 9: 1 lỗi ký tự",
+        "Element 10: 2 lỗi ký tự",
+        "Element 11: 1 lỗi encoding"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:09.665117"
+    },
+    {
+      "file": "2_kts_2025_7_22_4f96088_vi_baocaotaichinh_q4_2025.pdf_result.json",
+      "total_elements": 1075,
+      "accuracy_score": 87.04,
+      "issues": [
+        "Element 1: 11 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (45)",
+        "Element 2: 1 lỗi ký tự",
+        "Element 3: 8 lỗi ký tự",
+        "Element 4: 3 lỗi encoding",
+        "Element 4: 6 lỗi ký tự",
+        "Element 4: Điểm khả năng đọc thấp (40)",
+        "Element 5: 6 lỗi ký tự",
+        "Element 7: 6 lỗi ký tự",
+        "Element 11: 2 lỗi encoding"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:18.546562"
+    },
+    {
+      "file": "2_pph_2025_7_30_659a752_en_danh_sach_nnb_va_nclq_phu_luc_signed.PDF_result.json",
+      "total_elements": 189,
+      "accuracy_score": 89.75,
+      "issues": [
+        "Element 1: 11 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (45)",
+        "Element 2: 3 lỗi encoding",
+        "Element 2: 2 lỗi ký tự",
+        "Element 5: 2 lỗi encoding",
+        "Element 5: 2 lỗi ký tự",
+        "Element 6: 2 lỗi ký tự",
+        "Element 7: 1 lỗi ký tự",
+        "Element 8: 1 lỗi ký tự",
+        "Element 9: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:23.406229"
+    },
+    {
+      "file": "2_tet_2025_7_24_b590755_vi_baocaoquantri_6_th_2025ky.pdf_result.json",
+      "total_elements": 4,
+      "accuracy_score": 48.12,
+      "issues": [
+        "Element 1: 6 lỗi encoding",
+        "Element 1: 15 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (0)",
+        "Element 2: 3 lỗi ký tự",
+        "Element 3: 1 lỗi ký tự",
+        "Element 4: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:23.556969"
+    },
+    {
+      "file": "3_cst_2025_8_6_9f0d832_quy_che_de_cu_ung_cu_bau_cu_hdqt__bks_tai_dhdcdbt_2025.pdf_result.json",
+      "total_elements": 1,
+      "accuracy_score": 75.0,
+      "issues": [
+        "Element 1: 2 lỗi encoding",
+        "Element 1: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:23.874544"
+    },
+    {
+      "file": "3_pph_2025_7_30_7957a74_en_baocaoquantri_6th_dau_nam_2025_signed.pdf_result.json",
+      "total_elements": 597,
+      "accuracy_score": 89.94,
+      "issues": [
+        "Element 2: 3 lỗi encoding",
+        "Element 2: 11 lỗi ký tự",
+        "Element 2: Điểm khả năng đọc thấp (15)",
+        "Element 3: 5 lỗi ký tự",
+        "Element 5: 10 lỗi ký tự",
+        "Element 7: 4 lỗi encoding",
+        "Element 7: 1 lỗi ký tự",
+        "Element 8: 2 lỗi ký tự",
+        "Element 9: 1 lỗi encoding",
+        "Element 13: 1 lỗi encoding"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:29.123843"
+    },
+    {
+      "file": "4_cst_2025_8_6_a785ca5_bao_cao_kiem_tra_tu_cac_dai_bieu_du_dai_hoi.pdf_result.json",
+      "total_elements": 1,
+      "accuracy_score": 75.0,
+      "issues": [
+        "Element 1: 2 lỗi encoding",
+        "Element 1: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:29.223551"
+    },
+    {
+      "file": "4_pph_2025_7_30_bfe5733_vi_danh_sach_nnb_va_nclq_phu_luc_signed.PDF_result.json",
+      "total_elements": 196,
+      "accuracy_score": 86.39,
+      "issues": [
+        "Element 1: 1 lỗi encoding",
+        "Element 1: 7 lỗi ký tự",
+        "Element 2: 4 lỗi encoding",
+        "Element 2: 1 lỗi ký tự",
+        "Element 3: 2 lỗi encoding",
+        "Element 3: 5 lỗi ký tự",
+        "Element 4: 1 lỗi encoding",
+        "Element 4: 3 lỗi ký tự",
+        "Element 5: 3 lỗi ký tự",
+        "Element 6: 2 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:32.843188"
+    },
+    {
+      "file": "5_cst_2025_8_6_fc02996_nghi_quyet_va_bien_ban_dai_hoi_dong_co_dong_bat_thuong_nam_2025.pdf_result.json",
+      "total_elements": 1,
+      "accuracy_score": 75.0,
+      "issues": [
+        "Element 1: 2 lỗi encoding",
+        "Element 1: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:33.071273"
+    },
+    {
+      "file": "BAP x SCG - Contract 140225_fake.docx_result.json",
+      "total_elements": 61,
+      "accuracy_score": 61.41,
+      "issues": [
+        "Element 1: 5 lỗi ký tự",
+        "Element 2: 2 lỗi encoding",
+        "Element 3: 4 lỗi ký tự",
+        "Element 6: 4 lỗi ký tự",
+        "Element 7: 3 lỗi ký tự",
+        "Element 8: 1 lỗi encoding",
+        "Element 9: 4 lỗi encoding",
+        "Element 9: 1 lỗi ký tự",
+        "Element 10: 2 lỗi encoding",
+        "Element 10: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unknown",
+      "processing_time": "2025-08-11T00:02:33.325222"
+    },
+    {
+      "file": "CTD_Baocaotaichinh_Q4_2025_Congtyme.pdf_result.json",
+      "total_elements": 2,
+      "accuracy_score": 26.25,
+      "issues": [
+        "Element 1: 5 lỗi encoding",
+        "Element 1: 20 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (0)",
+        "Element 2: 5 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:33.701041"
+    },
+    {
+      "file": "CTD_Baocaotaichinh_Q4_2025_Hopnhat.pdf_result.json",
+      "total_elements": 2,
+      "accuracy_score": 37.5,
+      "issues": [
+        "Element 1: 5 lỗi encoding",
+        "Element 1: 20 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (0)",
+        "Element 2: 5 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:34.042808"
+    },
+    {
+      "file": "CTD_Nghiquyet_DHDCD bat thuong_2025.pdf_result.json",
+      "total_elements": 2,
+      "accuracy_score": 37.5,
+      "issues": [
+        "Element 1: 5 lỗi encoding",
+        "Element 1: 20 lỗi ký tự",
+        "Element 1: Điểm khả năng đọc thấp (0)",
+        "Element 2: 5 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:34.139258"
+    },
+    {
+      "file": "definitive-guide-to-marketing-metrics-marketing-analytics.pdf_result.json",
+      "total_elements": 3262,
+      "accuracy_score": 94.74,
+      "issues": [
+        "Element 2: 1 lỗi encoding",
+        "Element 2: 1 lỗi ký tự",
+        "Element 4: 1 lỗi ký tự",
+        "Element 7: 1 lỗi ký tự",
+        "Element 8: 1 lỗi ký tự",
+        "Element 9: 1 lỗi ký tự",
+        "Element 11: 1 lỗi ký tự",
+        "Element 13: 1 lỗi ký tự",
+        "Element 16: 1 lỗi ký tự",
+        "Element 18: 1 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_fast",
+      "processing_time": "2025-08-11T00:02:37.386809"
+    },
+    {
+      "file": "EN_FinacialStatement_Q4_2024-2025.pdf_result.json",
+      "total_elements": 2,
+      "accuracy_score": 80.0,
+      "issues": [
+        "Element 1: 2 lỗi encoding",
+        "Element 1: 4 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:37.656946"
+    },
+    {
+      "file": "SFC_Nghiquyet_DHDCD thuong nien_2025.pdf_result.json",
+      "total_elements": 1,
+      "accuracy_score": 75.0,
+      "issues": [
+        "Element 1: 5 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:38.058540"
+    },
+    {
+      "file": "Updated - BAP x SCG - Appendix_fake.docx_result.json",
+      "total_elements": 71,
+      "accuracy_score": 86.99,
+      "issues": [
+        "Element 1: 5 lỗi ký tự",
+        "Element 2: 5 lỗi ký tự",
+        "Element 3: 7 lỗi ký tự",
+        "Element 4: 8 lỗi ký tự",
+        "Element 5: 2 lỗi encoding",
+        "Element 6: 3 lỗi encoding",
+        "Element 31: 1 lỗi encoding",
+        "Element 32: 1 lỗi encoding",
+        "Element 35: 5 lỗi encoding",
+        "Element 36: 2 lỗi encoding"
+      ],
+      "strategy_used": "unknown",
+      "processing_time": "2025-08-11T00:02:38.839156"
+    },
+    {
+      "file": "VI_Baocaotaichinh_Q4_2024-2025.pdf_result.json",
+      "total_elements": 2,
+      "accuracy_score": 80.0,
+      "issues": [
+        "Element 1: 2 lỗi encoding",
+        "Element 1: 4 lỗi ký tự"
+      ],
+      "strategy_used": "unstructured_ocr",
+      "processing_time": "2025-08-11T00:02:39.136325"
+    }
+  ]
+}
